@@ -1,0 +1,1 @@
+python scripts/validate_alignments.py alignments/*.fasta

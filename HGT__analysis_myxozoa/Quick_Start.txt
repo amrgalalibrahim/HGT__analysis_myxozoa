@@ -1,0 +1,13 @@
+
+## 🚀 Quick Start
+
+### 1. Install Environment
+
+```bash
+# Clone repository
+git clone https://github.com/amrgalalibrahim/HGT__analysis_myxozoa.git
+cd HGT__analysis_myxozoa
+
+# Create conda environment
+conda env create -f environment.yml
+conda activate hgt_myxozoa

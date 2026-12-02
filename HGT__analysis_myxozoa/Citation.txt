@@ -1,0 +1,8 @@
+@article{Ibrahim2026HGT,
+  title={Horizontal Gene Transfer from Fungi to Myxozoa: Genomic Evidence and Evolutionary Implications},
+  author={Ibrahim, Amr G. A. and Adriano, Edson A.},
+  journal={Journal of Molecular Evolution},
+  year={2026},
+  doi={10.1007/s00239-026-10363-y},
+  publisher={Springer}
+}

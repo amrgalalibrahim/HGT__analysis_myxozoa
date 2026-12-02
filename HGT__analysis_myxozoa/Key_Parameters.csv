@@ -1,0 +1,7 @@
+﻿Parameter,Value,Rationale
+Random seed,1234,Reproducibility
+Substitution model,LG + Gamma(4),Standard for proteins
+Clock model,Strict,Molecular clock
+Tree prior,Yule,Species tree
+Chain length,"100,000,000",Adequate sampling
+Bootstrap replicates,1000,Robust support

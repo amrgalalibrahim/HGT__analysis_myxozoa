@@ -1,0 +1,15 @@
+name: hgt_myxozoa_pipeline
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.9
+  - biopython=1.79
+  - pandas=1.3.5
+  - numpy=1.21.0
+  - blast=2.13.0
+  - beast2=2.7.5
+  - pip
+  - pip:
+    - salmon==1BETA # أو الإصدار المستخدم لحساب التغطية

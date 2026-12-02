@@ -1,0 +1,68 @@
+# ============================================================================
+# Fossil/Geological Calibrations for Fungi-to-Myxozoa HGT Analysis
+# ============================================================================
+# Sources:
+#   - Berbee & Taylor 2010 (Fungal divergence times)
+#   - Glenner et al. 2019 (Myxozoan evolution)
+#   - Shahar et al. 2020 (Cnidaria-Bilateria split)
+# ============================================================================
+
+# Molecular clock rate prior (substitutions/site/million years)
+clock_rate:
+  distribution: LogNormal
+  M: -4.605170185988091   # ln(0.01)
+  S: 1.25
+  meanInRealSpace: true
+
+# Tree prior
+tree_prior:
+  model: Yule
+  birth_rate_prior:
+    distribution: Exponential
+    mean: 10.0
+
+# Divergence time calibrations (in millions of years)
+calibrations:
+  # Fungal crown group
+  fungi_crown:
+    taxon_set: [T08_Aspergillus_fumigatus, T09_Candida_albicans, T10_Cryptococcus_neoformans,
+                T11_Fusarium_graminearum, T12_Neurospora_crassa, T13_Rhizopus_delemar,
+                T14_Saccharomyces_cerevisiae, T15_Schizosaccharomyces_pombe,
+                T16_Trichoderma_reesei, T17_Ustilago_maydis]
+    distribution: LogNormal
+    min_age: 500    # Early fungal fossils
+    max_age: 1000   # Upper bound
+    offset: 500
+
+  # Ascomycota-Basidiomycota split
+  dikarya_split:
+    taxon_set: [T08_Aspergillus_fumigatus, T10_Cryptococcus_neoformans]
+    distribution: Normal
+    mean: 500
+    stdev: 50
+
+  # Myxozoa crown group
+  myxozoa_crown:
+    taxon_set: [T01_Ceratomyxa_sp, T02_Ceratonova_shasta, T03_Ellipsomyxa_sp,
+                T04_Henneguya_salminicola, T05_Myxobolus_sp_r, T06_Myxobolus_squamalis,
+                T07_Sphaeromyxa_zaharoni]
+    distribution: LogNormal
+    min_age: 50
+    max_age: 500
+    offset: 50
+
+  # Metazoa root (outgroup calibration)
+  metazoa_root:
+    taxon_set: [T18_Amphimedon_queenslandica, T19_Caenorhabditis_elegans, T20_Danio_rerio,
+                T21_Drosophila_melanogaster, T22_Homo_sapiens, T23_Hydra_vulgaris,
+                T24_Mnemiopsis_leidyi, T25_Nematostella_vectensis]
+    distribution: LogNormal
+    min_age: 540    # Cambrian explosion
+    max_age: 800
+    offset: 540
+
+# HGT event timing constraint
+hgt_event:
+  description: "Fungal-to-Myxozoa HGT must postdate fungal donor divergence 
+                and predate myxozoan recipient diversification"
+  constraint: "MRCA(fungi) > HGT_event > MRCA(myxozoa)"

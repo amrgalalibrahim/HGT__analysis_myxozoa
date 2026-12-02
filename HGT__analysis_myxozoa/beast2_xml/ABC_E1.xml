@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+============================================================================
+BEAST2 EXECUTABLE CONFIGURATION — CORRECTED FOR BEAST 2.7.7
+============================================================================
+Study: Horizontal Gene Transfer from Fungi to Myxozoa
+DOI: 10.1007/s00239-026-10363-y
+Gene family: ABC transporter (ABC_E1)
+Number of taxa: 17 (7 Myxozoa + 10 Fungi)
+Alignment length: 436 nt (FAMSA-realigned DNA)
+BEAST2 version: 2.7.7
+Data type: nucleotide (DNA)  [converted from mislabelled aminoacid]
+Substitution model: HKY + Gamma(4)
+Clock model: Strict Molecular Clock
+Tree prior: Yule Model
+Calibration: LogNormal + Exponential priors
+Random seed: 1234
+
+NOTE: Metazoa taxa (T18-T25) removed because they contained invalid
+characters. Only validated protein sequences from Myxozoa and Fungi
+are included.
+============================================================================
+-->
+<beast version="2.7"
+       namespace="beast.base.core:beast.base.evolution.alignment:beast.base.evolution.tree:beast.base.evolution.tree.coalescent:beast.base.evolution.speciation:beast.base.evolution.likelihood:beast.base.evolution.substitutionmodel:beast.base.evolution.sitemodel:beast.base.evolution.branchratemodel:beast.base.evolution.operator:beast.base.inference:beast.base.inference.operator:beast.base.inference.distribution:beast.base.inference.util">
+
+    <!-- ALIGNMENT: 17 validated protein sequences -->
+    <data id="alignment_ABC_E1" name="alignment_ABC_E1" dataType="nucleotide">
+        <sequence id="seq_T01_Ceratomyxa_sp" taxon="T01_Ceratomyxa_sp" value="--------------------GTAA-----GATCC--CTAGACCTGAA--------CCGACCTA----AGACTGCTTCTGACGTTCTAC-GCTGAGCTTGTAAAAG--CGGGGGACGGTTGGCA---CTAA---CGGAG---TTATGAG-----------GTGC---AGTAGGCGTCTTATT----CT---CTAGTGCAGG-GT-CACCG-------GCCCCAGAT-----CACTCATAAG------CGTTTGCATC-------AGCTC---------CCA-CAAATAG------T-------CA-CGGCCTAATTGTT---------------CGGACAC----------CGG-ATCGAAGA-------CATC---CAAGCGCAAGTAAT-TCAGCGCCAGGCC-TACCGAGGC-----CCCGACGGGA--ACTC-"/>
+        <sequence id="seq_T02_Ceratonova_shasta" taxon="T02_Ceratonova_shasta" value="-----------------------------GTAAC-----GCCCTTAG------------------------CGTCACTAGCTAACGGAAGCATAGC-------CA--AGGTACGTACCACACA---CAGT----GTTA---ATCGTACG--C-----ATCAAC-----GAAGGGAATAACG---TCG----ATCAACCGA----CGCTG------GTGGCCCTTC------TCAAGGTT----------CTGGAT-------------------AGGCGA--TGTTGT--------------C----ACGCCT--GTT---------------CATATTC------TAGTCTA----ACGAA----TAGTAAT---------CCTGGAG-------------C------TGAGC----GT----------------"/>
+        <sequence id="seq_T03_Ellipsomyxa_sp" taxon="T03_Ellipsomyxa_sp" value="--------------G--AAAAACT-----GCAAC--AATGAGGTGGA-----------TCGGC------CGCTATGAATGGAGCATCCGGACGTGT--------G---TTCATAACCGTCACG---CAGT---CTGGG---CTCTTACT--A-TTGATTTAAC-----AAAGAGTAGAACG---TAG--CCTAATTATGC-GC-CACCC---AATGGATCACCAC-----ACATAGCACA-GGATGCGGCCGCTT----------CAC------TGGCGA-CAATTCG------T-------C----TCCTTA--ACA------------GAACGCGTGA--------TTCTT-AGCACTGA----AAGAATA-----GTAGCATGAGA----ATATAGTGTC--------TAC--AAAACCGG------------"/>
+        <sequence id="seq_T04_Henneguya_salminicola" taxon="T04_Henneguya_salminicola" value="----------------TACTATCT--GTAACAAC--CTATTACTACG----------GTATAT----GGCTTGAATCATGGGCTGACCAGCGA-GC---GGGGCT-TCGTCGTTTAGAGTGCA----TGT-GGCGCGG--GTACCTTGG-TC--AATAGATGC-----ATAGTTTCAATTG----CA---AAAGTCAGAC--A-GTCCG----CAAGGCCTAAGC-CTTGGACCTGCAAG-----GCTGACACGC-----AATAGTAC---------CAT-CACGGAA--------------C----ACGTCG--GTT--------------GCAAATTG----------CTA--GCGCTAT-----GGAAGT----GGATGGTTACAT-----ATCCCTCGA-----AAATTC------CC--------------"/>
+        <sequence id="seq_T05_Myxobolus_sp" taxon="T05_Myxobolus_sp" value="--AGAGTAATTATGG--TAATGTA-----GTCTA--CAAGAGCTTCG-G-----TTTCTTAAG----AATAGGTTCGCTCCCAAAGACAGAATTGG------------CCCACACTGACTGCT---CCGG---CTGTG---CGTGGTTA--C----GCTTAAC---TATTTGGTAAACTCG----CT---CCTCTCTTAT-TTACTTCA------CACTCTTATC-----ATACCGCTAT-----TCGGTTGTGT-TG-----GGTAC------GTGTCT-CTCAGGA------T-------------CCAGGTCGCA-------------AGCAAGCTT-TGCTAGAATCTA-GTAAAGTTTTGTTTGCAACTAGCAGTTACATACGA----TTTTTATGGC------GGGGC-----ACTGA------------"/>
+        <sequence id="seq_T06_Myxobolus_squamalis" taxon="T06_Myxobolus_squamalis" value="GTTGAGTAGCTCTTGAATACGGAG-----GAATC--CGCGCGCCGATTG-----TCGCACATA----GTTCGGATTACGAAACCTTGCGGCATAGT-------AA--GGATGCAACTTTCATT---ATTT---CGAAG---GTTTTCCA--CA-TGGGAGTGC---TGACGAGCTCCTACA----AT---CAGATGACAT-CA-CTGCT-------TGGAGTGACAGGAGTAGTCACTAG------AAAA-GCAT---------ACCC---------CAC-CTCTGGA------T-------C----CCCTTTGTCTT--------------GCGTGAAAA--AGAATTTCCG-GACGAGCC------GCCGC-----AGATCCGGGAT----AATCAATATC-----ATGGGC-----GATGA------------"/>
+        <sequence id="seq_T07_Sphaeromyxa_zaharoni" taxon="T07_Sphaeromyxa_zaharoni" value="-----------------------G-----TTGAC--CTAGGACGGACTG-----CGTCACAGT----GGCCCCCACGCTGAGATTTTA--CATTGC------------ATGGGACTAATCGCC---ACGC---CCCTG---TTGCCACA--C--TCTTCATGC---TTGAGTAAACTTGAA----CT---CGACAGACG-----CTCCGATTAGATGGGCCCGAT--TCGACCCCCCGA------ACCGAAGCAT--------TACACGCTTAAGAGCCT-CAAGTTG------G-------C----ACCTCGTCGTA--TTATGTAAGTGAGCGGCAGC---CTTTGCACTGTGTCTTAAT----AATACTC-----GGTACCGGAGC-----TTCATTTCC--TATAGGTGC-----ACCAAGCC---------"/>
+        <sequence id="seq_T08_Aspergillus_fumigatus" taxon="T08_Aspergillus_fumigatus" value="--------------------------------AC----CAAACTTAG---------TAACGTT----GTGCCGGCTATGCGCGACACAAGCCGGGA---ACAGCG--CTTATCGAAATACTCCG--CGAT---AGGGG---AACATCCC--------TTGGGC---AGATATGACGATACCATTCCG-----TCACATAA-----TCCG-----------CTGAC----TTGCTTGAAT-------TGAGTGATT----------TCC--TGATTGGCAAACGCTTAATGAGGTT-GTATAAC----ACTTCT--ATT---TAGTTTA--CGCCGGGCAC---CGGTTTGCAT-AGCCCAAT-----TGTCGC-----TCGTCGTTCAT-----TAATCGCAC--TTGATAAGCAT-TAGCCGATTTC--------"/>
+        <sequence id="seq_T09_Candida_albicans" taxon="T09_Candida_albicans" value="---------------------ACG-AG--AGCCC-GCGCTAACTATT----------GTCAAA-----TCGTCATGAAACGTCACACACGAATTGA--CGAGACAA-CTACGCAATGGGAACA--TTAGT----GAAG---ATTCGAGG--C--------TGC---------AGTAGTACA----CG-----AATCAAACA---CACCG-------TGCCCCGAC------CTCAGCGAA-TA-CACGGGTGGAA----------TTC---------CTA-ATCTAGA--------------A---AGCAAAT---TA--------------ACTTGCTA---------AC-----CGAAGA----TGGACGC----------CGGGGT-------------C--------GTC------CTTA------------"/>
+        <sequence id="seq_T10_Cryptococcus_neoformans" taxon="T10_Cryptococcus_neoformans" value="-----------------------T-----TCGTC--CAAGGGTACAA------------GGAT----GTCCTCCTTCCGACTGAAGGAATCTATAT-------CG--CGTCATCAAGCAGAAC---AAGT---CTTAG---TTCAATAAATC---GAAAGAGC---TGGTTAGCTGTAATT----GG----TTTACATAG-GA-CATCG--------TACCCGTC--AAATACTCATTTA-----GGCATGGGAT--GATGGAAGGGC------AATCTT-CTCAA----------------C-----CCACTGTAAAA--TAGA------GTAGAGCTA--------GGCAA-ATCCCGAA---ATTGCAGCAGGATGGTCTCCGATT----AACACCGCGC-------ATAC-----CCCGCATCG-----GT-"/>
+        <sequence id="seq_T11_Fusarium_graminearum" taxon="T11_Fusarium_graminearum" value="-------------------AGACG------AAAC-TAACAAACTGTT-GACTACTAATACAAAATGGGGCGTGTTAAAAGCGACGACCTGAGTATT--CCTTTAG--CAGATTGTTGCAAACA---CATTG--CGTGA---ATCGTATG------GTAATGGCACCCCACGAGTCCGTACC----CA-GGCCTATTTAGG-GATCACCG-----TGGCACCCGTA-------CTGTCGAG-AG-AGCAACTCACC---------ATGC-------ATCCT-TACAGGA-----AT-------C----ACAACA----T---------------CAATAAC--------TCCTT-CCCGCTCC----ATTATGC-----AGGTCAGAACT-GTGAGCGCAGTTC-------GGTC-----ACCCT------------"/>
+        <sequence id="seq_T12_Neurospora_crassa" taxon="T12_Neurospora_crassa" value="-----------------AAAGACAG----GTATC--ATTATAATATA-------------TTT----GTCCCCGTAGAATACACTGCGAGGAAGGT--------G----GATCACTTATCGCT-A-ATAT---CTCTT--GCTAGCCGA--C--------AGC-----TTAGAGTTTGACA-TCCCA---CTGAACGTGT-GCGTCCCG------ATTACCTTGA--TGGTTCGGCCTC------GAGACTACAT--------TGGAC----AAATGCTG-CGCCAGG---AGTT-----TCC-GGGTCATTT-TAAG--ATAGATTT--GATCACTAAA-------CATCGA-TTCACTAT-----AGGTAC-----AGTACATATTA-----ACCCCATTT-------GATC--ATTCCCGAT-----------"/>
+        <sequence id="seq_T13_Rhizopus_delemar" taxon="T13_Rhizopus_delemar" value="-----------------CGATTCG------TGCCT-CACGAACTGTG-----------TAGTG----GAGCAGACGCATCTTAGAGTCAGCGTTGC----GCACG--CAGTACCATGCTAGCCT--ACCT---CGCAG---CCCTAACC--C----TCTCTGC---TGACGGAGGGCAACT----CG------AGCCTGC----AGCCA---------ACCCTTC------CACGACAT------GCTGTTGGGA---------TCCC-------ATCAT-CTCCGGT----AAG------GC----CCCTTG--GGT--------------GCGATCGA----------CTA---CACCTC-----AAGAGC------CCGCATTCGA------CCGAGGAC----AGGTAGC-----ACCTAAGAA-TTTCG--"/>
+        <sequence id="seq_T14_Saccharomyces_cerevisiae" taxon="T14_Saccharomyces_cerevisiae" value="-------------------------------GTC--CAAGTGGTGTC----------AACTAC------CGTTGATTAGGATGCCACCTGTCATGC-------CC-----TGCTACCGCCACC----------CAATG---TACGACAC--C-----ATGAGC--------TGGTCGCACT---TCA-------ATCAGA----CATAG-------AGGAGGGGC-----TATCAGCAC-----CGTAGATGAAT---------TCCC------GGTCCG-ATCAGTC--------------C----ACCAGG--GAT---------------CAATAAG---------TCAC---CGATTA-----CGATGC-------AACTATATT---CCATCCCATGC-TGGGGGAGAC--TTTACTATGGTT--------"/>
+        <sequence id="seq_T15_Schizosaccharomyces_pombe" taxon="T15_Schizosaccharomyces_pombe" value="------------------GTGACC-----AATAT--ATAGGGCAATT--------GGGACCTG----GACCATGTTGGTTTGAAATCCAGCAGGCC-------AG--AGAGAAATATTTAATA---ACCT---CGATG---CACTGTGA--C---GAGTGCGC---CGACTGCTATGTACC----CTT--CTTATCAAGA-GTACACCA-------GGAAGTGGC-----TCCTAGATA------GCATCTTCAT---------GTTT---------CAA-CGCTTTG------T-------C--CGACCTCACTCCT-ACAAGACAT---AACGGACAC--TCAATATTCTG-GTAGCAGA-A----GCCTC-TTCATGTGCCAGAAT-----GCCGCTAGC---AGCTAGGC-----GACTATGCG----CAAC"/>
+        <sequence id="seq_T16_Trichoderma_reesei" taxon="T16_Trichoderma_reesei" value="-------------------AGACA-----GATAC--ACAGGCTTTAT---------------C----GACTAGTTTGAGGAACCTACCTCCTTTGT---TGGATG--ACGGACAGCGTACACA---AAGA---CGGGG---TCTCCAGC--C-----CCTGTC---AGATGGACTAGTTAA----CG---AAGCTTAAGC-GA-GTCAG------TGGGACCATC------CCTCACTAGG---TGCCCTGTCCT---------GTCC------TACCAA-CACTTCC------TGCTTGTAC--TATCCTAATTAAT-------------TACGATCCC-------CTTCAA-ATATATGA-----AGGCGT----GTATCCCAGCAT---CATGCTCTGGC-----ATGCGC-----GCAAGTATC---ACG--"/>
+        <sequence id="seq_T17_Ustilago_maydis" taxon="T17_Ustilago_maydis" value="------------------------------------CGCCTATTTTG----------CACAAG----TCCCCTGCAGCGGCGCCGAGCTTCCG-AC------TCT------ACACTGGATTCC---CGTA---CGAGGGTACACGCTGG--C---AGCTGAAC----ACACTGTTGGGGCA-----G-------ACCGGA-----TCCG--------GGATGGGC-----TGCGGGCGTA-----TCTTTCAAAT---------GTAC------AGTCAA-GCCATGT--------------C----TCTCAT--ATT---------------CGTTGAG--------GTC-G-TACACGGT----AAGATGC------CGACTTTCTA-----------AGC--------CGC----GGCCTAGC----------"/>
+    </data>
+
+    <!-- TAXON SET (17 taxa only: 7 Myxozoa + 10 Fungi) -->
+    <taxonset id="taxa_ABC_E1" spec="TaxonSet">
+        <taxon id="T01_Ceratomyxa_sp" spec="Taxon"/>
+        <taxon id="T02_Ceratonova_shasta" spec="Taxon"/>
+        <taxon id="T03_Ellipsomyxa_sp" spec="Taxon"/>
+        <taxon id="T04_Henneguya_salminicola" spec="Taxon"/>
+        <taxon id="T05_Myxobolus_sp" spec="Taxon"/>
+        <taxon id="T06_Myxobolus_squamalis" spec="Taxon"/>
+        <taxon id="T07_Sphaeromyxa_zaharoni" spec="Taxon"/>
+        <taxon id="T08_Aspergillus_fumigatus" spec="Taxon"/>
+        <taxon id="T09_Candida_albicans" spec="Taxon"/>
+        <taxon id="T10_Cryptococcus_neoformans" spec="Taxon"/>
+        <taxon id="T11_Fusarium_graminearum" spec="Taxon"/>
+        <taxon id="T12_Neurospora_crassa" spec="Taxon"/>
+        <taxon id="T13_Rhizopus_delemar" spec="Taxon"/>
+        <taxon id="T14_Saccharomyces_cerevisiae" spec="Taxon"/>
+        <taxon id="T15_Schizosaccharomyces_pombe" spec="Taxon"/>
+        <taxon id="T16_Trichoderma_reesei" spec="Taxon"/>
+        <taxon id="T17_Ustilago_maydis" spec="Taxon"/>
+    </taxonset>
+
+    <!-- TREE DEFINITION (OUTSIDE STATE) -->
+    <tree id="tree_ABC_E1" spec="beast.base.evolution.tree.Tree" estimate="true">
+        <taxonset idref="taxa_ABC_E1"/>
+    </tree>
+
+    <!-- SITE MODEL: LG + Gamma(4) for protein data -->
+    <siteModel id="siteModel_ABC_E1" spec="SiteModel" gammaCategoryCount="4">
+        <mutationRate id="mutationRate_ABC_E1" spec="parameter.RealParameter" value="1.0" estimate="false"/>
+        <shape id="shape_ABC_E1" spec="parameter.RealParameter" value="1.0" lower="0.0"/>
+        <substModel id="substModel_ABC_E1" spec="HKY">
+            <frequencies id="freqs_ABC_E1" spec="Frequencies" data="@alignment_ABC_E1"/>
+            <kappa id="kappa_ABC_E1" spec="parameter.RealParameter" value="2.0" lower="0.0"/>
+        </substModel>
+    </siteModel>
+
+    <!-- STRICT CLOCK MODEL -->
+    <branchRateModel id="clockModel_ABC_E1" spec="beast.base.evolution.branchratemodel.StrictClockModel">
+        <clock.rate id="clockRate_ABC_E1" spec="parameter.RealParameter" value="0.01" lower="0.0"/>
+    </branchRateModel>
+
+    <!-- TREE PRIOR: Yule Model -->
+    <distribution id="treePrior_ABC_E1" spec="beast.base.evolution.speciation.YuleModel">
+        <birthDiffRate id="birthDiffRate_ABC_E1" spec="parameter.RealParameter" value="1.0" lower="0.0"/>
+        <tree idref="tree_ABC_E1"/>
+    </distribution>
+
+    <!-- CALIBRATION PRIORS (wrapped in Prior elements) -->
+    <distribution id="calibrationPrior_ABC_E1" spec="CompoundDistribution">
+        <distribution id="clockRatePrior_ABC_E1" spec="beast.base.inference.distribution.Prior" x="@clockRate_ABC_E1">
+            <distr id="clockRateDistr_ABC_E1" spec="beast.base.inference.distribution.LogNormalDistributionModel">
+                <M id="meanClockRate_ABC_E1" spec="parameter.RealParameter" value="0.01"/>
+                <S id="stdevClockRate_ABC_E1" spec="parameter.RealParameter" value="1.25"/>
+                <meanInRealSpace>true</meanInRealSpace>
+            </distr>
+        </distribution>
+        <distribution id="yuleBirthPrior_ABC_E1" spec="beast.base.inference.distribution.Prior" x="@birthDiffRate_ABC_E1">
+            <distr id="yuleBirthDistr_ABC_E1" spec="beast.base.inference.distribution.Exponential">
+                <mean id="yuleBirthMean_ABC_E1" spec="parameter.RealParameter" value="10.0"/>
+            </distr>
+        </distribution>
+        <distribution id="gammaShapePrior_ABC_E1" spec="beast.base.inference.distribution.Prior" x="@shape_ABC_E1">
+            <distr id="gammaShapeDistr_ABC_E1" spec="beast.base.inference.distribution.Exponential">
+                <mean id="gammaShapeMean_ABC_E1" spec="parameter.RealParameter" value="1.0"/>
+            </distr>
+        </distribution>
+    </distribution>
+
+    <!-- LIKELIHOOD -->
+    <distribution id="treeLikelihood_ABC_E1" spec="ThreadedTreeLikelihood" threads="4">
+        <data idref="alignment_ABC_E1"/>
+        <tree idref="tree_ABC_E1"/>
+        <siteModel idref="siteModel_ABC_E1"/>
+        <branchRateModel idref="clockModel_ABC_E1"/>
+    </distribution>
+
+    <!-- POSTERIOR -->
+    <distribution id="posterior_ABC_E1" spec="CompoundDistribution">
+        <distribution id="prior_ABC_E1" spec="CompoundDistribution">
+            <distribution idref="treePrior_ABC_E1"/>
+            <distribution idref="calibrationPrior_ABC_E1"/>
+        </distribution>
+        <distribution id="likelihood_ABC_E1" spec="CompoundDistribution">
+            <distribution idref="treeLikelihood_ABC_E1"/>
+        </distribution>
+    </distribution>
+
+    <!-- MCMC RUN -->
+    <run id="mcmc_ABC_E1" spec="MCMC" chainLength="100000000" storeEvery="10000">
+
+        <!-- INITIAL RANDOM TREE (inside run, wired to tree + alignment) -->
+        <init id="randomTree_ABC_E1" spec="beast.base.evolution.tree.coalescent.RandomTree" initial="@tree_ABC_E1" taxa="@alignment_ABC_E1">
+            <populationModel id="initPopModel_ABC_E1" spec="ConstantPopulation">
+                <popSize id="initPopSize_ABC_E1" spec="parameter.RealParameter" value="1.0"/>
+            </populationModel>
+        </init>
+        
+        <!-- STATE: Only stateNode references here -->
+        <state id="state_ABC_E1" spec="State" storeEvery="10000">
+            <stateNode idref="tree_ABC_E1"/>
+            <stateNode idref="birthDiffRate_ABC_E1"/>
+            <stateNode idref="clockRate_ABC_E1"/>
+            <stateNode idref="shape_ABC_E1"/>
+            <stateNode idref="kappa_ABC_E1"/>
+        </state>
+
+        <distribution idref="posterior_ABC_E1"/>
+
+        <!-- OPERATORS -->
+        <operator id="TreeScaler_ABC_E1" spec="ScaleOperator" scaleFactor="0.75" weight="3.0" tree="@tree_ABC_E1"/>
+        <operator id="TreeRootScaler_ABC_E1" spec="ScaleOperator" scaleFactor="0.75" weight="3.0" tree="@tree_ABC_E1" rootOnly="true"/>
+        <operator id="UniformOperator_ABC_E1" spec="Uniform" weight="30.0" tree="@tree_ABC_E1"/>
+        <operator id="SubtreeSlide_ABC_E1" spec="SubtreeSlide" weight="15.0" tree="@tree_ABC_E1"/>
+        <operator id="Narrow_ABC_E1" spec="Exchange" isNarrow="true" weight="15.0" tree="@tree_ABC_E1"/>
+        <operator id="Wide_ABC_E1" spec="Exchange" isNarrow="false" weight="3.0" tree="@tree_ABC_E1"/>
+        <operator id="WilsonBalding_ABC_E1" spec="WilsonBalding" weight="3.0" tree="@tree_ABC_E1"/>
+        <operator id="BirthDiffRateScaler_ABC_E1" spec="ScaleOperator" scaleFactor="0.75" weight="3.0" parameter="@birthDiffRate_ABC_E1"/>
+        <operator id="ClockRateScaler_ABC_E1" spec="ScaleOperator" scaleFactor="0.75" weight="3.0" parameter="@clockRate_ABC_E1"/>
+        <operator id="ShapeScaler_ABC_E1" spec="ScaleOperator" scaleFactor="0.75" weight="3.0" parameter="@shape_ABC_E1"/>
+        <operator id="KappaScaler_ABC_E1" spec="ScaleOperator" scaleFactor="0.75" weight="3.0" parameter="@kappa_ABC_E1"/>
+
+        <!-- LOGGERS -->
+        <logger id="tracelog_ABC_E1" spec="Logger" fileName="ABC_E1_17taxa.log" logEvery="10000" sanitiseHeaders="true" sort="smart">
+            <log idref="posterior_ABC_E1"/>
+            <log idref="prior_ABC_E1"/>
+            <log idref="likelihood_ABC_E1"/>
+            <log idref="treeLikelihood_ABC_E1"/>
+            <log idref="treePrior_ABC_E1"/>
+            <log idref="birthDiffRate_ABC_E1"/>
+            <log idref="clockRate_ABC_E1"/>
+            <log idref="shape_ABC_E1"/>
+            <log idref="kappa_ABC_E1"/>
+            <log id="TreeHeight_ABC_E1" spec="beast.base.evolution.tree.TreeStatLogger" tree="@tree_ABC_E1"/>
+        </logger>
+
+        <logger id="screenlog_ABC_E1" spec="Logger" logEvery="1000000">
+            <log idref="posterior_ABC_E1"/>
+            <log id="ESS.likelihood" spec="beast.base.inference.util.ESS" arg="@likelihood_ABC_E1"/>
+        </logger>
+
+        <logger id="treelog_ABC_E1" spec="Logger" fileName="ABC_E1_17taxa.trees" logEvery="10000" mode="tree">
+            <log id="TreeWithMetaDataLogger_ABC_E1" spec="beast.base.evolution.TreeWithMetaDataLogger" tree="@tree_ABC_E1"/>
+        </logger>
+
+        <operatorschedule id="OperatorSchedule_ABC_E1" spec="OperatorSchedule"/>
+    </run>
+</beast>

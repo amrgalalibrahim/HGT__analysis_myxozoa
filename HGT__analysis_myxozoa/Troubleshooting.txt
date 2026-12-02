@@ -1,0 +1,21 @@
+Troubleshooting
+
+Issue: "Invalid amino acids found"
+Solution: Clean your alignment - remove non-standard characters
+Issue: "Unequal sequence lengths"
+Solution: Re-align sequences with MAFFT or MUSCLE
+Issue: Low ESS values in BEAST2
+Solution: Increase chain length to 200,000,000
+Issue: IQ-TREE fails
+Solution: Check alignment quality, reduce number of taxa if needed
+Expected Runtime
+
+Analysis		Time (4 cores)		Output
+BEAST2 (per family)	4-8 hours		.trees, .log
+IQ-TREE (per family)	30-60 min		.treefile, .iqtree
+Total (8 families)	~40-70 hours		16 files
+
+Support
+For issues or questions:
+GitHub Issues: https://github.com/amrgalalibrahim/HGT__analysis_myxozoa/issues
+Email: amrgalalibrahim@gmail.com
