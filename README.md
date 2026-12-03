@@ -17,7 +17,7 @@ This repository contains the corrected automated pipeline and supplementary data
 
 The core findings of this study were established through rigorous, step-by-step **manual curation and analysis over two years**. This automated pipeline was developed subsequently to facilitate community replication.
 
-**As of December 2026**, this repository has been fully updated and corrected based on peer reviewer feedback:
+**As of December 2026**, this repository has been fully updated and corrected based on reader feedback:
 
 ✅ All BEAST2 XML files corrected (clock model + calibration priors added)  
 ✅ Reciprocal BLAST script rewritten with proper RBH logic  
