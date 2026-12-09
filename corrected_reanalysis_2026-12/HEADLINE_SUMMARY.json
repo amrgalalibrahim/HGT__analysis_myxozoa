@@ -1,0 +1,25 @@
+{
+  "n_candidate_loci": 43,
+  "n_alien_index_rows": 43,
+  "max_alien_index": 0.08,
+  "threshold": 0.45,
+  "n_reaching_threshold": 0,
+  "n_metazoan_best_hit": 30,
+  "fungalHGT_rejected_families": [
+    "CAZyme",
+    "PFK",
+    "HEX",
+    "ABC",
+    "AQP",
+    "PRX"
+  ],
+  "vertical_not_rejected_families": [
+    "PFK",
+    "HEX",
+    "ABC"
+  ],
+  "families_no_fungal_homolog": [
+    "SRP",
+    "FLY"
+  ]
+}

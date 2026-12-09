@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- EXECUTABLE BEAST2 configuration for HEX, generated 2026-12-09.
+     Built from the corrected trimmed alignment (HEX_25taxa_trimmed.fasta, 24 taxa, 291 aa sites). BEAST2 v2.7 namespace.
+     Substitution model: WAG + gamma(4) (empirical protein model bundled with BEAST 2.7; the ML analysis used LG, which requires an add-on package not assumed here).
+     Clock: uncorrelated lognormal relaxed clock (UCRelaxedClockModel).
+     Calibration: MRCA of the Ascomycota+Basidiomycota taxa, lognormal prior,
+       real-space mean 550.0 Ma, log-sd 0.05 (~95% interval 500-610 Ma).
+       Source: Taylor & Berbee (2006) Mycologia 98:838-849; Berbee & Taylor (2010) in 'The Mycota': Ascomycota-Basidiomycota (Dikarya) divergence ~500-600 Ma.
+     NOTE: this estimates divergence time of the recovered gene copies under the
+     stated prior. It does NOT date a horizontal-transfer event; the topology
+     tests (Supplementary_Table_S5) reject the fungal-donor topology in all
+     six testable families. See CALIBRATION_BASIS.md. -->
+<beast beautitemplate='Standard' beautistatus='' namespace="beast.base.evolution.alignment:beast.base.inference:beast.base.evolution.tree.coalescent:beast.base.core:beast.base.evolution.nuc:beast.base.evolution.operator:beast.base.evolution.sitemodel:beast.base.evolution.substitutionmodel:beast.base.evolution.likelihood:beast.base.inference.parameter:beast.base.inference.distribution" required="" version="2.7">
+
+    <data id="HEX" spec="Alignment" name="alignment" dataType="aminoacid">
+        <sequence id="seq_Ceratonova_shasta_HEX" taxon="Ceratonova_shasta_HEX" totalcount="20" value="LTPEQIEQINSLTNGLSGILEM-LPTFIFTRQGVYFALDLGGTNLRCLRIVPAEIMTGKDLFDFIANILYVGFTF-SFPLDQVSLYSGKLVQWTKGFNI-DGVEGNDIAALLKKSTEKKVGEFVMINDTTGTLLSGALTDCGIINGTGTNACYIEDLKKVAKLLINTEWGALGDNKYDKMIDSLRPKVHVLEKMMSGMYLGEVARLALIDMIEELPTSLVSDAYY-TRYEVDLIAYRSASLCSTLILELIRRCVAVDGSMFKRHPFYRMIKQKYKMYLVGSGKGAAIAAAV"/>
+        <sequence id="seq_Ellipsomyxa_sp_HEX" taxon="Ellipsomyxa_sp_HEX" totalcount="20" value="IADEKLFALNKMKEGLLSSLKM-IPTFVKNKSGTFYGIDLGGTNLRIIRR-PNSLLLGEDLFDFVADFL-VGFTF-SFPVDQKSLTSGTLICWTKGFDV-KGVVGKDVCQLLREAVARNVHSIALLNDTVGTLLCGAQKHLGFIMGTGSNSCYIEQVSEIAKMIINTESGNFGMTHYDVELDSIRPGAQVYEKCISGFYIDEIAKRFASDVMSDMDASVLSSLNSDEKYSVRLVCTRAARITACSLAAMADRVIAADGSVIQKNKFIKCLAFLVSIELVESGTGAAILA--"/>
+        <sequence id="seq_Henneguya_salminicola_HEX" taxon="Henneguya_salminicola_HEX" totalcount="20" value="LQKYQILTIIAFSKGLSSPLKM-LPTHVGTERGRFVAIDLGGTNLRVLEIVPKLIMTGEALFDFIANCMYLGFTF-SFPCNQLALNSATLIRWTKGYSA-TGVVGQDVVALLRKACQKPINDYILINDTTGTLLCGGFENIGVIMGTGTNACYLENGNKVRNVIINTEWATFGETHFDSVIDSINPDKQIFEKMISGMYLGKLVKLILLEAAQNFDTSMISASYAKQQFDYEAISLRSAHLCAAGLIALLKRIIAADGSMFRKHPMFDTLKAIYEIIIVDSGKGAALAASI"/>
+        <sequence id="seq_Myxobolus_sp_MT2024_HEX" taxon="Myxobolus_sp_MT2024_HEX" totalcount="20" value="YQEDVKEKITKFHDGLQSPVKM-LPTYIGVHQGCFISIDFGGTNLRVIKIIPESLKDGSDLFSYIAQSLFVGFTF-SFPCAQKALDHGVLIKWTKRFKT-TGVVNQDVVNMLADSCKENIEHFCLLNDTTGTLLCGSFEDIGVINGTGTNACYLEKAANVKRVIVNTEWGGLGDTVYDNILDSNNPGSQRFEKCISGLYLPELARILIVTENSNLDGSFLSLIHD-VVFNYTALVERASVLTALALSQLMKRVIAVDGSMCRKHPRYQELRNHFKFNLVDSGKGSALAACI"/>
+        <sequence id="seq_Myxobolus_squamalis_HEX" taxon="Myxobolus_squamalis_HEX" totalcount="20" value="-------------------------TYLGTEAGFFYAIDLGGTNLRFIEIIPLYIMRGNNLFDFISDCIFLGFTF-SFPVHQTAIDSGRLIRWTKGFNS-SGVEGQDVVRLLREACQRNIGSIVLINDTSGTLLNGAFENVGIINGTGTNACYLEKTVHVKNVIINTEWGAFGETAIDNEIDSINPGHQIFEKMLAGMYIGDIARLLIVKSGESFSASMVSLSYDESAFEYEVASRRSAGLCAAGLTAILKRIIAADGSMFKLHPFFEYMKEMFQIILVESGKGAALAACV"/>
+        <sequence id="seq_Sphaeromyxa_zaharoni_HEX" taxon="Sphaeromyxa_zaharoni_HEX" totalcount="20" value="LSNYEIKKIRELELGLQDGLKM-IPTWVVVKKGRYLSIDLGGTNLRISETIPNRLKEGKHLINFIANRI-IGFTF-SFPVKMKSLTSGEILELTKEFTL-SDTEGVDICTSLRQALQKKIKDLVLVNDTTGTMLVGNYMDIGIINGTGTNACYIERAEEIKIMVINTEWGAFGETKFDIALDSSNRSRQTFEKMISGLYIGEIFRIILKKLCRCIDGSLISASYKPRGMGIHALCDRAAKLTASGLYALIRRIIAYDGAMFNLNKKYKTLRKLISFIGVESGKGAALAASI"/>
+        <sequence id="seq_Aspergillus_fumigatus_HEX" taxon="Aspergillus_fumigatus_HEX" totalcount="20" value="MTDAELDALGRVKLALLGVLAKAFETSLPAERQYVLCIDGGGTKCAAVIAGPCNLTDGNEVIQTLMTAT-LGLLFKSVWIGLAGIDR-------KNFRA----------SLLPKICECTEKDIRLTND-VDLLVAAATSHVVVIAGTGSVAMRYNRSVDGSEHILGDEGGGYAI--------AIKYTLTVLEEMRLGIRLGLLEQAVLKRLGCAMAEVVLSLNGQS-----YLASRTVGRLLDPACAGYIP--LILSGSILNNQAYQVLAKSGAKFAYVEGLLGVRHLTSP"/>
+        <sequence id="seq_Candida_albicans_HEX" taxon="Candida_albicans_HEX" totalcount="20" value="VSASNLGVYCDIKSSLKSPITM-LPNY-GDEHGQYLVIDLGGSTLRIAVVIGNDFKRIDEFFKYIGSKI-TGITW-SFPLETTDYNRGKIKHVSKGYTVGEDIYDKDLKMVLEDTLRQTLDVQSILNDSLAVYSAGCFIDLAMVLGTGINMCCSLKRSSDIHTLFNCELSLFGQTKYDIIIDITKTLFQPHELMTSGRYLPELTRLVVVDLIEAFSGELICFVHENKAYGWSCIIKRAAFIVANAIIAFFKLLIGYVGSVLNYFHKYEYVNSAVDLKLIESIIGAAIGAAY"/>
+        <sequence id="seq_Cryptococcus_neoformans_HEX" taxon="Cryptococcus_neoformans_HEX" totalcount="20" value="LTPQRMRMIETLDNGLQQVVPM-IPTYVGDEVGDFLALDLGGTNLRVCLVLTEEQKQGEDLLDFCAECL-LGFTF-SYPCSQDRIDHGVLIRWTKGFGA-PNIEGYDVAAMFKDSLKRPAELTALINDTTGTLIASNYVDIAVIFGTGCNAAYMETAGSIPKMAINCEWGAFDSTKYDIIIDSNKPGEQSFEKMIAGLYLGEIFRLVLCELIDSFDTAFLSLMEADHFFGLVLVGTRSARLSACGIAAIVSKKVGADGSLYNKYPNFEALTDIIVTHHAESGVGSAIIAAM"/>
+        <sequence id="seq_Fusarium_graminearum_HEX" taxon="Fusarium_graminearum_HEX" totalcount="20" value="FSDDELNKNRQMDEGLHTSLQQ-IPTYVGTEKGLYLAVDLGGTNFRVCSIIPKNLMVASDLFSFLAKQI-LGFTF-SFPVKQLAINKGLLIRWTKGFDI-PDAVGKDVCALLQNEIDNPVKVAALVNDTVGTLMARSYTSLGAIFGTGTNGAYMEKLDNIKKMVVNTEWGSFDNTPWDKALDSVNPGDQMFEKRVSGMFLGEIVRLAVVDLINSMDSAIMSVAAADNLLSVNAVGRRAARLSAVAIGAIAINSIGVDGSLVEHYPFFEALASVIRIGIAKSGVGAALIALV"/>
+        <sequence id="seq_Neurospora_crassa_HEX" taxon="Neurospora_crassa_HEX" totalcount="20" value="YSDEDVNKGRQMAEGLEASMSQ-IPTYVGTEKGLYMAVDLGGTNFRVCSIIPRELMVAKELFAFLAKQV-LGFTF-SFPVQQLGINKGTLIRWTKGFDI-PDAVGKDVCALLQTEIDKPVKVAALVNDTVGTLMARSYSSLGAIFGTGTNGAYVEKLSNIKKMVINTEWGSFDNTPWDVQLDTPNPGIQMYEKRVSGMYLGEILRLTVIDLLKNLDTSVLSVAAADANLHIGAIGRRAARLSAVAIAAIVLQTIGVDGSLVEHYPYFEALRVIIRIGIAKSGVGAALIALV"/>
+        <sequence id="seq_Rhizopus_delemar_HEX" taxon="Rhizopus_delemar_HEX" totalcount="20" value="ITTATARNIQEMQKGLDATVPM-IPSFVGQETGSYLALDLGGTNLRVCEFISEELKKGDHLFDFIADCV-LGFTF-SFPVNQTAIDRGTLMHWTKGFAC-TNAINKDVVIMLQDAFMRQVHVAALVNDTVGTLMAHAYRHMGIILGTGTNAAYYEKLKNIKKMVINMEWGAFDLTVYDNKLDSINPREQTFEKMISGMYLGEIARNAILELVDRFETSYMSTIVADENLQLTFVGRRAARLSACGIAAVLTFTIAIDGSVYEFFPQFELLVNLIQFALARSGFGAAMIAMM"/>
+        <sequence id="seq_Saccharomyces_cerevisiae_HEX" taxon="Saccharomyces_cerevisiae_HEX" totalcount="20" value="VTPEKLDELEQMEKGLAKGLPM-IPAFVGTERGVLLAADLGGTNFRICSVIPDDLLDDEDLFGFLARRT-LGFTF-SYPVDQTSLNSGTLIRWTKGFRI-ADTVGKDVVQLYQEQLSAMIKVVALTNDTVGTYLSHCYTSIGCIFGTGTNGCYMEEINKITKMIINVEWGSFDNTKYDVVIDSTNPGFHLFEKRVSGMFLGEVLRNILVDLHSQLSSEVLSHIEIDQSLRLRAISRRSAYLAAVPLAAILIKTIGCDGSVVEYYPGFHALALSVHLKIAKSGVGAALCALV"/>
+        <sequence id="seq_Schizosaccharomyces_pombe_HEX" taxon="Schizosaccharomyces_pombe_HEX" totalcount="20" value="IPTELLHRVSELYKGLTGDVPM-VPTWIGNEHGSYLALDLGGTNLRVCAVLPQELKVGTALFDYIADCI-IGFTF-SYPCVQRSINDASLVAWTKGFDI-DGVEGESVGPLLSAALKRNVRLNAILSDTTGTLVASNYASIGVIFGTGCNACYIEKFSEIPKMIINCEWCDFDNTKYDVAIDSPRPGLQTYEKMIAGCYLGDILRRILLDLYEQMDTSVLSAIEVDETYGLELIGTRSARLSACGVCALVRKMVGTDGSVYNLYPRFQAFKDIVVTIPAESGVGAALVSAL"/>
+        <sequence id="seq_Trichoderma_reesei_HEX" taxon="Trichoderma_reesei_HEX" totalcount="20" value="VDTAKLKEINELAKGLSGSIPM-NPTWVGHETGSFLALDMGGTNLRVCEIMPEELKTGSELWEYIADCL-LGFTF-SYPATQHYIDEGILQRWTKGFDI-AGVEGKNVVPMFEAAIAKPIKLSALINDTTGTLIASAYTDIGCIFGTGCNAAYMEDCGSIPKMAINCEWGAFDNTKYDIAIDSPRPGQQAFEKMIAGLYLGEIFRLVLVDLHDNLDSSFLSGIEEDSKLNIELIGTRAARLSACGVAAICKKKVGADGSVFNKYPHFKALREIVEILAAESGVGAALIAAL"/>
+        <sequence id="seq_Mycosarcoma_maydis_HEX" taxon="Mycosarcoma_maydis_HEX" totalcount="20" value="ITPQRLRMIGVLEEGLQQTVPM-LPAYVGDEVGSYLALDLGGTNLRVCHVLTEEQKQTEELFDFCADCL-LGFTF-SYPMEQDKIDHGKLVRWTKGFGN-PNTEGRDCAAMFRKSLDKPVKMVSIINDTTGTLIASNYVNIACIFGTGCNAAYMEHMKDIPKMAINCEYGAFDSTKYDEHIDSNKPHEQSYEKMIAGLYLGEIFRLCICDLIDEFDTAFLSLIESDHFFGIKLIGTRSARLSSCGIAALVTKMVGADGSLYSKYPGFQALEDIIRTYQAESGVGSAIIAAM"/>
+        <sequence id="seq_Amphimedon_queenslandica_HEX" taxon="Amphimedon_queenslandica_HEX" totalcount="20" value="VTKEGLEAIAQFETGLAGEVKM-LITYVGEENGDFLALDLGGSNFRVLKIISEELKKSDRLFGFIAESL-LGFTF-SFPVNQTSLTAGTLIHWTKDFKA-ANCEGNDVVKMLRDASDADTDIVALVNDTTGTQMAVGYSDVGVILGTGTNACYTERLDAVTKVIINTEWGAFGDTEFDKAFDVENGGSQIYEKMISGKYLGEIVRHAMLKLINGFKSSYLSDIEKGNKCGLRAVSTRAARLAAAGIVTIVRKMVAVDGSLYKLHPEFAAINEMVIIKESRSGRGAALVAAV"/>
+        <sequence id="seq_Mnemiopsis_leidyi_HEX" taxon="Mnemiopsis_leidyi_HEX" totalcount="20" value="IDKDRLCKLKEMEKGLSSSLLM-IPTYIGSEAGNFLALDFGGSTFRVILVMDNKMKSVAELFDHLAQCV-LGFTF-SFPMQQSSLCYGTLVRWTKGFKN-ANVVDENVAELLNRALSKKIKVVALANDTAGTLVAGCSKYAGVILGTGTNAAYSEKVSNVSSVVINMEWGNFGETDYDKQLDSNNPGNQLYEKMISGLYIGEISRLALLSRAEALDGAAVSDCISS----FIAVSDRAAKLAAAGIYAIWLKRVAVDGSVFLKHATFMLTKEKLDLIFSHSRRGDRLFMFM"/>
+        <sequence id="seq_Nematostella_vectensis_HEX" taxon="Nematostella_vectensis_HEX" totalcount="20" value="MPKSSLEQVEDMDNGLSSPIKM-LPTYVGSESGDFLALDLGGTNFRVLLVLDQTLMTSDTLFDYIADCI-LGFTF-SFPVQQLSLTSGLLIRWTKGFSA-GGVEGEDVVRLLKDALHRSVDVVALVNDTTGTMMACGFDDAGLILGTGTNACYMESLDNVKKVIINTEWGAFGDTEHDKKIDSINPGQQVFEKMISGMYLGELARHICMDLIHRFLTKFVSDIESGKELDVTAVSKRAARLASAGLATIVKKTIAIDGTLFKKHPKFEALKELLKLMLSESGKGAALIAAV"/>
+        <sequence id="seq_Hydra_vulgaris_HEX" taxon="Hydra_vulgaris_HEX" totalcount="20" value="LQRPELEKLKDIADGLSARCKM-LLTYVGTENGNFFALDLGGSNFRVLLVVSKDIMNSSALFGYIAECLVIGFTF-SFPVKQTSLTKGTLIKWTKGYNI-SGVVDHDIIQLLSEAIEKSVGKIILLNDTTGAMMCGAYDDIGLILGTGSNACYMEKLENIEKFIVNMEWGAFGETKFDLMVDSIHPGQQIFEKMISGMYLGELVRLCVLELIQKISSEDVSVFCGGSNLGYFAISRRSATLTSAGLAALIRRMVAIDGSLFKNHPTYDALRMLVKLVLAESGKGAALVAAV"/>
+        <sequence id="seq_Caenorhabditis_elegans_HEX" taxon="Caenorhabditis_elegans_HEX" totalcount="20" value="LSDQQLRRIKSMEQGLAVAVKM-LPTYVGTESGDFLALDLGGTNFRVLHIVPESIMRGTALFDHIAGCM-LGFTF-SFPCEQEGLTKGKLVTWTKGFKA-SGVEGVDVVTLLHEACHRDIDVVALLNDTVGTLMACAFQEIGVIVGTGTNACYMERLDRIPKMIINTEWGAFGDTEWDEVVDSINPGQHLYEKMISGMYMGECARVVLEDLAKQFPTKFVSEIDSDEDIGVSLISTRAAHLTAAGIAMLLNRMVGVDGSVYRFHPTYAKIGELYKLMLSESGRGAALVAAV"/>
+        <sequence id="seq_Drosophila_melanogaster_HEX" taxon="Drosophila_melanogaster_HEX" totalcount="20" value="IDQEKMTEVKEIKMGLAAVIKC-FVSHVGKERGKYLALDLGGSNFRVLLVFPQTLMSGSALFDFLAECL-LGFTF-SFPLQQQGLSKGILVAWTKGFSC-EGVVGKNVVSLLQEAIDRKINTVAILNDTVGTLMSCAFYHIGLIVGTGSNACYVEKTVNAECMIINCEWGAFGDTSYDKAVDTPNPGKQTFEKCISGMYMGELVRLVITDMIAKFKTAYISDVESDSELGIEAVSSRSAKLCACGLVTIINKMIGIDGSVYRFHPKYYHMKKLFELVVSESGRGAALVAAT"/>
+        <sequence id="seq_Danio_rerio_HEX" taxon="Danio_rerio_HEX" totalcount="20" value="LGRDQLLEVEEMKRGLAATVKM-LPTFVGTERGDFLALDLGGTNFRVLLVIPQDITQGTELFDHIVHCI-LGFTF-SFPCHQDKLDQGILIKWTKGFKA-SGCEGEDVASLLKDAIHRDLDVVAVVNDTVGTMMTCGYEDVGLIVGTGTNACYMEEMSNVELMCVNMEWGAFGDTEFDRAVDSTYPGRQRYEKMISGMYLGEIVRNVLLHFTAKFETKFLSQIESDQHLGLSVVSKRAAQLCGAGLAAVVDKIVGVDGTLYKLHPHFETLRDLVSLVQSESGKGAALITAV"/>
+        <sequence id="seq_Homo_sapiens_HEX" taxon="Homo_sapiens_HEX" totalcount="20" value="LSHDQLLEVVEMERGLSAPVKM-LPTYVGTEKGDFLALDLGGTNFRVLLVIPQEVMHGTELFDHIVQCI-LGFTF-SFPCQQNSLDESILLKWTKGFKA-SGCEGEDVVTLLKEAIHRDLDVVAVVNDTVGTMMTCGFEDVGLIVGTGSNACYMEEMRNVELMCVNMEWGAFGDTEFDVAVDSLNPGKQRFEKMISGMYLGEIVRNILIDFTKRFETKFLSQIESDQHLGLTVVARRAAQLCGAGMAAVVDRIVGVDGTLYKLHPHFETVKDLVSFLQSESGKGAALITAV"/>
+    </data>
+
+    <map name="Uniform">beast.base.inference.distribution.Uniform</map>
+    <map name="LogNormal">beast.base.inference.distribution.LogNormalDistributionModel</map>
+    <map name="Normal">beast.base.inference.distribution.Normal</map>
+    <map name="Gamma">beast.base.inference.distribution.Gamma</map>
+    <map name="Exponential">beast.base.inference.distribution.Exponential</map>
+    <map name="OneOnX">beast.base.inference.distribution.OneOnX</map>
+    <map name="prior">beast.base.inference.distribution.Prior</map>
+    <map name="MRCAPrior">beast.base.evolution.tree.MRCAPrior</map>
+
+    <run id="mcmc" spec="beast.base.inference.MCMC" chainLength="20000000">
+        <state id="state" spec="beast.base.inference.State" storeEvery="5000">
+            <tree id="Tree.t:HEX" spec="beast.base.evolution.tree.Tree" name="stateNode">
+                <taxonset id="TaxonSet.HEX" spec="beast.base.evolution.alignment.TaxonSet">
+                    <alignment idref="HEX"/>
+                </taxonset>
+            </tree>
+            <parameter id="ucldMean.c:HEX" spec="parameter.RealParameter" name="stateNode">1.0E-3</parameter>
+            <parameter id="ucldStdev.c:HEX" spec="parameter.RealParameter" lower="0.0" name="stateNode">0.3</parameter>
+            <stateNode id="rateCategories.c:HEX" spec="parameter.IntegerParameter" dimension="44">1</stateNode>
+            <parameter id="birthRate.t:HEX" spec="parameter.RealParameter" name="stateNode">1.0</parameter>
+            <parameter id="gammaShape.s:HEX" spec="parameter.RealParameter" name="stateNode">1.0</parameter>
+        </state>
+
+        <init id="RandomTree.t:HEX" spec="beast.base.evolution.tree.coalescent.RandomTree" estimate="false" initial="@Tree.t:HEX" taxa="@HEX">
+            <populationModel id="ConstantPopulation0.t:HEX" spec="beast.base.evolution.tree.coalescent.ConstantPopulation">
+                <parameter id="randomPopSize.t:HEX" spec="parameter.RealParameter" name="popSize">1.0</parameter>
+            </populationModel>
+        </init>
+
+        <distribution id="posterior" spec="beast.base.inference.CompoundDistribution">
+            <distribution id="prior" spec="beast.base.inference.CompoundDistribution">
+                <distribution id="YuleModel.t:HEX" spec="beast.base.evolution.speciation.YuleModel" birthDiffRate="@birthRate.t:HEX" tree="@Tree.t:HEX"/>
+                <prior id="YuleBirthRatePrior.t:HEX" name="distribution" x="@birthRate.t:HEX">
+                    <Uniform id="Uniform.0" name="distr" upper="1000.0"/>
+                </prior>
+                <prior id="ucldMeanPrior.c:HEX" name="distribution" x="@ucldMean.c:HEX">
+                    <Uniform id="Uniform.01" name="distr" upper="1.0"/>
+                </prior>
+                <prior id="ucldStdevPrior.c:HEX" name="distribution" x="@ucldStdev.c:HEX">
+                    <Gamma id="Gamma.0" name="distr">
+                        <parameter id="Gamma.a" spec="parameter.RealParameter" estimate="false" name="alpha">2.0</parameter>
+                        <parameter id="Gamma.b" spec="parameter.RealParameter" estimate="false" name="beta">0.5</parameter>
+                    </Gamma>
+                </prior>
+                <prior id="gammaShapePrior.s:HEX" name="distribution" x="@gammaShape.s:HEX">
+                    <Exponential id="Exponential.0" name="distr">
+                        <parameter id="Exp.mean" spec="parameter.RealParameter" estimate="false" name="mean">1.0</parameter>
+                    </Exponential>
+                </prior>
+                <!-- Ascomycota-Basidiomycota MRCA calibration: lognormal, ~500-610 Ma (95%). -->
+                <distribution id="AscoBasidioMRCA.HEX" spec="beast.base.evolution.tree.MRCAPrior" monophyletic="true" tree="@Tree.t:HEX">
+                    <taxonset id="AscoBasidio.HEX" spec="beast.base.evolution.alignment.TaxonSet">
+            <taxon id="Aspergillus_fumigatus_HEX" spec="Taxon"/>
+            <taxon id="Candida_albicans_HEX" spec="Taxon"/>
+            <taxon id="Cryptococcus_neoformans_HEX" spec="Taxon"/>
+            <taxon id="Fusarium_graminearum_HEX" spec="Taxon"/>
+            <taxon id="Neurospora_crassa_HEX" spec="Taxon"/>
+            <taxon id="Saccharomyces_cerevisiae_HEX" spec="Taxon"/>
+            <taxon id="Schizosaccharomyces_pombe_HEX" spec="Taxon"/>
+            <taxon id="Trichoderma_reesei_HEX" spec="Taxon"/>
+            <taxon id="Mycosarcoma_maydis_HEX" spec="Taxon"/>
+                    </taxonset>
+                    <LogNormal id="AscoBasidioCal.HEX" name="distr" meanInRealSpace="true" offset="0.0">
+                        <parameter id="cal.M" spec="parameter.RealParameter" estimate="false" name="M">550.0</parameter>
+                        <parameter id="cal.S" spec="parameter.RealParameter" estimate="false" name="S">0.05</parameter>
+                    </LogNormal>
+                </distribution>
+            </distribution>
+
+            <distribution id="likelihood" spec="beast.base.inference.CompoundDistribution" useThreads="true">
+                <distribution id="treeLikelihood.HEX" spec="beast.base.evolution.likelihood.ThreadedTreeLikelihood" data="@HEX" tree="@Tree.t:HEX">
+                    <siteModel id="SiteModel.s:HEX" spec="beast.base.evolution.sitemodel.SiteModel" gammaCategoryCount="4" shape="@gammaShape.s:HEX">
+                        <parameter id="mutationRate.s:HEX" spec="parameter.RealParameter" estimate="false" name="mutationRate">1.0</parameter>
+                        <parameter id="proportionInvariant.s:HEX" spec="parameter.RealParameter" estimate="false" lower="0.0" name="proportionInvariant" upper="1.0">0.0</parameter>
+                        <substModel id="WAG.HEX" spec="beast.base.evolution.substitutionmodel.WAG"/>
+                    </siteModel>
+                    <branchRateModel id="RelaxedClock.c:HEX" spec="beast.base.evolution.branchratemodel.UCRelaxedClockModel" clock.rate="@ucldMean.c:HEX" rateCategories="@rateCategories.c:HEX" tree="@Tree.t:HEX">
+                        <LogNormal id="LogNormalDistributionModel.c:HEX" S="@ucldStdev.c:HEX" meanInRealSpace="true" name="distr">
+                            <parameter id="LNmean.c" spec="parameter.RealParameter" estimate="false" lower="0.0" name="M" upper="1.0">1.0</parameter>
+                        </LogNormal>
+                    </branchRateModel>
+                </distribution>
+            </distribution>
+        </distribution>
+
+        <operator id="YuleBirthRateScaler.t:HEX" spec="beast.base.evolution.operator.ScaleOperator" parameter="@birthRate.t:HEX" scaleFactor="0.75" weight="3.0"/>
+        <operator id="treeScaler.t:HEX" spec="beast.base.evolution.operator.ScaleOperator" scaleFactor="0.5" tree="@Tree.t:HEX" weight="3.0"/>
+        <operator id="treeRootScaler.t:HEX" spec="beast.base.evolution.operator.ScaleOperator" rootOnly="true" scaleFactor="0.5" tree="@Tree.t:HEX" weight="3.0"/>
+        <operator id="UniformOperator.t:HEX" spec="beast.base.evolution.operator.Uniform" tree="@Tree.t:HEX" weight="30.0"/>
+        <operator id="SubtreeSlide.t:HEX" spec="beast.base.evolution.operator.SubtreeSlide" tree="@Tree.t:HEX" weight="15.0"/>
+        <operator id="narrow.t:HEX" spec="beast.base.evolution.operator.Exchange" tree="@Tree.t:HEX" weight="15.0"/>
+        <operator id="wide.t:HEX" spec="beast.base.evolution.operator.Exchange" isNarrow="false" tree="@Tree.t:HEX" weight="3.0"/>
+        <operator id="WilsonBalding.t:HEX" spec="beast.base.evolution.operator.WilsonBalding" tree="@Tree.t:HEX" weight="3.0"/>
+        <operator id="ucldMeanScaler.c:HEX" spec="beast.base.evolution.operator.ScaleOperator" parameter="@ucldMean.c:HEX" scaleFactor="0.5" weight="1.0"/>
+        <operator id="ucldStdevScaler.c:HEX" spec="beast.base.evolution.operator.ScaleOperator" parameter="@ucldStdev.c:HEX" scaleFactor="0.5" weight="3.0"/>
+        <operator id="CategoriesRandomWalk.c:HEX" spec="beast.base.inference.operator.IntRandomWalkOperator" parameter="@rateCategories.c:HEX" weight="10.0" windowSize="1"/>
+        <operator id="CategoriesSwapOperator.c:HEX" spec="beast.base.inference.operator.SwapOperator" intparameter="@rateCategories.c:HEX" weight="10.0"/>
+        <operator id="CategoriesUniform.c:HEX" spec="beast.base.inference.operator.UniformOperator" parameter="@rateCategories.c:HEX" weight="10.0"/>
+        <operator id="gammaShapeScaler.s:HEX" spec="beast.base.evolution.operator.ScaleOperator" parameter="@gammaShape.s:HEX" scaleFactor="0.5" weight="0.1"/>
+
+        <logger id="tracelog" spec="beast.base.inference.Logger" fileName="HEX.log" logEvery="2000" model="@posterior" sanitiseHeaders="true" sort="smart">
+            <log idref="posterior"/>
+            <log idref="likelihood"/>
+            <log idref="prior"/>
+            <log idref="treeLikelihood.HEX"/>
+            <log id="TreeHeight.t:HEX" spec="beast.base.evolution.tree.TreeStatLogger" tree="@Tree.t:HEX"/>
+            <log idref="ucldMean.c:HEX"/>
+            <log idref="ucldStdev.c:HEX"/>
+            <log idref="gammaShape.s:HEX"/>
+            <log idref="AscoBasidioMRCA.HEX"/>
+        </logger>
+        <logger id="screenlog" spec="beast.base.inference.Logger" logEvery="2000">
+            <log idref="posterior"/>
+            <log idref="likelihood"/>
+            <log idref="prior"/>
+        </logger>
+        <logger id="treelog.t:HEX" spec="beast.base.inference.Logger" fileName="HEX.trees" logEvery="2000" mode="tree">
+            <log id="TreeWithMetaDataLogger.t:HEX" spec="beast.base.evolution.TreeWithMetaDataLogger" branchratemodel="@RelaxedClock.c:HEX" tree="@Tree.t:HEX"/>
+        </logger>
+    </run>
+</beast>

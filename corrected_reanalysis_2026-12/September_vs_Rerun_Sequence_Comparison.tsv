@@ -1,0 +1,181 @@
+# September S1 (04_Supplementary_File_S1_Alignments) vs Dec-07 fresh re-run (RESULTS/S1_Alignments)
+# Source files compared: *_25taxa_raw_homologs.fasta, matched by taxon label, ungapped.
+# Myxozoan candidates (load-bearing): 41/43 shared loci IDENTICAL.
+# All taxa: 159 shared, 96 identical, 63 differ; 16 only in re-run.
+# Identity = positional identity over the longer sequence (quick proxy, not an alignment).
+Family	Taxon	Class	Sep_len	Run_len	Identity	Verdict
+ABC	Amphimedon_queenslandica	reference	1233	1476	0.05	DIFF len (5% over overlap)
+ABC	Aspergillus_fumigatus	reference	1540	1604	0.07	DIFF len (7% over overlap)
+ABC	Caenorhabditis_elegans	reference	1525	1534	0.33	DIFF len (33% over overlap)
+ABC	Candida_albicans	reference	1490	1579	0.06	DIFF len (6% over overlap)
+ABC	Ceratomyxa_sp	myxozoan	134	134	1.00	IDENTICAL
+ABC	Ceratonova_shasta	myxozoan	863	863	1.00	IDENTICAL
+ABC	Cryptococcus_neoformans	reference	1584	1706	0.07	DIFF len (7% over overlap)
+ABC	Danio_rerio	reference	1518	1539	0.20	DIFF len (20% over overlap)
+ABC	Drosophila_melanogaster	reference	1292	1548	0.04	DIFF len (4% over overlap)
+ABC	Ellipsomyxa_sp	myxozoan	1350	1350	1.00	IDENTICAL
+ABC	Fusarium_graminearum	reference	1553	1471	0.06	DIFF len (6% over overlap)
+ABC	Henneguya_salminicola	myxozoan	1121	1121	1.00	IDENTICAL
+ABC	Homo_sapiens	reference	1531	1584	0.05	DIFF len (5% over overlap)
+ABC	Hydra_vulgaris	reference	1455	1455	1.00	IDENTICAL
+ABC	Mnemiopsis_leidyi	reference	1520	1520	1.00	IDENTICAL
+ABC	Mycosarcoma_maydis	reference	1630	1630	1.00	IDENTICAL
+ABC	Myxobolus_sp_MT2024	myxozoan	1179	1179	1.00	IDENTICAL
+ABC	Myxobolus_squamalis	myxozoan	1201	1201	1.00	IDENTICAL
+ABC	Nematostella_vectensis	reference	1467	1467	1.00	IDENTICAL
+ABC	Neurospora_crassa	reference	1470	1662	0.06	DIFF len (6% over overlap)
+ABC	Rhizopus_delemar	reference	1418	1418	1.00	IDENTICAL
+ABC	Saccharomyces_cerevisiae	reference	1515	1564	0.06	DIFF len (6% over overlap)
+ABC	Schizosaccharomyces_pombe	reference	1465	822	0.03	DIFF len (3% over overlap)
+ABC	Sphaeromyxa_zaharoni	myxozoan	901	901	1.00	IDENTICAL
+ABC	Trichoderma_reesei	reference	1549	1340	0.05	DIFF len (5% over overlap)
+AQP	Amphimedon_queenslandica	reference	357	357	1.00	IDENTICAL
+AQP	Aspergillus_fumigatus	reference	347	430	0.06	DIFF len (6% over overlap)
+AQP	Caenorhabditis_elegans	reference	352	352	1.00	IDENTICAL
+AQP	Candida_albicans	reference	351	351	1.00	IDENTICAL
+AQP	Cryptococcus_neoformans	reference	374	371	0.07	DIFF len (7% over overlap)
+AQP	Danio_rerio	reference	356	356	1.00	IDENTICAL
+AQP	Drosophila_melanogaster	reference	419	419	1.00	IDENTICAL
+AQP	Ellipsomyxa_sp	myxozoan	69	69	1.00	IDENTICAL
+AQP	Fusarium_graminearum	reference	347	336	0.06	DIFF len (6% over overlap)
+AQP	Homo_sapiens	reference	353	353	1.00	IDENTICAL
+AQP	Hydra_vulgaris	reference	353	353	1.00	IDENTICAL
+AQP	Mnemiopsis_leidyi	reference	390	390	1.00	IDENTICAL
+AQP	Mycosarcoma_maydis	reference	349	349	1.00	IDENTICAL
+AQP	Myxobolus_sp_MT2024	myxozoan	185	185	1.00	IDENTICAL
+AQP	Myxobolus_squamalis	myxozoan	185	185	1.00	IDENTICAL
+AQP	Nematostella_vectensis	reference	355	355	1.00	IDENTICAL
+AQP	Neurospora_crassa	reference	347	378	0.06	DIFF len (6% over overlap)
+AQP	Rhizopus_delemar	reference	352	352	1.00	IDENTICAL
+AQP	Saccharomyces_cerevisiae	reference	352	669	0.02	DIFF len (2% over overlap)
+AQP	Schizosaccharomyces_pombe	reference	347	347	1.00	IDENTICAL
+AQP	Sphaeromyxa_zaharoni	myxozoan	198	198	1.00	IDENTICAL
+AQP	Trichoderma_reesei	reference	347	314	0.06	DIFF len (6% over overlap)
+CAZyme	Amphimedon_queenslandica	reference	2261	2261	1.00	IDENTICAL
+CAZyme	Aspergillus_fumigatus	reference	2253	2253	1.00	IDENTICAL
+CAZyme	Caenorhabditis_elegans	reference	2198	2198	1.00	IDENTICAL
+CAZyme	Candida_albicans	reference	2216	2216	1.00	IDENTICAL
+CAZyme	Ceratonova_shasta	myxozoan	1356	703	0.02	DIFF len (2% over overlap)
+CAZyme	Cryptococcus_neoformans	reference	2333	1466	0.05	DIFF len (5% over overlap)
+CAZyme	Danio_rerio	reference	2230	2243	0.85	DIFF len (85% over overlap)
+CAZyme	Drosophila_melanogaster	reference	2224	2224	1.00	IDENTICAL
+CAZyme	Ellipsomyxa_sp	myxozoan	2272	2272	1.00	IDENTICAL
+CAZyme	Fusarium_graminearum	reference	2228	1553	0.05	DIFF len (5% over overlap)
+CAZyme	Henneguya_salminicola	myxozoan	2150	2150	1.00	IDENTICAL
+CAZyme	Homo_sapiens	reference	2225	2225	1.00	IDENTICAL
+CAZyme	Hydra_vulgaris	reference	2213	2213	1.00	IDENTICAL
+CAZyme	Mnemiopsis_leidyi	reference	2257	2257	1.00	IDENTICAL
+CAZyme	Mycosarcoma_maydis	reference	2266	2266	1.00	IDENTICAL
+CAZyme	Myxobolus_sp_MT2024	myxozoan	934	934	0.05	same-len diff (5%)
+CAZyme	Myxobolus_squamalis	myxozoan	736	736	1.00	IDENTICAL
+CAZyme	Nematostella_vectensis	reference	2250	2250	1.00	IDENTICAL
+CAZyme	Neurospora_crassa	reference	1832	1736	0.06	DIFF len (6% over overlap)
+CAZyme	Rhizopus_delemar	reference	2267	2272	0.14	DIFF len (14% over overlap)
+CAZyme	Saccharomyces_cerevisiae	reference	2214	2214	1.00	IDENTICAL
+CAZyme	Schizosaccharomyces_pombe	reference	2244	2244	1.00	IDENTICAL
+CAZyme	Sphaeromyxa_zaharoni	myxozoan	2072	2072	1.00	IDENTICAL
+CAZyme	Trichoderma_reesei	reference	2221	1557	0.04	DIFF len (4% over overlap)
+FLY	Amphimedon_queenslandica	reference		229		only in re-run
+FLY	Aspergillus_fumigatus	reference		194		only in re-run
+FLY	Caenorhabditis_elegans	reference		507		only in re-run
+FLY	Candida_albicans	reference		219		only in re-run
+FLY	Danio_rerio	reference		242		only in re-run
+FLY	Drosophila_melanogaster	reference	103	1045	0.00	DIFF len (0% over overlap)
+FLY	Fusarium_graminearum	reference		217		only in re-run
+FLY	Homo_sapiens	reference	703	894	0.17	DIFF len (17% over overlap)
+FLY	Hydra_vulgaris	reference	527	222	0.03	DIFF len (3% over overlap)
+FLY	Mnemiopsis_leidyi	reference	230	227	0.04	DIFF len (4% over overlap)
+FLY	Mycosarcoma_maydis	reference		226		only in re-run
+FLY	Myxobolus_sp_MT2024	myxozoan	445	445	1.00	IDENTICAL
+FLY	Myxobolus_squamalis	myxozoan	61	61	1.00	IDENTICAL
+FLY	Nematostella_vectensis	reference		215		only in re-run
+FLY	Neurospora_crassa	reference		290		only in re-run
+FLY	Rhizopus_delemar	reference		192		only in re-run
+FLY	Saccharomyces_cerevisiae	reference		354		only in re-run
+FLY	Schizosaccharomyces_pombe	reference		229		only in re-run
+FLY	Sphaeromyxa_zaharoni	myxozoan	358	358	1.00	IDENTICAL
+FLY	Trichoderma_reesei	reference		252		only in re-run
+HEX	Amphimedon_queenslandica	reference	441	441	1.00	IDENTICAL
+HEX	Aspergillus_fumigatus	reference	490	657	0.05	DIFF len (5% over overlap)
+HEX	Caenorhabditis_elegans	reference	495	500	0.05	DIFF len (5% over overlap)
+HEX	Candida_albicans	reference	472	493	0.04	DIFF len (4% over overlap)
+HEX	Ceratonova_shasta	myxozoan	431	431	1.00	IDENTICAL
+HEX	Cryptococcus_neoformans	reference	557	557	1.00	IDENTICAL
+HEX	Danio_rerio	reference	918	919	0.31	DIFF len (31% over overlap)
+HEX	Drosophila_melanogaster	reference	486	486	1.00	IDENTICAL
+HEX	Ellipsomyxa_sp	myxozoan	400	400	1.00	IDENTICAL
+HEX	Fusarium_graminearum	reference	492	549	0.07	DIFF len (7% over overlap)
+HEX	Henneguya_salminicola	myxozoan	432	432	1.00	IDENTICAL
+HEX	Homo_sapiens	reference	889	889	1.00	IDENTICAL
+HEX	Hydra_vulgaris	reference	461	461	1.00	IDENTICAL
+HEX	Mnemiopsis_leidyi	reference	510	510	1.00	IDENTICAL
+HEX	Mycosarcoma_maydis	reference	474	515	0.04	DIFF len (4% over overlap)
+HEX	Myxobolus_sp_MT2024	myxozoan	436	436	1.00	IDENTICAL
+HEX	Myxobolus_squamalis	myxozoan	385	385	1.00	IDENTICAL
+HEX	Nematostella_vectensis	reference	440	440	1.00	IDENTICAL
+HEX	Neurospora_crassa	reference	489	770	0.05	DIFF len (5% over overlap)
+HEX	Rhizopus_delemar	reference	476	476	1.00	IDENTICAL
+HEX	Saccharomyces_cerevisiae	reference	500	500	0.61	same-len diff (61%)
+HEX	Schizosaccharomyces_pombe	reference	484	484	1.00	IDENTICAL
+HEX	Sphaeromyxa_zaharoni	myxozoan	434	434	1.00	IDENTICAL
+HEX	Trichoderma_reesei	reference	492	492	1.00	IDENTICAL
+PFK	Amphimedon_queenslandica	reference	846	846	1.00	IDENTICAL
+PFK	Aspergillus_fumigatus	reference	808	808	1.00	IDENTICAL
+PFK	Caenorhabditis_elegans	reference	814	814	1.00	IDENTICAL
+PFK	Candida_albicans	reference	946	987	0.06	DIFF len (6% over overlap)
+PFK	Ceratonova_shasta	myxozoan	331	331	1.00	IDENTICAL
+PFK	Cryptococcus_neoformans	reference	915	915	1.00	IDENTICAL
+PFK	Danio_rerio	reference	410	779	0.03	DIFF len (3% over overlap)
+PFK	Drosophila_melanogaster	reference	788	788	0.98	same-len diff (98%)
+PFK	Ellipsomyxa_sp	myxozoan	757	757	1.00	IDENTICAL
+PFK	Fusarium_graminearum	reference	783	783	1.00	IDENTICAL
+PFK	Henneguya_salminicola	myxozoan	315	315	1.00	IDENTICAL
+PFK	Homo_sapiens	reference	780	784	0.05	DIFF len (5% over overlap)
+PFK	Hydra_vulgaris	reference	855	855	1.00	IDENTICAL
+PFK	Mycosarcoma_maydis	reference	867	867	1.00	IDENTICAL
+PFK	Myxobolus_sp_MT2024	myxozoan	602	602	1.00	IDENTICAL
+PFK	Myxobolus_squamalis	myxozoan	639	639	1.00	IDENTICAL
+PFK	Nematostella_vectensis	reference	830	830	1.00	IDENTICAL
+PFK	Neurospora_crassa	reference	845	845	1.00	IDENTICAL
+PFK	Rhizopus_delemar	reference	879	880	0.07	DIFF len (7% over overlap)
+PFK	Saccharomyces_cerevisiae	reference	987	987	1.00	IDENTICAL
+PFK	Schizosaccharomyces_pombe	reference	942	942	1.00	IDENTICAL
+PFK	Sphaeromyxa_zaharoni	myxozoan	602	602	1.00	IDENTICAL
+PFK	Trichoderma_reesei	reference	788	788	1.00	IDENTICAL
+PRX	Amphimedon_queenslandica	reference	250	250	1.00	IDENTICAL
+PRX	Aspergillus_fumigatus	reference	213	267	0.08	DIFF len (8% over overlap)
+PRX	Caenorhabditis_elegans	reference	195	199	0.05	DIFF len (5% over overlap)
+PRX	Candida_albicans	reference	196	263	0.04	DIFF len (4% over overlap)
+PRX	Cryptococcus_neoformans	reference	197	259	0.02	DIFF len (2% over overlap)
+PRX	Danio_rerio	reference	199	199	1.00	IDENTICAL
+PRX	Drosophila_melanogaster	reference	242	194	0.05	DIFF len (5% over overlap)
+PRX	Ellipsomyxa_sp	myxozoan	204	204	1.00	IDENTICAL
+PRX	Fusarium_graminearum	reference	204	226	0.05	DIFF len (5% over overlap)
+PRX	Henneguya_salminicola	myxozoan	162	162	1.00	IDENTICAL
+PRX	Homo_sapiens	reference	199	198	0.13	DIFF len (13% over overlap)
+PRX	Hydra_vulgaris	reference	238	241	0.09	DIFF len (9% over overlap)
+PRX	Mnemiopsis_leidyi	reference	212	242	0.05	DIFF len (5% over overlap)
+PRX	Mycosarcoma_maydis	reference		221		only in re-run
+PRX	Myxobolus_sp_MT2024	myxozoan	183	183	1.00	IDENTICAL
+PRX	Myxobolus_squamalis	myxozoan	64	64	1.00	IDENTICAL
+PRX	Nematostella_vectensis	reference	196	243	0.05	DIFF len (5% over overlap)
+PRX	Neurospora_crassa	reference	225	229	0.03	DIFF len (3% over overlap)
+PRX	Rhizopus_delemar	reference	201	154	0.05	DIFF len (5% over overlap)
+PRX	Saccharomyces_cerevisiae	reference	196	301	0.05	DIFF len (5% over overlap)
+PRX	Schizosaccharomyces_pombe	reference	192	192	1.00	IDENTICAL
+PRX	Sphaeromyxa_zaharoni	myxozoan	157	157	1.00	IDENTICAL
+PRX	Trichoderma_reesei	reference		1103		only in re-run
+SRP	Amphimedon_queenslandica	reference		535		only in re-run
+SRP	Caenorhabditis_elegans	reference	366	823	0.02	DIFF len (2% over overlap)
+SRP	Ceratonova_shasta	myxozoan	373	373	1.00	IDENTICAL
+SRP	Danio_rerio	reference	384	479	0.06	DIFF len (6% over overlap)
+SRP	Drosophila_melanogaster	reference	374	649	0.05	DIFF len (5% over overlap)
+SRP	Ellipsomyxa_sp	myxozoan	320	320	1.00	IDENTICAL
+SRP	Henneguya_salminicola	myxozoan	325	325	1.00	IDENTICAL
+SRP	Homo_sapiens	reference	376	505	0.03	DIFF len (3% over overlap)
+SRP	Hydra_vulgaris	reference	380	380	1.00	IDENTICAL
+SRP	Mnemiopsis_leidyi	reference	404	398	0.07	DIFF len (7% over overlap)
+SRP	Myxobolus_sp_MT2024	myxozoan	368	368	1.00	IDENTICAL
+SRP	Myxobolus_squamalis	myxozoan	296	296	1.00	IDENTICAL
+SRP	Nematostella_vectensis	reference	424	386	0.04	DIFF len (4% over overlap)
+SRP	Sphaeromyxa_zaharoni	myxozoan	321	321	1.00	IDENTICAL

@@ -1,0 +1,161 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: S1/PRX_25taxa_trimmed.fasta
+Type of analysis: tree reconstruction
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 23 sequences with 164 amino-acid sites
+Number of constant sites: 3 (= 1.82927% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 3 (= 1.82927% of all sites)
+Number of parsimony informative sites: 149
+Number of distinct site patterns: 164
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: WAG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.8002
+
+ Category  Relative_rate  Proportion
+  1         0.3732         0.2500
+  2         0.7198         0.2500
+  3         1.0813         0.2500
+  4         1.8256         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -4796.6466 (s.e. 151.6590)
+Unconstrained log-likelihood (without tree): -836.3781
+Number of free parameters (#branches + #model parameters): 44
+Akaike information criterion (AIC) score: 9681.2932
+Corrected Akaike information criterion (AICc) score: 9714.5705
+Bayesian information criterion (BIC) score: 9817.6873
+
+Total tree length (sum of branch lengths): 13.4947
+Sum of internal branch lengths: 6.0231 (44.6332% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0061) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Ellipsomyxa_sp_PRX' is drawn at root
+
++-----Ellipsomyxa_sp_PRX
+|
+|                                      +----------Henneguya_salminicola_PRX
+|               +----------------------|
+|               |                      +------------Neurospora_crassa_PRX
+|        +------|
+|        |      |                  +----------------Candida_albicans_PRX
+|        |      +------------------|
+|        |                         +--------------------Cryptococcus_neoformans_PRX
+|  +-----|
+|  |     |                                       +-------------Sphaeromyxa_zaharoni_PRX
+|  |     |  +------------------------------------|
+|  |     |  |                                    +--Saccharomyces_cerevisiae_PRX
+|  |     +**|
+|  |        |                +---Aspergillus_fumigatus_PRX
+|  |        +----------------|
+|  |                         |     +--Fusarium_graminearum_PRX
+|  |                         |  +--|
+|  |                         |  |  +--Trichoderma_reesei_PRX
+|  |                         +--|
+|  |                            +-----Mycosarcoma_maydis_PRX
++--|
+|  +---------Myxobolus_sp_MT2024_PRX
+|
+|                    +---------Myxobolus_squamalis_PRX
+|                 +--|
+|                 |  +--Danio_rerio_PRX
+|              +--|
+|              |  +--Homo_sapiens_PRX
+|           +--|
+|           |  +---Drosophila_melanogaster_PRX
+|        +--|
+|        |  |     +--Amphimedon_queenslandica_PRX
+|        |  |  +--|
+|        |  |  |  +--Mnemiopsis_leidyi_PRX
+|        |  +--|
+|        |     +--Hydra_vulgaris_PRX
+|     +--|
+|     |  +--Nematostella_vectensis_PRX
+|  +--|
+|  |  |  +----Schizosaccharomyces_pombe_PRX
+|  |  +--|
+|  |     +--Caenorhabditis_elegans_PRX
++--|
+   +--Rhizopus_delemar_PRX
+
+Tree in newick format:
+
+(Ellipsomyxa_sp_PRX:0.3148845290,((((Henneguya_salminicola_PRX:0.5399496854,Neurospora_crassa_PRX:0.6626019183):1.1194708013,(Candida_albicans_PRX:0.8508350446,Cryptococcus_neoformans_PRX:1.0249126955):0.9525182231):0.3573860242,((Sphaeromyxa_zaharoni_PRX:0.7186755774,Saccharomyces_cerevisiae_PRX:0.1251108685):1.7969271675,(Aspergillus_fumigatus_PRX:0.2170532191,((Fusarium_graminearum_PRX:0.0845654789,Trichoderma_reesei_PRX:0.1084388572):0.0398182235,Mycosarcoma_maydis_PRX:0.2957631527):0.0797970625):0.8240320208):0.0000022229):0.3131225372,Myxobolus_sp_MT2024_PRX:0.4900755820):0.0575812317,(((((((Myxobolus_squamalis_PRX:0.5230395488,Danio_rerio_PRX:0.0360532372):0.0689797429,Homo_sapiens_PRX:0.1388581103):0.0353151904,Drosophila_melanogaster_PRX:0.2117397835):0.0404689933,((Amphimedon_queenslandica_PRX:0.1514324982,Mnemiopsis_leidyi_PRX:0.1211089013):0.0514980083,Hydra_vulgaris_PRX:0.0915312202):0.0467842781):0.0195939964,Nematostella_vectensis_PRX:0.1709947063):0.0398210923,(Schizosaccharomyces_pombe_PRX:0.2865008344,Caenorhabditis_elegans_PRX:0.1451082436):0.0220501138):0.0430218575,Rhizopus_delemar_PRX:0.1623603689):0.1149481002);
+
+
+USER TREES
+----------
+
+See S2/PRX_topology_test.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH    p-WKH    p-WSH       c-ELW       p-AU
+-------------------------------------------------------------------------------------------
+  1 -4777.467226       0   0.995 +  0.995 +      1 +  0.995 +      1 +     0.995 +        1 + 
+  2 -4915.576343  138.11       0 -      0 -      0 -      0 -      0 -  4.55e-27 - 2.57e-50 - 
+  3 -4814.019285  36.552   0.005 - 0.0052 - 0.0548 + 0.0052 - 0.0083 -   0.00492 -  0.00418 - 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+p-WKH   : p-value of weighted KH test.
+p-WSH   : p-value of weighted SH test.
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t S2/PRX_topology_test.treefile -m "WAG+G4{2.80021}" --length 164
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s S1/PRX_25taxa_trimmed.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s S1/PRX_25taxa_trimmed.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec  7 19:47:20 2026
+Total CPU time used: 0.744 seconds (0h:0m:0s)
+Total wall-clock time used: 0.402 seconds (0h:0m:0s)
+

@@ -1,0 +1,185 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: S1/ABC_25taxa_trimmed.fasta
+Type of analysis: tree reconstruction
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 25 sequences with 924 amino-acid sites
+Number of constant sites: 27 (= 2.92208% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 27 (= 2.92208% of all sites)
+Number of parsimony informative sites: 837
+Number of distinct site patterns: 917
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+F+I+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0733
+  pi(R) = 0.0499
+  pi(N) = 0.0420
+  pi(D) = 0.0438
+  pi(C) = 0.0107
+  pi(Q) = 0.0355
+  pi(E) = 0.0460
+  pi(G) = 0.0646
+  pi(H) = 0.0134
+  pi(I) = 0.0898
+  pi(L) = 0.1264
+  pi(K) = 0.0506
+  pi(M) = 0.0215
+  pi(F) = 0.0506
+  pi(P) = 0.0277
+  pi(S) = 0.0822
+  pi(T) = 0.0535
+  pi(W) = 0.0113
+  pi(Y) = 0.0294
+  pi(V) = 0.0775
+
+Model of rate heterogeneity: Invar+Gamma with 4 categories
+Proportion of invariable sites: 0.0081
+Gamma shape alpha: 1.5927
+
+ Category  Relative_rate  Proportion
+  0         0              0.0081
+  1         0.2412         0.2480
+  2         0.6082         0.2480
+  3         1.0640         0.2480
+  4         2.1191         0.2480
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -34338.0869 (s.e. 470.4628)
+Unconstrained log-likelihood (without tree): -6298.6396
+Number of free parameters (#branches + #model parameters): 68
+Akaike information criterion (AIC) score: 68812.1739
+Corrected Akaike information criterion (AICc) score: 68823.1493
+Bayesian information criterion (BIC) score: 69140.5263
+
+Total tree length (sum of branch lengths): 23.9850
+Sum of internal branch lengths: 8.7313 (36.4031% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Ceratomyxa_sp_ABC' is drawn at root
+
++-----Ceratomyxa_sp_ABC
+|
+|                       +----Ceratonova_shasta_ABC
+|                    +--|
+|                    |  |          +--Henneguya_salminicola_ABC
+|                    |  |       +--|
+|                    |  |       |  +--Myxobolus_squamalis_ABC
+|                    |  |  +----|
+|                    |  |  |    +----Myxobolus_sp_MT2024_ABC
+|                    |  +--|
+|                    |     +---Sphaeromyxa_zaharoni_ABC
+|                 +--|
+|                 |  +-----Ellipsomyxa_sp_ABC
+|              +--|
+|              |  |                                              +---Aspergillus_fumigatus_ABC
+|              |  |                   +--------------------------|
+|              |  |                   |                          +--Neurospora_crassa_ABC
+|              |  |                +--|
+|              |  |                |  +--------------------------------Schizosaccharomyces_pombe_ABC
+|              |  |             +--|
+|              |  |             |  +--------------------Trichoderma_reesei_ABC
+|              |  |     +-------|
+|              |  |     |       |                                  +--------Fusarium_graminearum_ABC
+|              |  |     |       +----------------------------------|
+|              |  |     |                                          +-------Saccharomyces_cerevisiae_ABC
+|              |  |  +--|
+|              |  |  |  +----------Cryptococcus_neoformans_ABC
+|              |  +--|
+|              |     +----Mnemiopsis_leidyi_ABC
+|           +--|
+|           |  +----Hydra_vulgaris_ABC
+|        +--|
+|        |  |     +----Candida_albicans_ABC
+|        |  |  +--|
+|        |  |  |  +----Mycosarcoma_maydis_ABC
+|        |  +--|
+|        |     +--Rhizopus_delemar_ABC
+|     +--|
+|     |  |  +---Amphimedon_queenslandica_ABC
+|     |  +--|
+|     |     +--Nematostella_vectensis_ABC
+|  +--|
+|  |  |  +----Caenorhabditis_elegans_ABC
+|  |  +--|
+|  |     +--Drosophila_melanogaster_ABC
++--|
+|  +--Homo_sapiens_ABC
+|
++--Danio_rerio_ABC
+
+Tree in newick format:
+
+(Ceratomyxa_sp_ABC:0.5993615185,((((((((Ceratonova_shasta_ABC:0.4585235633,(((Henneguya_salminicola_ABC:0.2703758989,Myxobolus_squamalis_ABC:0.2496482252):0.1246196762,Myxobolus_sp_MT2024_ABC:0.5193634711):0.4757495871,Sphaeromyxa_zaharoni_ABC:0.3590921633):0.0761627877):0.0537666660,Ellipsomyxa_sp_ABC:0.6055160022):0.2909145556,((((((Aspergillus_fumigatus_ABC:0.3841778075,Neurospora_crassa_ABC:0.3327520992):2.4545728233,Schizosaccharomyces_pombe_ABC:2.9162689528):0.2925427547,Trichoderma_reesei_ABC:1.9102734722):0.0955077366,(Fusarium_graminearum_ABC:0.8507625843,Saccharomyces_cerevisiae_ABC:0.7621967768):3.1140389033):0.7344598587,Cryptococcus_neoformans_ABC:1.0206738726):0.1335171397,Mnemiopsis_leidyi_ABC:0.4885412706):0.0990418921):0.0674671013,Hydra_vulgaris_ABC:0.4847273396):0.0123026668,((Candida_albicans_ABC:0.4458203952,Mycosarcoma_maydis_ABC:0.4966382918):0.1215312882,Rhizopus_delemar_ABC:0.2723485341):0.2120059539):0.0297544084,(Amphimedon_queenslandica_ABC:0.3775903959,Nematostella_vectensis_ABC:0.3379988197):0.0625179717):0.0731424715,(Caenorhabditis_elegans_ABC:0.4579855081,Drosophila_melanogaster_ABC:0.2732052525):0.0493322770):0.0966729373,Homo_sapiens_ABC:0.2355435231):0.0616359143,Danio_rerio_ABC:0.1443116515);
+
+
+USER TREES
+----------
+
+See S2/ABC_topology_test.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH    p-WKH    p-WSH       c-ELW       p-AU
+-------------------------------------------------------------------------------------------
+  1 -34286.37797       0   0.592 +  0.598 +      1 +  0.598 +  0.799 +     0.593 +        1 + 
+  2 -34291.57008  5.1921   0.408 +  0.402 +  0.577 +  0.402 +  0.564 +     0.407 +     0.39 + 
+  3 -34374.73589  88.358  0.0001 - 0.0005 - 0.0019 - 0.0005 -  0.001 -    0.0001 - 0.000393 - 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+p-WKH   : p-value of weighted KH test.
+p-WSH   : p-value of weighted SH test.
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t S2/ABC_topology_test.treefile -m "LG+F+I{0.00808139}+G4{1.59269}" --length 924
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s S1/ABC_25taxa_trimmed.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s S1/ABC_25taxa_trimmed.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec  7 19:46:25 2026
+Total CPU time used: 22.6 seconds (0h:0m:22s)
+Total wall-clock time used: 6.39 seconds (0h:0m:6s)
+

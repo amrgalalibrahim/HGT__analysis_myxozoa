@@ -1,0 +1,348 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: S1/CAZyme_25taxa_trimmed.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 24 sequences with 1649 amino-acid sites
+Number of constant sites: 61 (= 3.69921% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 61 (= 3.69921% of all sites)
+Number of parsimony informative sites: 1297
+Number of distinct site patterns: 1638
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: LG+R3
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+LG+R3            -43966.393   88030.786 +   0.0933   88033.850 +    0.102   88295.774 +    0.645
+LG+I+R3          -43963.286   88026.572 +    0.767   88029.763 +    0.787   88296.968 +    0.355
+LG+R4            -43966.397   88034.794 -   0.0126   88038.116 -   0.0121   88310.598 - 0.000389
+LG+I+R4          -43963.291   88030.582 +    0.103   88034.036 +    0.093   88311.794 - 0.000214
+LG+F+R3          -43950.582   88037.164 -  0.00384   88043.103 - 0.000998   88404.903 - 1.29e-24
+LG+F+I+R3        -43947.943   88033.887 -   0.0198   88040.005 -   0.0047   88407.034 - 4.46e-25
+LG+G4            -44036.285   88164.569 -  8.3e-31   88167.268 - 1.09e-30   88413.334 - 1.91e-26
+LG+I+G4          -44036.021   88166.043 - 3.97e-31   88168.861 - 4.91e-31   88420.215 - 6.13e-28
+Q.PFAM+R3        -44040.369   88178.738 - 6.96e-34   88181.802 - 7.61e-34   88443.726 - 4.81e-33
+Q.PFAM+I+R3      -44037.870   88175.739 - 3.12e-33   88178.931 -  3.2e-33   88446.135 - 1.44e-33
+Q.PFAM+F+R3      -44002.942   88141.885 -    7e-26   88147.824 - 1.82e-26   88509.624 - 2.36e-47
+Q.PFAM+F+I+R3    -44000.991   88139.981 - 1.81e-25   88146.099 - 4.31e-26   88513.128 - 4.09e-48
+Q.YEAST+R3       -44122.997   88343.995 - 9.07e-70   88347.059 - 9.91e-70   88608.983 - 6.26e-69
+Q.YEAST+I+R3     -44120.550   88341.100 - 3.85e-69   88344.292 - 3.95e-69   88611.497 - 1.78e-69
+LG+I+R2          -44131.811   88359.622 - 3.66e-73   88362.562 - 4.26e-73   88619.202 - 3.78e-71
+LG+R2            -44144.096   88382.193 -  4.6e-78   88385.011 - 5.69e-78   88636.365 - 7.09e-75
+Q.INSECT+R3      -44160.435   88418.869 -    5e-86   88421.933 - 5.46e-86   88683.857 - 3.45e-85
+Q.INSECT+I+R3    -44157.518   88415.037 - 3.39e-85   88418.228 - 3.48e-85   88685.433 - 1.57e-85
+RTREV+F+R3       -44106.167   88348.335 - 1.04e-70   88354.274 - 2.69e-71   88716.074 - 3.49e-92
+RTREV+F+I+R3     -44103.507   88345.014 - 5.44e-70   88351.132 - 1.29e-70   88718.161 - 1.23e-92
+Q.YEAST+F+R3     -44116.235   88368.469 - 4.39e-75   88374.409 - 1.14e-75   88736.208 - 1.48e-96
+Q.YEAST+F+I+R3   -44113.655   88365.311 - 2.13e-74   88371.429 - 5.06e-75   88738.458 - 4.81e-97
+WAG+F+R3         -44209.916   88555.832 - 9.07e-116   88561.771 - 2.35e-116   88923.571 - 3.05e-137
+WAG+F+I+R3       -44206.767   88551.535 - 7.77e-115   88557.653 - 1.85e-115   88924.682 - 1.75e-137
+WAG+I+R3         -44302.075   88704.150 - 5.63e-148   88707.341 - 5.78e-148   88974.546 - 2.61e-148
+WAG+R3           -44306.023   88710.047 - 2.95e-149   88713.111 - 3.23e-149   88975.035 - 2.04e-148
+Q.INSECT+F+R3    -44275.572   88687.144 - 2.78e-144   88693.083 - 7.21e-145   89054.883 - 9.35e-166
+Q.INSECT+F+I+R3  -44272.383   88682.765 - 2.48e-143   88688.883 - 5.89e-144   89055.912 - 5.59e-166
+VT+R3            -44373.393   88844.787 - 1.63e-178   88847.851 - 1.78e-178   89109.775 - 1.13e-177
+VT+I+R3          -44371.465   88842.930 - 4.12e-178   88846.122 - 4.23e-178   89113.326 - 1.91e-178
+RTREV+R3         -44404.479   88906.958 - 5.14e-192   88910.023 - 5.63e-192   89171.947 - 3.55e-191
+RTREV+I+R3       -44401.139   88902.278 - 5.34e-191   88905.469 - 5.48e-191   89172.674 - 2.47e-191
+BLOSUM62+R3      -44410.476   88918.952 - 1.28e-194   88922.017 - 1.4e-194   89183.941 - 8.84e-194
+BLOSUM62+I+R3    -44408.727   88917.454 - 2.71e-194   88920.645 - 2.78e-194   89187.850 - 1.25e-194
+CPREV+F+I+R3     -44339.839   88817.679 - 1.25e-172   88823.797 - 2.98e-173   89190.826 - 2.83e-195
+CPREV+F+R3       -44345.040   88826.080 - 1.88e-174   88832.019 - 4.88e-175   89193.819 - 6.33e-196
+VT+F+R3          -44355.359   88846.717 - 6.2e-179   88852.656 - 1.61e-179   89214.456 - 2.09e-200
+VT+F+I+R3        -44353.753   88845.506 - 1.14e-178   88851.623 - 2.7e-179   89218.652 - 2.56e-201
+CPREV+I+R3       -44452.959   89005.917 - 1.67e-213   89009.109 - 1.71e-213   89276.314 - 7.72e-214
+CPREV+R3         -44457.659   89013.317 - 4.13e-215   89016.382 - 4.51e-215   89278.306 - 2.85e-214
+BLOSUM62+F+R3    -44403.284   88942.569 - 9.52e-200   88948.508 - 2.47e-200   89310.308 - 3.21e-221
+BLOSUM62+F+I+R3  -44401.664   88941.329 - 1.77e-199   88947.447 - 4.2e-200   89314.476 - 3.99e-222
+PMB+R3           -44503.385   89104.769 - 5.72e-235   89107.834 - 6.25e-235   89369.758 - 3.95e-234
+PMB+I+R3         -44502.009   89104.019 - 8.32e-235   89107.210 - 8.54e-235   89374.415 - 3.85e-235
+PMB+F+R3         -44484.469   89104.938 - 5.26e-235   89110.877 - 1.37e-235   89472.677 - 1.77e-256
+PMB+F+I+R3       -44483.092   89104.183 - 7.66e-235   89110.301 - 1.82e-235   89477.330 - 1.73e-257
+Q.PLANT+I+R3     -44593.909   89287.818 - 1.02e-274   89291.010 - 1.05e-274   89558.215 - 4.72e-275
+Q.PLANT+R3       -44598.131   89294.261 - 4.07e-276   89297.326 - 4.45e-276   89559.250 - 2.81e-275
+JTTDCMUT+I+R3    -44648.327   89396.654 - 2.37e-298   89399.846 - 2.43e-298   89667.051 - 1.1e-298
+JTTDCMUT+R3      -44652.322   89402.644 - 1.19e-299   89405.708 - 1.3e-299   89667.632 - 8.2e-299
+JTT+I+R3         -44660.406   89420.811 - 1.35e-303   89424.003 - 1.38e-303   89691.207 - 6.23e-304
+JTT+R3           -44664.424   89426.849 - 6.59e-305   89429.913 - 7.2e-305   89691.837 - 4.55e-304
+Q.PLANT+F+I+R3   -44629.950   89397.900 - 1.27e-298   89404.018 - 3.02e-299   89771.047 - 2.87e-321
+Q.PLANT+F+R3     -44634.177   89404.355 - 5.05e-300   89410.294 - 1.31e-300   89772.094 - 1.7e-321
+MTZOA+F+I+R3     -44634.569   89407.138 - 1.26e-300   89413.256 - 2.98e-301   89780.285 - 2.96e-323
+MTZOA+F+R3       -44639.793   89415.585 - 1.84e-302   89421.524 - 4.78e-303   89783.324 - 4.94e-324
+JTTDCMUT+F+R3    -44640.296   89416.591 - 1.11e-302   89422.530 - 2.89e-303   89784.330 - 4.94e-324
+JTTDCMUT+F+I+R3  -44636.632   89411.264 - 1.6e-301   89417.382 - 3.79e-302   89784.411 - 4.94e-324
+JTT+F+R3         -44655.289   89446.578 - 3.42e-309   89452.518 - 8.89e-310   89814.317 -        0
+JTT+F+I+R3       -44651.612   89441.225 - 4.98e-308   89447.342 - 1.18e-308   89814.371 -        0
+MTINV+F+I+R3     -44654.906   89447.811 - 1.85e-309   89453.929 - 4.39e-310   89820.958 -        0
+MTINV+F+R3       -44659.068   89454.137 - 7.82e-311   89460.076 - 2.03e-311   89821.876 -        0
+DAYHOFF+F+I+R3   -44766.927   89671.853 -        0   89677.971 -        0   90045.000 -        0
+DCMUT+F+I+R3     -44767.758   89673.515 -        0   89679.633 -        0   90046.662 -        0
+DAYHOFF+F+R3     -44773.560   89683.120 -        0   89689.059 -        0   90050.859 -        0
+DCMUT+F+R3       -44774.342   89684.684 -        0   89690.623 -        0   90052.423 -        0
+DAYHOFF+I+R3     -44956.354   90012.708 -        0   90015.900 -        0   90283.104 -        0
+DCMUT+I+R3       -44957.548   90015.095 -        0   90018.287 -        0   90285.492 -        0
+DAYHOFF+R3       -44963.575   90025.149 -        0   90028.214 -        0   90290.138 -        0
+DCMUT+R3         -44964.747   90027.494 -        0   90030.559 -        0   90292.483 -        0
+MTREV+F+I+R3     -44906.576   89951.151 -        0   89957.269 -        0   90324.298 -        0
+MTREV+F+R3       -44910.363   89956.727 -        0   89962.666 -        0   90324.465 -        0
+MTMET+F+I+R3     -45012.729   90163.458 -        0   90169.575 -        0   90536.604 -        0
+MTMET+F+R3       -45016.989   90169.978 -        0   90175.917 -        0   90537.717 -        0
+MTART+F+I+R3     -45054.391   90246.783 -        0   90252.900 -        0   90619.929 -        0
+MTART+F+R3       -45061.168   90258.335 -        0   90264.274 -        0   90626.074 -        0
+Q.MAMMAL+I+R3    -45224.695   90549.390 -        0   90552.581 -        0   90819.786 -        0
+Q.MAMMAL+R3      -45230.219   90558.438 -        0   90561.502 -        0   90823.426 -        0
+Q.MAMMAL+F+I+R3  -45236.255   90610.510 -        0   90616.628 -        0   90983.657 -        0
+Q.MAMMAL+F+R3    -45240.622   90617.243 -        0   90623.182 -        0   90984.982 -        0
+FLU+F+R3         -45241.541   90619.082 -        0   90625.021 -        0   90986.821 -        0
+FLU+F+I+R3       -45237.996   90613.992 -        0   90620.109 -        0   90987.138 -        0
+LG+I             -45342.776   90777.552 -        0   90780.251 -        0   91026.317 -        0
+FLU+R3           -45344.084   90786.168 -        0   90789.233 -        0   91051.156 -        0
+FLU+I+R3         -45340.456   90780.911 -        0   90784.103 -        0   91051.307 -        0
+LG               -45412.424   90914.848 -        0   90917.430 -        0   91158.204 -        0
+Q.BIRD+I+R3      -45545.004   91190.007 -        0   91193.199 -        0   91460.404 -        0
+Q.BIRD+R3        -45551.474   91200.948 -        0   91204.013 -        0   91465.937 -        0
+HIVB+F+I+R3      -45542.737   91223.475 -        0   91229.592 -        0   91596.621 -        0
+HIVB+F+R3        -45549.774   91235.548 -        0   91241.488 -        0   91603.287 -        0
+Q.BIRD+F+I+R3    -45594.674   91327.348 -        0   91333.466 -        0   91700.495 -        0
+Q.BIRD+F+R3      -45600.251   91336.502 -        0   91342.441 -        0   91704.241 -        0
+HIVB+I+R3        -45705.507   91511.013 -        0   91514.205 -        0   91781.410 -        0
+HIVB+R3          -45711.964   91521.928 -        0   91524.992 -        0   91786.916 -        0
+MTVER+F+I+R3     -45649.863   91437.725 -        0   91443.843 -        0   91810.872 -        0
+MTVER+F+R3       -45657.283   91450.566 -        0   91456.505 -        0   91818.305 -        0
+MTZOA+I+R3       -45838.474   91776.947 -        0   91780.139 -        0   92047.344 -        0
+MTZOA+R3         -45842.271   91782.542 -        0   91785.606 -        0   92047.530 -        0
+MTMAM+F+I+R3     -45889.239   91916.477 -        0   91922.595 -        0   92289.624 -        0
+MTMAM+F+R3       -45895.426   91926.852 -        0   91932.791 -        0   92294.591 -        0
+FLAVI+F+I+R3     -46250.720   92639.440 -        0   92645.558 -        0   93012.586 -        0
+FLAVI+F+R3       -46261.234   92658.468 -        0   92664.407 -        0   93026.207 -        0
+FLAVI+I+R3       -46486.951   93073.902 -        0   93077.093 -        0   93344.298 -        0
+FLAVI+R3         -46497.174   93092.347 -        0   93095.412 -        0   93357.336 -        0
+MTMET+R3         -46500.885   93099.770 -        0   93102.834 -        0   93364.758 -        0
+MTMET+I+R3       -46497.726   93095.452 -        0   93098.644 -        0   93365.848 -        0
+MTINV+R3         -46571.176   93240.352 -        0   93243.417 -        0   93505.340 -        0
+MTINV+I+R3       -46569.361   93238.722 -        0   93241.914 -        0   93509.118 -        0
+MTREV+I+R3       -46619.928   93339.856 -        0   93343.048 -        0   93610.252 -        0
+MTREV+R3         -46623.852   93345.705 -        0   93348.769 -        0   93610.693 -        0
+MTART+I+R3       -46638.974   93377.948 -        0   93381.140 -        0   93648.344 -        0
+MTART+R3         -46643.128   93384.256 -        0   93387.321 -        0   93649.244 -        0
+HIVW+F+I+R3      -46808.345   93754.691 -        0   93760.809 -        0   94127.838 -        0
+HIVW+F+R3        -46821.623   93779.246 -        0   93785.185 -        0   94146.984 -        0
+MTVER+I+R3       -47192.919   94485.837 -        0   94489.029 -        0   94756.233 -        0
+MTVER+R3         -47199.747   94497.493 -        0   94500.558 -        0   94762.481 -        0
+HIVW+I+R3        -47471.562   95043.124 -        0   95046.315 -        0   95313.520 -        0
+HIVW+R3          -47481.843   95061.686 -        0   95064.750 -        0   95326.674 -        0
+MTMAM+I+R3       -47562.825   95225.649 -        0   95228.841 -        0   95496.046 -        0
+MTMAM+R3         -47570.296   95238.592 -        0   95241.656 -        0   95503.580 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+R3
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 3 categories
+Site proportion and rates:  (0.4713,0.2661) (0.3848,1.0091) (0.1439,3.3789)
+
+ Category  Relative_rate  Proportion
+  1         0.2661         0.4713
+  2         1.0091         0.3848
+  3         3.3789         0.1439
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -43953.5760 (s.e. 564.5829)
+Unconstrained log-likelihood (without tree): -12199.8947
+Number of free parameters (#branches + #model parameters): 49
+Akaike information criterion (AIC) score: 88005.1520
+Corrected Akaike information criterion (AICc) score: 88008.2165
+Bayesian information criterion (BIC) score: 88270.1403
+
+Total tree length (sum of branch lengths): 24.2932
+Sum of internal branch lengths: 7.4359 (30.6089% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Ceratonova_shasta_CAZyme' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++-------------------------------------Ceratonova_shasta_CAZyme
+|
+|                                     +-----Ellipsomyxa_sp_CAZyme
+|                                  +--| (100/100)
+|                                  |  |  +---Henneguya_salminicola_CAZyme
+|                                  |  +--| (99.6/100)
+|                                  |     +--Sphaeromyxa_zaharoni_CAZyme
+|                               +--| (99.4/55)
+|                               |  +--Mnemiopsis_leidyi_CAZyme
+|                            +--| (47.7/32)
+|                            |  +--Amphimedon_queenslandica_CAZyme
+|                         +--| (69.5/36)
+|                         |  +--Hydra_vulgaris_CAZyme
+|                      +--| (99.2/41)
+|                      |  +--Nematostella_vectensis_CAZyme
+|                   +--| (70.7/30)
+|                   |  |  +--Danio_rerio_CAZyme
+|                   |  +--| (100/100)
+|                   |     +--Homo_sapiens_CAZyme
+|                +--| (90.6/33)
+|                |  +--Drosophila_melanogaster_CAZyme
+|             +--| (87.7/83)
+|             |  +---Caenorhabditis_elegans_CAZyme
+|     +-------| (99/94)
+|     |       |        +--Aspergillus_fumigatus_CAZyme
+|     |       |     +--| (99.9/100)
+|     |       |     |  |     +--Candida_albicans_CAZyme
+|     |       |     |  |  +--| (100/100)
+|     |       |     |  |  |  +--Saccharomyces_cerevisiae_CAZyme
+|     |       |     |  +--| (10.5/48)
+|     |       |     |     +--Schizosaccharomyces_pombe_CAZyme
+|     |       |  +--| (83.6/86)
+|     |       |  |  +--Rhizopus_delemar_CAZyme
+|     |       +--| (99.3/99)
+|     |          +--Mycosarcoma_maydis_CAZyme
+|  +--| (1.5/36)
+|  |  +--------------------------------------------------Neurospora_crassa_CAZyme
++--| (17.3/87)
+|  |                                                +-----Myxobolus_sp_MT2024_CAZyme
+|  |                                        +-------| (99.8/100)
+|  |                                        |       +---Myxobolus_squamalis_CAZyme
+|  +----------------------------------------| (100/100)
+|                                           |         +--Fusarium_graminearum_CAZyme
+|                                           +---------| (99.9/100)
+|                                                     +--Trichoderma_reesei_CAZyme
+|
++-------------------------------------------Cryptococcus_neoformans_CAZyme
+
+Tree in newick format:
+
+(Ceratonova_shasta_CAZyme:3.2784463812,(((((((((((Ellipsomyxa_sp_CAZyme:0.5488594851,(Henneguya_salminicola_CAZyme:0.4191362288,Sphaeromyxa_zaharoni_CAZyme:0.3240692806)99.6/100:0.1253778591)100/100:0.1412964230,Mnemiopsis_leidyi_CAZyme:0.2871743834)99.4/55:0.0529683481,Amphimedon_queenslandica_CAZyme:0.1945189025)47.7/32:0.0253004756,Hydra_vulgaris_CAZyme:0.2324901543)69.5/36:0.0298133816,Nematostella_vectensis_CAZyme:0.1796620079)99.2/41:0.0395952221,(Danio_rerio_CAZyme:0.0870681288,Homo_sapiens_CAZyme:0.1169347413)100/100:0.0806246260)70.7/30:0.0294816845,Drosophila_melanogaster_CAZyme:0.2358046690)90.6/33:0.0351967674,Caenorhabditis_elegans_CAZyme:0.3506372133)87.7/83:0.0866990423,(((Aspergillus_fumigatus_CAZyme:0.1625357161,((Candida_albicans_CAZyme:0.1179929922,Saccharomyces_cerevisiae_CAZyme:0.1767215182)100/100:0.0668721233,Schizosaccharomyces_pombe_CAZyme:0.2126517883)10.5/48:0.0212810203)99.9/100:0.0642466444,Rhizopus_delemar_CAZyme:0.1869708491)83.6/86:0.0487582486,Mycosarcoma_maydis_CAZyme:0.2215939591)99.3/99:0.2013046956)99/94:0.7324833118,Neurospora_crassa_CAZyme:4.3884241819)1.5/36:0.2523844259,((Myxobolus_sp_MT2024_CAZyme:0.5776552726,Myxobolus_squamalis_CAZyme:0.4028493445)99.8/100:0.6930775239,(Fusarium_graminearum_CAZyme:0.1771500415,Trichoderma_reesei_CAZyme:0.2173464506)99.9/100:0.8675307326)100/100:3.5315327130)17.3/87:0.3100403422,Cryptococcus_neoformans_CAZyme:3.7606275048);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -43957.046485
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-----------------------------------Ceratonova_shasta_CAZyme
+|
+|                             +-----Ellipsomyxa_sp_CAZyme
+|                          +--| (100)
+|                          |  |  +---Henneguya_salminicola_CAZyme
+|                          |  +--| (100)
+|                          |     +--Sphaeromyxa_zaharoni_CAZyme
+|                       +--| (55)
+|                       |  +--Mnemiopsis_leidyi_CAZyme
+|                    +--| (32)
+|                    |  +--Amphimedon_queenslandica_CAZyme
+|                 +--| (36)
+|                 |  +--Hydra_vulgaris_CAZyme
+|              +--| (41)
+|              |  +--Nematostella_vectensis_CAZyme
+|           +--| (83)
+|           |  |     +---Caenorhabditis_elegans_CAZyme
+|           |  |  +--| (41)
+|           |  |  |  +--Drosophila_melanogaster_CAZyme
+|           |  +--| (43)
+|           |     |  +--Danio_rerio_CAZyme
+|           |     +--| (100)
+|           |        +--Homo_sapiens_CAZyme
+|   +-------| (94)
+|   |       |        +--Aspergillus_fumigatus_CAZyme
+|   |       |     +--| (100)
+|   |       |     |  |     +--Candida_albicans_CAZyme
+|   |       |     |  |  +--| (100)
+|   |       |     |  |  |  +--Saccharomyces_cerevisiae_CAZyme
+|   |       |     |  +--| (48)
+|   |       |     |     +--Schizosaccharomyces_pombe_CAZyme
+|   |       |  +--| (86)
+|   |       |  |  +--Rhizopus_delemar_CAZyme
+|   |       +--| (99)
+|   |          +--Mycosarcoma_maydis_CAZyme
++---| (87)
+|   |                                                +-----Myxobolus_sp_MT2024_CAZyme
+|   |                                         +------| (100)
+|   |                                         |      +---Myxobolus_squamalis_CAZyme
+|   |  +--------------------------------------| (100)
+|   |  |                                      |        +--Fusarium_graminearum_CAZyme
+|   |  |                                      +--------| (100)
+|   |  |                                               +--Trichoderma_reesei_CAZyme
+|   +--| (53)
+|      +---------------------------------------------Neurospora_crassa_CAZyme
+|
++-----------------------------------------Cryptococcus_neoformans_CAZyme
+
+
+Consensus tree in newick format: 
+
+(Ceratonova_shasta_CAZyme:3.3276712208,((((((((Ellipsomyxa_sp_CAZyme:0.5499875063,(Henneguya_salminicola_CAZyme:0.4192145566,Sphaeromyxa_zaharoni_CAZyme:0.3242302231)100:0.1239467284)100:0.1402092153,Mnemiopsis_leidyi_CAZyme:0.2888333041)55:0.0511663683,Amphimedon_queenslandica_CAZyme:0.1942481351)32:0.0258711774,Hydra_vulgaris_CAZyme:0.2330071879)36:0.0267561448,Nematostella_vectensis_CAZyme:0.1807010806)41:0.0231216110,((Caenorhabditis_elegans_CAZyme:0.3753673339,Drosophila_melanogaster_CAZyme:0.2247723491)41:0.0327068401,(Danio_rerio_CAZyme:0.0881194490,Homo_sapiens_CAZyme:0.1156820394)100:0.0751208060)43:0.0337657029)83:0.1118795341,(((Aspergillus_fumigatus_CAZyme:0.1622719318,((Candida_albicans_CAZyme:0.1182814713,Saccharomyces_cerevisiae_CAZyme:0.1760357207)100:0.0678118197,Schizosaccharomyces_pombe_CAZyme:0.2114276267)48:0.0205137170)100:0.0674516401,Rhizopus_delemar_CAZyme:0.1844268360)86:0.0444819077,Mycosarcoma_maydis_CAZyme:0.2262025908)99:0.2076487031)94:0.7916863473,(((Myxobolus_sp_MT2024_CAZyme:0.5775331845,Myxobolus_squamalis_CAZyme:0.4033073258)100:0.6866660926,(Fusarium_graminearum_CAZyme:0.1761384354,Trichoderma_reesei_CAZyme:0.2175461060)100:0.8805815738)100:3.5300978153,Neurospora_crassa_CAZyme:4.2197411743)53:0.1918532527)87:0.4190632343,Cryptococcus_neoformans_CAZyme:3.8094582759);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t S2/CAZyme_ML.treefile -m "LG+R3{0.471269,0.266083,0.384814,1.00913,0.143917,3.37886}" --length 1649
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s S1/CAZyme_25taxa_trimmed.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s S1/CAZyme_25taxa_trimmed.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec  7 19:35:23 2026
+Total CPU time used: 632.971473 seconds (0h:10m:32s)
+Total wall-clock time used: 158.889734 seconds (0h:2m:38s)
+
