@@ -1,0 +1,44 @@
+Gene	Species	Best_fungal_Evalue	Best_fungal_bitscore	Best_metazoan_Evalue	Best_metazoan_bitscore	Delta_bitscore	Alien_Index	Interpretation
+ABC	Ceratomyxa_sp	2.1e-30	113	9.4e-48	166	-53	-0.58	Metazoan best hit — no support for fungal origin
+ABC	Ceratonova_shasta	1.8e-174	541	0.0e+00	673	-132	-0.15	Metazoan best hit — no support for fungal origin
+ABC	Ellipsomyxa_sp	0.0e+00	788	0.0e+00	890	-102	-0.00	Metazoan best hit — no support for fungal origin
+ABC	Henneguya_salminicola	1.3e-159	511	0.0e+00	622	-111	-0.26	Metazoan best hit — no support for fungal origin
+ABC	Myxobolus_sp_MT2024	0.0e+00	625	0.0e+00	651	-26	-0.00	Metazoan best hit — no support for fungal origin
+ABC	Myxobolus_squamalis	0.0e+00	673	0.0e+00	699	-26	-0.00	Metazoan best hit — no support for fungal origin
+ABC	Sphaeromyxa_zaharoni	0.0e+00	572	0.0e+00	665	-93	-0.00	Metazoan best hit — no support for fungal origin
+AQP	Ellipsomyxa_sp	5.6e-23	87	2.3e-21	87	0	0.07	Fungal best hit but Alien Index below the 0.45 threshold
+AQP	Myxobolus_sp_MT2024	2.4e-36	127	1.3e-39	139	-12	-0.09	Metazoan best hit — no support for fungal origin
+AQP	Myxobolus_squamalis	2.5e-25	98	2.2e-27	107	-9	-0.08	Metazoan best hit — no support for fungal origin
+AQP	Sphaeromyxa_zaharoni	2.5e-42	143	3.6e-39	138	5	0.08	Fungal best hit but Alien Index below the 0.45 threshold
+CAZyme	Ceratonova_shasta	0.0e+00	781	0.0e+00	817	-36	-0.00	Metazoan best hit — no support for fungal origin
+CAZyme	Ellipsomyxa_sp	0.0e+00	1610	0.0e+00	1885	-275	-0.00	Metazoan best hit — no support for fungal origin
+CAZyme	Henneguya_salminicola	0.0e+00	1728	0.0e+00	1996	-268	-0.00	Metazoan best hit — no support for fungal origin
+CAZyme	Myxobolus_sp_MT2024	2.1e-67	245	6.4e-97	336	-91	-0.44	Metazoan best hit — no support for fungal origin
+CAZyme	Myxobolus_squamalis	2.7e-71	253	8.2e-68	243	10	0.05	Fungal best hit but Alien Index below the 0.45 threshold
+CAZyme	Sphaeromyxa_zaharoni	0.0e+00	1669	0.0e+00	2024	-355	-0.00	Metazoan best hit — no support for fungal origin
+FLY	Myxobolus_sp_MT2024	3.3e-01	31	1.3e-49	181	-150	-100.51	No fungal homolog detected (E > 1e-3)
+FLY	Myxobolus_squamalis	1.9e-01	27	1.2e-12	60	-34	-15.53	No fungal homolog detected (E > 1e-3)
+FLY	Sphaeromyxa_zaharoni	1.4e-01	32	2.3e-38	147	-115	-43.08	No fungal homolog detected (E > 1e-3)
+HEX	Ceratonova_shasta	3.1e-70	228	3.0e-87	273	-45	-0.24	Metazoan best hit — no support for fungal origin
+HEX	Ellipsomyxa_sp	4.1e-63	208	5.0e-65	215	-7	-0.03	Metazoan best hit — no support for fungal origin
+HEX	Henneguya_salminicola	3.3e-76	244	6.5e-110	331	-87	-0.45	Metazoan best hit — no support for fungal origin
+HEX	Myxobolus_sp_MT2024	6.4e-69	225	3.0e-84	266	-41	-0.22	Metazoan best hit — no support for fungal origin
+HEX	Myxobolus_squamalis	1.5e-78	248	5.9e-104	314	-66	-0.33	Metazoan best hit — no support for fungal origin
+HEX	Sphaeromyxa_zaharoni	9.8e-70	226	6.9e-73	238	-12	-0.05	Metazoan best hit — no support for fungal origin
+PFK	Ceratonova_shasta	1.5e-54	190	4.0e-71	236	-46	-0.31	Metazoan best hit — no support for fungal origin
+PFK	Ellipsomyxa_sp	3.2e-169	511	0.0e+00	598	-87	-0.19	Metazoan best hit — no support for fungal origin
+PFK	Henneguya_salminicola	5.9e-61	207	4.3e-71	235	-28	-0.17	Metazoan best hit — no support for fungal origin
+PFK	Myxobolus_sp_MT2024	2.0e-99	321	2.5e-128	397	-76	-0.29	Metazoan best hit — no support for fungal origin
+PFK	Myxobolus_squamalis	7.4e-63	222	6.9e-77	261	-39	-0.23	Metazoan best hit — no support for fungal origin
+PFK	Sphaeromyxa_zaharoni	6.0e-60	213	3.5e-82	275	-62	-0.38	Metazoan best hit — no support for fungal origin
+PRX	Ellipsomyxa_sp	2.9e-73	219	4.7e-82	244	-25	-0.12	Metazoan best hit — no support for fungal origin
+PRX	Henneguya_salminicola	1.2e-22	87	4.0e-50	160	-73	-1.25	Metazoan best hit — no support for fungal origin
+PRX	Myxobolus_sp_MT2024	9.9e-38	127	2.1e-44	147	-20	-0.18	Metazoan best hit — no support for fungal origin
+PRX	Myxobolus_squamalis	3.1e-15	64	3.5e-17	72	-8	-0.13	Metazoan best hit — no support for fungal origin
+PRX	Sphaeromyxa_zaharoni	2.5e-45	148	3.5e-42	144	4	0.07	Fungal best hit but Alien Index below the 0.45 threshold
+SRP	Ceratonova_shasta	4.0e-03	38	6.6e-40	145	-107	-15.34	No fungal homolog detected (E > 1e-3)
+SRP	Ellipsomyxa_sp	5.5e-02	33	1.3e-39	143	-110	-29.86	No fungal homolog detected (E > 1e-3)
+SRP	Henneguya_salminicola	3.2e-01	32	4.4e-40	144	-112	-78.54	No fungal homolog detected (E > 1e-3)
+SRP	Myxobolus_sp_MT2024	7.5e-02	33	1.3e-34	130	-97	-29.11	No fungal homolog detected (E > 1e-3)
+SRP	Myxobolus_squamalis	1.6e-01	32	6.2e-23	97	-65	-26.90	No fungal homolog detected (E > 1e-3)
+SRP	Sphaeromyxa_zaharoni	1.2e-01	33	4.7e-32	122	-89	-33.02	No fungal homolog detected (E > 1e-3)

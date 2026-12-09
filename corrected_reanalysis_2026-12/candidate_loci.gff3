@@ -1,0 +1,90 @@
+##gff-version 3
+# Candidate fungal-family loci in myxozoan genomes (genome-grounded re-analysis, 2026-12-07).
+# Each locus is a tBLASTn-defined homology region; "protein" is a conceptual translation.
+# Source assemblies: Ceratomyxa_sp=GCA_040939075.1, Ceratonova_shasta=GCA_918559645.1, Ellipsomyxa_sp=GCA_040938985.1, Henneguya_salminicola=GCA_009887335.1, Myxobolus_sp_MT2024=GCA_041296195.1, Myxobolus_squamalis=GCA_010108815.2, Sphaeromyxa_zaharoni=GCA_001455285.1
+##sequence-region JBDJAM010001138.1 1 6026
+JBDJAM010001138.1	tblastn_reanalysis_2026-12-07	match_region	3540	4314	.	+	.	ID=ABC_Ceratomyxa_sp;Name=ABC candidate (ABC transporter);assembly=GCA_040939075.1;organism=Ceratomyxa_sp;aa_len=134;n_hsp=3;pct_identity=66.7;evalue=1.6e-14;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region CAKKLC010001626.1 1 58208
+CAKKLC010001626.1	tblastn_reanalysis_2026-12-07	match_region	55447	58205	.	-	.	ID=ABC_Ceratonova_shasta;Name=ABC candidate (ABC transporter);assembly=GCA_918559645.1;organism=Ceratonova_shasta;aa_len=863;n_hsp=7;pct_identity=49.8;evalue=1.3e-126;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBDJAP010000056.1 1 1765795
+JBDJAP010000056.1	tblastn_reanalysis_2026-12-07	match_region	603359	607408	.	-	.	ID=ABC_Ellipsomyxa_sp;Name=ABC candidate (ABC transporter);assembly=GCA_040938985.1;organism=Ellipsomyxa_sp;aa_len=1350;n_hsp=1;pct_identity=34.3;evalue=0.0e+00;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region SGJC01001310.1 1 8911
+SGJC01001310.1	tblastn_reanalysis_2026-12-07	match_region	5074	8870	.	+	.	ID=ABC_Henneguya_salminicola;Name=ABC candidate (ABC transporter);assembly=GCA_009887335.1;organism=Henneguya_salminicola;aa_len=1121;n_hsp=4;pct_identity=46.7;evalue=0.0e+00;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBFCCO010000319.1 1 485574
+JBFCCO010000319.1	tblastn_reanalysis_2026-12-07	match_region	30548	60441	.	-	.	ID=ABC_Myxobolus_sp_MT2024;Name=ABC candidate (ABC transporter);assembly=GCA_041296195.1;organism=Myxobolus_sp_MT2024;aa_len=1179;n_hsp=8;pct_identity=64.2;evalue=2.3e-168;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region QWKW01000349.1 1 5719
+QWKW01000349.1	tblastn_reanalysis_2026-12-07	match_region	1909	5529	.	+	.	ID=ABC_Myxobolus_squamalis;Name=ABC candidate (ABC transporter);assembly=GCA_010108815.2;organism=Myxobolus_squamalis;aa_len=1201;n_hsp=5;pct_identity=43.0;evalue=2.7e-155;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region LDMZ01067393.1 1 11821
+LDMZ01067393.1	tblastn_reanalysis_2026-12-07	match_region	5160	8524	.	+	.	ID=ABC_Sphaeromyxa_zaharoni;Name=ABC candidate (ABC transporter);assembly=GCA_001455285.1;organism=Sphaeromyxa_zaharoni;aa_len=901;n_hsp=4;pct_identity=52.2;evalue=0.0e+00;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBDJAP010000016.1 1 1371065
+JBDJAP010000016.1	tblastn_reanalysis_2026-12-07	match_region	1013518	1014202	.	+	.	ID=AQP_Ellipsomyxa_sp;Name=AQP candidate (Aquaporin);assembly=GCA_040938985.1;organism=Ellipsomyxa_sp;aa_len=69;n_hsp=2;pct_identity=56.5;evalue=1.0e-38;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBFCCO010000485.1 1 444119
+JBFCCO010000485.1	tblastn_reanalysis_2026-12-07	match_region	264597	265376	.	+	.	ID=AQP_Myxobolus_sp_MT2024;Name=AQP candidate (Aquaporin);assembly=GCA_041296195.1;organism=Myxobolus_sp_MT2024;aa_len=185;n_hsp=3;pct_identity=49.0;evalue=2.4e-18;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region QWKW01009326.1 1 1218
+QWKW01009326.1	tblastn_reanalysis_2026-12-07	match_region	459	1216	.	+	.	ID=AQP_Myxobolus_squamalis;Name=AQP candidate (Aquaporin);assembly=GCA_010108815.2;organism=Myxobolus_squamalis;aa_len=185;n_hsp=3;pct_identity=38.6;evalue=8.1e-29;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region LDMZ01042366.1 1 12099
+LDMZ01042366.1	tblastn_reanalysis_2026-12-07	match_region	3011	10969	.	+	.	ID=AQP_Sphaeromyxa_zaharoni;Name=AQP candidate (Aquaporin);assembly=GCA_001455285.1;organism=Sphaeromyxa_zaharoni;aa_len=198;n_hsp=3;pct_identity=52.0;evalue=2.9e-18;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region CAKKLC010010706.1 1 113605
+CAKKLC010010706.1	tblastn_reanalysis_2026-12-07	match_region	30815	32949	.	-	.	ID=CAZyme_Ceratonova_shasta;Name=CAZyme candidate (CAZyme (GH family));assembly=GCA_918559645.1;organism=Ceratonova_shasta;aa_len=703;n_hsp=2;pct_identity=54.4;evalue=0.0e+00;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBDJAP010000033.1 1 720073
+JBDJAP010000033.1	tblastn_reanalysis_2026-12-07	match_region	71720	78571	.	-	.	ID=CAZyme_Ellipsomyxa_sp;Name=CAZyme candidate (CAZyme (GH family));assembly=GCA_040938985.1;organism=Ellipsomyxa_sp;aa_len=2272;n_hsp=6;pct_identity=48.8;evalue=0.0e+00;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region SGJC01000517.1 1 14851
+SGJC01000517.1	tblastn_reanalysis_2026-12-07	match_region	1182	7744	.	+	.	ID=CAZyme_Henneguya_salminicola;Name=CAZyme candidate (CAZyme (GH family));assembly=GCA_009887335.1;organism=Henneguya_salminicola;aa_len=2150;n_hsp=2;pct_identity=51.7;evalue=0.0e+00;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBFCCO010000748.1 1 583056
+JBFCCO010000748.1	tblastn_reanalysis_2026-12-07	match_region	372227	411489	.	+	.	ID=CAZyme_Myxobolus_sp_MT2024;Name=CAZyme candidate (CAZyme (GH family));assembly=GCA_041296195.1;organism=Myxobolus_sp_MT2024;aa_len=934;n_hsp=9;pct_identity=56.8;evalue=1.2e-48;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region QWKW01000123.1 1 8553
+QWKW01000123.1	tblastn_reanalysis_2026-12-07	match_region	1738	8165	.	+	.	ID=CAZyme_Myxobolus_squamalis;Name=CAZyme candidate (CAZyme (GH family));assembly=GCA_010108815.2;organism=Myxobolus_squamalis;aa_len=736;n_hsp=12;pct_identity=52.0;evalue=2.5e-104;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region LDMZ01058201.1 1 6654
+LDMZ01058201.1	tblastn_reanalysis_2026-12-07	match_region	16	6231	.	+	.	ID=CAZyme_Sphaeromyxa_zaharoni;Name=CAZyme candidate (CAZyme (GH family));assembly=GCA_001455285.1;organism=Sphaeromyxa_zaharoni;aa_len=2072;n_hsp=1;pct_identity=43.8;evalue=0.0e+00;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBFCCO010000280.1 1 349648
+JBFCCO010000280.1	tblastn_reanalysis_2026-12-07	match_region	242345	257216	.	+	.	ID=FLY_Myxobolus_sp_MT2024;Name=FLY candidate (FLYWCH-domain protein);assembly=GCA_041296195.1;organism=Myxobolus_sp_MT2024;aa_len=445;n_hsp=10;pct_identity=32.1;evalue=1.4e-12;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region QWKW01000003.1 1 51614
+QWKW01000003.1	tblastn_reanalysis_2026-12-07	match_region	39152	39334	.	-	.	ID=FLY_Myxobolus_squamalis;Name=FLY candidate (FLYWCH-domain protein);assembly=GCA_010108815.2;organism=Myxobolus_squamalis;aa_len=61;n_hsp=1;pct_identity=45.2;evalue=3.0e-12;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region LDMZ01004788.1 1 5077
+LDMZ01004788.1	tblastn_reanalysis_2026-12-07	match_region	198	431	.	-	.	ID=FLY_Sphaeromyxa_zaharoni;Name=FLY candidate (FLYWCH-domain protein);assembly=GCA_001455285.1;organism=Sphaeromyxa_zaharoni;aa_len=358;n_hsp=5;pct_identity=36.2;evalue=8.6e-11;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region CAKKLC010006524.1 1 7635
+CAKKLC010006524.1	tblastn_reanalysis_2026-12-07	match_region	2559	3851	.	-	.	ID=HEX_Ceratonova_shasta;Name=HEX candidate (Hexokinase);assembly=GCA_918559645.1;organism=Ceratonova_shasta;aa_len=431;n_hsp=1;pct_identity=34.1;evalue=1.6e-71;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBDJAP010000059.1 1 449179
+JBDJAP010000059.1	tblastn_reanalysis_2026-12-07	match_region	179167	180440	.	-	.	ID=HEX_Ellipsomyxa_sp;Name=HEX candidate (Hexokinase);assembly=GCA_040938985.1;organism=Ellipsomyxa_sp;aa_len=400;n_hsp=2;pct_identity=35.8;evalue=7.8e-57;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region SGJC01001455.1 1 10653
+SGJC01001455.1	tblastn_reanalysis_2026-12-07	match_region	4667	5962	.	-	.	ID=HEX_Henneguya_salminicola;Name=HEX candidate (Hexokinase);assembly=GCA_009887335.1;organism=Henneguya_salminicola;aa_len=432;n_hsp=1;pct_identity=36.4;evalue=5.4e-74;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBFCCO010000874.1 1 851365
+JBFCCO010000874.1	tblastn_reanalysis_2026-12-07	match_region	785768	807954	.	-	.	ID=HEX_Myxobolus_sp_MT2024;Name=HEX candidate (Hexokinase);assembly=GCA_041296195.1;organism=Myxobolus_sp_MT2024;aa_len=436;n_hsp=2;pct_identity=32.7;evalue=1.3e-68;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region QWKW01002519.1 1 2580
+QWKW01002519.1	tblastn_reanalysis_2026-12-07	match_region	991	2145	.	-	.	ID=HEX_Myxobolus_squamalis;Name=HEX candidate (Hexokinase);assembly=GCA_010108815.2;organism=Myxobolus_squamalis;aa_len=385;n_hsp=1;pct_identity=38.5;evalue=2.2e-74;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region LDMZ01015066.1 1 27792
+LDMZ01015066.1	tblastn_reanalysis_2026-12-07	match_region	15928	17229	.	-	.	ID=HEX_Sphaeromyxa_zaharoni;Name=HEX candidate (Hexokinase);assembly=GCA_001455285.1;organism=Sphaeromyxa_zaharoni;aa_len=434;n_hsp=1;pct_identity=33.1;evalue=1.4e-67;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region CAKKLC010006915.1 1 63392
+CAKKLC010006915.1	tblastn_reanalysis_2026-12-07	match_region	59621	61984	.	-	.	ID=PFK_Ceratonova_shasta;Name=PFK candidate (6-phosphofructokinase);assembly=GCA_918559645.1;organism=Ceratonova_shasta;aa_len=331;n_hsp=4;pct_identity=57.1;evalue=5.0e-109;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBDJAP010000072.1 1 824534
+JBDJAP010000072.1	tblastn_reanalysis_2026-12-07	match_region	143103	145376	.	+	.	ID=PFK_Ellipsomyxa_sp;Name=PFK candidate (6-phosphofructokinase);assembly=GCA_040938985.1;organism=Ellipsomyxa_sp;aa_len=757;n_hsp=2;pct_identity=38.1;evalue=1.6e-157;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region SGJC01003633.1 1 4259
+SGJC01003633.1	tblastn_reanalysis_2026-12-07	match_region	798	3056	.	-	.	ID=PFK_Henneguya_salminicola;Name=PFK candidate (6-phosphofructokinase);assembly=GCA_009887335.1;organism=Henneguya_salminicola;aa_len=315;n_hsp=2;pct_identity=40.1;evalue=1.1e-173;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBFCCO010000099.1 1 530273
+JBFCCO010000099.1	tblastn_reanalysis_2026-12-07	match_region	378246	380282	.	-	.	ID=PFK_Myxobolus_sp_MT2024;Name=PFK candidate (6-phosphofructokinase);assembly=GCA_041296195.1;organism=Myxobolus_sp_MT2024;aa_len=602;n_hsp=3;pct_identity=39.8;evalue=2.1e-151;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region QWKW01000653.1 1 4631
+QWKW01000653.1	tblastn_reanalysis_2026-12-07	match_region	2100	4189	.	-	.	ID=PFK_Myxobolus_squamalis;Name=PFK candidate (6-phosphofructokinase);assembly=GCA_010108815.2;organism=Myxobolus_squamalis;aa_len=639;n_hsp=6;pct_identity=53.3;evalue=3.1e-115;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region LDMZ01059256.1 1 4299
+LDMZ01059256.1	tblastn_reanalysis_2026-12-07	match_region	1751	3694	.	-	.	ID=PFK_Sphaeromyxa_zaharoni;Name=PFK candidate (6-phosphofructokinase);assembly=GCA_001455285.1;organism=Sphaeromyxa_zaharoni;aa_len=602;n_hsp=6;pct_identity=76.9;evalue=6.7e-51;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBDJAP010000048.1 1 1152046
+JBDJAP010000048.1	tblastn_reanalysis_2026-12-07	match_region	169090	169704	.	-	.	ID=PRX_Ellipsomyxa_sp;Name=PRX candidate (Peroxiredoxin);assembly=GCA_040938985.1;organism=Ellipsomyxa_sp;aa_len=204;n_hsp=1;pct_identity=49.0;evalue=8.5e-63;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region SGJC01003823.1 1 7468
+SGJC01003823.1	tblastn_reanalysis_2026-12-07	match_region	4227	6434	.	-	.	ID=PRX_Henneguya_salminicola;Name=PRX candidate (Peroxiredoxin);assembly=GCA_009887335.1;organism=Henneguya_salminicola;aa_len=162;n_hsp=3;pct_identity=54.5;evalue=1.0e-20;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBFCCO010000970.1 1 174513
+JBFCCO010000970.1	tblastn_reanalysis_2026-12-07	match_region	82275	133928	.	+	.	ID=PRX_Myxobolus_sp_MT2024;Name=PRX candidate (Peroxiredoxin);assembly=GCA_041296195.1;organism=Myxobolus_sp_MT2024;aa_len=183;n_hsp=4;pct_identity=40.8;evalue=6.8e-40;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region QWKW01000042.1 1 12592
+QWKW01000042.1	tblastn_reanalysis_2026-12-07	match_region	11428	11953	.	-	.	ID=PRX_Myxobolus_squamalis;Name=PRX candidate (Peroxiredoxin);assembly=GCA_010108815.2;organism=Myxobolus_squamalis;aa_len=64;n_hsp=2;pct_identity=46.9;evalue=1.7e-34;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region LDMZ01066006.1 1 16726
+LDMZ01066006.1	tblastn_reanalysis_2026-12-07	match_region	1905	16500	.	+	.	ID=PRX_Sphaeromyxa_zaharoni;Name=PRX candidate (Peroxiredoxin);assembly=GCA_001455285.1;organism=Sphaeromyxa_zaharoni;aa_len=157;n_hsp=2;pct_identity=41.4;evalue=1.9e-40;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region CAKKLC010002024.1 1 14685
+CAKKLC010002024.1	tblastn_reanalysis_2026-12-07	match_region	5993	13411	.	+	.	ID=SRP_Ceratonova_shasta;Name=SRP candidate (Serpin);assembly=GCA_918559645.1;organism=Ceratonova_shasta;aa_len=373;n_hsp=2;pct_identity=29.6;evalue=2.6e-39;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBDJAP010000040.1 1 3566344
+JBDJAP010000040.1	tblastn_reanalysis_2026-12-07	match_region	3088055	3089093	.	-	.	ID=SRP_Ellipsomyxa_sp;Name=SRP candidate (Serpin);assembly=GCA_040938985.1;organism=Ellipsomyxa_sp;aa_len=320;n_hsp=2;pct_identity=31.1;evalue=2.5e-27;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region SGJC01004365.1 1 3529
+SGJC01004365.1	tblastn_reanalysis_2026-12-07	match_region	420	1551	.	-	.	ID=SRP_Henneguya_salminicola;Name=SRP candidate (Serpin);assembly=GCA_009887335.1;organism=Henneguya_salminicola;aa_len=325;n_hsp=2;pct_identity=34.5;evalue=4.0e-24;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region JBFCCO010000345.1 1 302506
+JBFCCO010000345.1	tblastn_reanalysis_2026-12-07	match_region	186673	299124	.	+	.	ID=SRP_Myxobolus_sp_MT2024;Name=SRP candidate (Serpin);assembly=GCA_041296195.1;organism=Myxobolus_sp_MT2024;aa_len=368;n_hsp=14;pct_identity=37.3;evalue=2.0e-29;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region QWKW01010901.1 1 1106
+QWKW01010901.1	tblastn_reanalysis_2026-12-07	match_region	4	1062	.	+	.	ID=SRP_Myxobolus_squamalis;Name=SRP candidate (Serpin);assembly=GCA_010108815.2;organism=Myxobolus_squamalis;aa_len=296;n_hsp=3;pct_identity=40.0;evalue=1.5e-25;Note=conceptual translation from tBLASTn HSP cluster
+##sequence-region LDMZ01001022.1 1 10452
+LDMZ01001022.1	tblastn_reanalysis_2026-12-07	match_region	4825	5787	.	+	.	ID=SRP_Sphaeromyxa_zaharoni;Name=SRP candidate (Serpin);assembly=GCA_001455285.1;organism=Sphaeromyxa_zaharoni;aa_len=321;n_hsp=1;pct_identity=26.5;evalue=6.3e-32;Note=conceptual translation from tBLASTn HSP cluster

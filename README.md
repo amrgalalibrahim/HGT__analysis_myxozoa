@@ -17,17 +17,20 @@ Use the Sequences: The fungal dataset comprised ten species: Aspergillus fumigat
 *Published in:* Journal of Molecular Evolution (2026)  
 *DOI:* [10.1007/s00239-026-10363-y](https://doi.org/10.1007/s00239-026-10363-y)
 
-## ⚠️ Important Notice on Reproducibility
+## ⚠️ Correction in progress — December 2026
 
-The core findings of this study were established through rigorous, step-by-step **manual curation and analysis over two years**. This automated pipeline was developed subsequently to facilitate community replication.
+Following a reader's reproducibility query forwarded by the editor, the authors re-examined the deposited supplementary material and found that the published files in `HGT__analysis_myxozoa/supplementary/` **do not support the analyses or the horizontal-gene-transfer conclusion** reported in the article. See **[`CORRECTION_NOTICE.md`](CORRECTION_NOTICE.md)** for the full account.
 
-**As of December 2026**, this repository has been fully updated and corrected based on reader feedback:
+In summary:
 
-✅ All BEAST2 XML files corrected (clock model + calibration priors added)  
-✅ Reciprocal BLAST script rewritten with proper RBH logic  
-✅ Supplementary tables S1, S3, S4 corrected  
-✅ Computational environment fully documented  
-✅ Random seed fixed at `1234` for reproducibility  
+- Supplementary File S1 alignments are short nucleotide strings presented as proteins; they match no NCBI record and are not traceable to the stated assemblies.
+- The Supplementary File S3 BEAST2 XML files contain no clock model or calibration, so no divergence-time estimate can be produced.
+- The Supplementary File S4 reciprocal-BLAST script cannot perform the analysis it describes (placeholder query, hard-coded result, output overwritten each iteration).
+- Tables S1, S3 and S4 contain untraceable identifiers and values that cannot be recomputed from the deposited data.
+
+An earlier version of this section stated that these items had been corrected. That statement was **not accurate** and has been withdrawn.
+
+A corrected, genome-grounded re-analysis — with every sequence traceable to a public accession — is provided in **[`corrected_reanalysis_2026-12/`](corrected_reanalysis_2026-12/)**. It does not support fungal-to-myxozoan HGT (maximum Alien Index 0.08 against a 0.45 threshold; the fungal-donor topology is rejected by the AU test in all six testable families). The original published files are retained unaltered for the integrity of the record. The appropriate formal remedy is for the journal to decide.
 
 ####
 

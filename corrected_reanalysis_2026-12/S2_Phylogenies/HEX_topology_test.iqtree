@@ -1,0 +1,165 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: S1/HEX_25taxa_trimmed.fasta
+Type of analysis: tree reconstruction
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 24 sequences with 291 amino-acid sites
+Number of constant sites: 21 (= 7.21649% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 21 (= 7.21649% of all sites)
+Number of parsimony informative sites: 235
+Number of distinct site patterns: 280
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+I+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Invar+Gamma with 4 categories
+Proportion of invariable sites: 0.0378
+Gamma shape alpha: 1.1966
+
+ Category  Relative_rate  Proportion
+  0         0              0.0378
+  1         0.1813         0.2405
+  2         0.5496         0.2405
+  3         1.0665         0.2405
+  4         2.3597         0.2405
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -10805.1425 (s.e. 315.0188)
+Unconstrained log-likelihood (without tree): -1628.7564
+Number of free parameters (#branches + #model parameters): 47
+Akaike information criterion (AIC) score: 21704.2850
+Corrected Akaike information criterion (AICc) score: 21722.8529
+Bayesian information criterion (BIC) score: 21876.9312
+
+Total tree length (sum of branch lengths): 18.8432
+Sum of internal branch lengths: 2.9063 (15.4238% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0034) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Ceratonova_shasta_HEX' is drawn at root
+
++------Ceratonova_shasta_HEX
+|
+|           +------Ellipsomyxa_sp_HEX
+|        +--|
+|        |  +---------------------------------------------------Aspergillus_fumigatus_HEX
+|     +--|
+|     |  |        +--Fusarium_graminearum_HEX
+|     |  |     +--|
+|     |  |     |  +--Neurospora_crassa_HEX
+|     |  |  +--|
+|     |  |  |  +----Saccharomyces_cerevisiae_HEX
+|     |  +--|
+|     |     +----Rhizopus_delemar_HEX
+|  +--|
+|  |  |        +--Cryptococcus_neoformans_HEX
+|  |  |     +--|
+|  |  |     |  +--Mycosarcoma_maydis_HEX
+|  |  |  +--|
+|  |  |  |  +--Trichoderma_reesei_HEX
+|  |  +--|
+|  |     +---Schizosaccharomyces_pombe_HEX
++--|
+|  |     +------------------------Candida_albicans_HEX
+|  |  +**|
+|  |  |  |        +----Amphimedon_queenslandica_HEX
+|  |  |  |     +--|
+|  |  |  |     |  |     +--Caenorhabditis_elegans_HEX
+|  |  |  |     |  |  +--|
+|  |  |  |     |  |  |  +----Drosophila_melanogaster_HEX
+|  |  |  |     |  +--|
+|  |  |  |     |     |  +--Danio_rerio_HEX
+|  |  |  |     |     +--|
+|  |  |  |     |        +--Homo_sapiens_HEX
+|  |  |  |  +--|
+|  |  |  |  |  +--Nematostella_vectensis_HEX
+|  |  |  +--|
+|  |  |     +----Hydra_vulgaris_HEX
+|  +--|
+|     +--------Mnemiopsis_leidyi_HEX
+|
+|     +--Henneguya_salminicola_HEX
+|  +--|
+|  |  +--Myxobolus_squamalis_HEX
++--|
+   |  +-----Myxobolus_sp_MT2024_HEX
+   +--|
+      +-------Sphaeromyxa_zaharoni_HEX
+
+Tree in newick format:
+
+(Ceratonova_shasta_HEX:0.7141005247,((((Ellipsomyxa_sp_HEX:0.6599077278,Aspergillus_fumigatus_HEX:4.8473485334):0.2266297916,(((Fusarium_graminearum_HEX:0.1267763707,Neurospora_crassa_HEX:0.1302644081):0.2332782944,Saccharomyces_cerevisiae_HEX:0.5035562800):0.2298361152,Rhizopus_delemar_HEX:0.4662250934):0.0704707596):0.0528656820,(((Cryptococcus_neoformans_HEX:0.1093919559,Mycosarcoma_maydis_HEX:0.2026356250):0.3461829749,Trichoderma_reesei_HEX:0.2220907812):0.0578121181,Schizosaccharomyces_pombe_HEX:0.4179432299):0.2793394475):0.2035342608,((Candida_albicans_HEX:2.3216127316,(((Amphimedon_queenslandica_HEX:0.5206921628,((Caenorhabditis_elegans_HEX:0.2922881236,Drosophila_melanogaster_HEX:0.5228731842):0.1182295570,(Danio_rerio_HEX:0.0957327610,Homo_sapiens_HEX:0.0750516191):0.2492189825):0.1140567800):0.0186856324,Nematostella_vectensis_HEX:0.2186034608):0.0923017894,Hydra_vulgaris_HEX:0.5268731247):0.0319785909):0.0000026830,Mnemiopsis_leidyi_HEX:0.9098040893):0.0598125216):0.2224026067,((Henneguya_salminicola_HEX:0.3147378098,Myxobolus_squamalis_HEX:0.3441612410):0.0599574764,(Myxobolus_sp_MT2024_HEX:0.6151291243,Sphaeromyxa_zaharoni_HEX:0.7790756194):0.1542271551):0.0855194406);
+
+
+USER TREES
+----------
+
+See S2/HEX_topology_test.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH    p-WKH    p-WSH       c-ELW       p-AU
+-------------------------------------------------------------------------------------------
+  1 -10770.21764       0   0.755 +   0.76 +      1 +   0.76 +   0.94 +     0.756 +        1 + 
+  2 -10777.76071  7.5431   0.244 +   0.24 +  0.484 +   0.24 +  0.385 +     0.244 +    0.242 + 
+  3 -10850.96775   80.75  0.0003 - 0.0004 - 0.0016 - 0.0004 - 0.0006 -  0.000238 -  0.00068 - 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+p-WKH   : p-value of weighted KH test.
+p-WSH   : p-value of weighted SH test.
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t S2/HEX_topology_test.treefile -m "LG+I{0.0378016}+G4{1.1966}" --length 291
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s S1/HEX_25taxa_trimmed.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s S1/HEX_25taxa_trimmed.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec  7 19:44:42 2026
+Total CPU time used: 6.61 seconds (0h:0m:6s)
+Total wall-clock time used: 1.88 seconds (0h:0m:1s)
+
