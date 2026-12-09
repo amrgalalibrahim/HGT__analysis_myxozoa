@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- EXECUTABLE BEAST2 configuration for AQP, generated 2026-12-09.
+     Built from the corrected trimmed alignment (AQP_25taxa_trimmed.fasta, 22 taxa, 293 aa sites). BEAST2 v2.7 namespace.
+     Substitution model: WAG + gamma(4) (empirical protein model bundled with BEAST 2.7; the ML analysis used LG, which requires an add-on package not assumed here).
+     Clock: uncorrelated lognormal relaxed clock (UCRelaxedClockModel).
+     Calibration: MRCA of the Ascomycota+Basidiomycota taxa, lognormal prior,
+       real-space mean 550.0 Ma, log-sd 0.05 (~95% interval 500-610 Ma).
+       Source: Taylor & Berbee (2006) Mycologia 98:838-849; Berbee & Taylor (2010) in 'The Mycota': Ascomycota-Basidiomycota (Dikarya) divergence ~500-600 Ma.
+     NOTE: this estimates divergence time of the recovered gene copies under the
+     stated prior. It does NOT date a horizontal-transfer event; the topology
+     tests (Supplementary_Table_S5) reject the fungal-donor topology in all
+     six testable families. See CALIBRATION_BASIS.md. -->
+<beast beautitemplate='Standard' beautistatus='' namespace="beast.base.evolution.alignment:beast.base.inference:beast.base.evolution.tree.coalescent:beast.base.core:beast.base.evolution.nuc:beast.base.evolution.operator:beast.base.evolution.sitemodel:beast.base.evolution.substitutionmodel:beast.base.evolution.likelihood:beast.base.inference.parameter:beast.base.inference.distribution" required="" version="2.7">
+
+    <data id="AQP" spec="Alignment" name="alignment" dataType="aminoacid">
+        <sequence id="seq_Ellipsomyxa_sp_AQP" taxon="Ellipsomyxa_sp_AQP" totalcount="20" value="------------------------------------------VVGWCVEMLQCVFLVLDDIMDNAKTRRGVTCWYLQERVGMMAINDAFMLENYIYQILKSVLSD--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"/>
+        <sequence id="seq_Myxobolus_sp_MT2024_AQP" taxon="Myxobolus_sp_MT2024_AQP" totalcount="20" value="-------------F-FNQCVIYNTCGGKYFRGISTVEIYLACALGWMLE-LHALFLIIDDIMDRSSMRRSKPCWYKEENVGLSAINDAFLLKSCLL-----------------------------------------RYETVVMHKTSMYTYLFPFMAGCYLAGFEKIVSEMKSGLMMIGKLFQIQDDYLDVFGDPSVTGKVGTDIQEGKCTW--------------------------------------------------------------------------------"/>
+        <sequence id="seq_Myxobolus_squamalis_AQP" taxon="Myxobolus_squamalis_AQP" totalcount="20" value="--------------------------GKYARGLSTVEIFLAAFVGLVIEYLQAIFFILDDIMDGSETRNSNPC------------------------------------------TSLGQSIDLKLRKTDLSMFTFESYKSLVHSKTSHYTFIFPFIAGYLVSGRDNITRKFCNILLDIGLIFQIQDDYLDVYGDPSITGKLGTDIQEGKCTW--------------------------------------------------------------------------------"/>
+        <sequence id="seq_Sphaeromyxa_zaharoni_AQP" taxon="Sphaeromyxa_zaharoni_AQP" totalcount="20" value="--------------------------------------------------FQAYILVLDDVQDQSVTRRNKPCWY----IGLSGINDALMIENAIYRLLEEYFSRLKKLFHSIFFTALGQNLDMKLSESDFSKFDMFRYDNLTRWKTAHYSYILPLTLGLAVSRYNDLLKKVIGILQRIGHLYQVQDDYIDVFGDYEVTGKVGTDITDGKCSW--------------------------------------------------------------------------------"/>
+        <sequence id="seq_Aspergillus_fumigatus_AQP" taxon="Aspergillus_fumigatus_AQP" totalcount="20" value="PPTEHPAHNPE-----ARVSQPDERGNKWGEGLCAGLQT-SLAPAWGFAFMIAIYMAGG--------------------VSGGHLNPAITISMAVWRGFP--ARKVGSIPAGGIAALLR---------TLLRRFSMSGMIRMRRRGGGMQAFI----LGILISVL--------ALGYNSGGCFNGARD----FGARLVALMAGWGGEEGPINYRKRALLIKE-KN------------KRRKIRDVERAVEVEQ----------------------------------------"/>
+        <sequence id="seq_Candida_albicans_AQP" taxon="Candida_albicans_AQP" totalcount="20" value="EDLVEELKQEAIEW-FVRSLNYNTPGGKLNRGLSVVDTFAVALLGWAIELLQAYFLVADDMMDQSKTRRGQPCWYLVEGVNNIAINDSFMLEGAIYILLKKHFRQLLDLFHEVTFTELGQLLDLITADVDLDKFSLEKHSFIVIFKTAYYSFYLPVALAMYMSGIEKDLKQVRDILIPLGEYFQIQDDYLDCFGTPEQIGKIGTDIKDNKCSWALLIATPEQ-RQLLDNNYGKKDDESEQKCKDLFKQLGIEKIYHDYEESIVAKLRKQIDQSRGLKKDVLTAFLGKVYKRSK"/>
+        <sequence id="seq_Cryptococcus_neoformans_AQP" taxon="Cryptococcus_neoformans_AQP" totalcount="20" value="PD--------------SVVTTHELRPPVYGRGTHVALLP-YISLSIGLSLTVNVWIFFR--------------------VSGGLFNPAVSLGMVLAGCLP--PLKLGGITGAAIIALLPGELNAGTAL--------ETVFFTAAEKNE-ATFLSPLAIGMALFIA--------VGVPYSGGALNPVRS----LGPAVVTH-------PGPGEAPFWRLPP---RGTRVNRPGSGDAETQSPVEDTTT---VNARLDRIEMLLTHLMRARTSEGTQKSSAV-------------"/>
+        <sequence id="seq_Fusarium_graminearum_AQP" taxon="Fusarium_graminearum_AQP" totalcount="20" value="MSQNEKYSEPPPEQ------------YAWSRGDGVVAQV-SISWGWGLGVMLGVYVGGK---------------------SGGHLNPAVTLANCLFRGHP--WRKLGAMAAAAVVGNYKSAIDAYEGGTRTGMFFSEVIFAMADSANIGAGPLMPLGLFFLIFGI--------CFGWETGYAINLARD----FGPRLVSYMLGYGSEPSPINTFGRLVSP---RR--------------------------------------------------------------------"/>
+        <sequence id="seq_Neurospora_crassa_AQP" taxon="Neurospora_crassa_AQP" totalcount="20" value="PPPTPTTKYSST---LTAVGRGSSRGAPFAKGTQVANTA-YIAFAFGFSLMVNVWAFFR--------------------VTGGAFNPAVTLALVLVGGFP--AVRLGATAAAGLVVIFPGPLAVETTL--------EVILMMAVEKHQ-GTFVAPVAIGLALFLS--------VGVYFTGGSLNPVRS----LGPAIVNR-------NSGADD----------RGALHNQPA------QVPREEL------------------------------------------------"/>
+        <sequence id="seq_Rhizopus_delemar_AQP" taxon="Rhizopus_delemar_AQP" totalcount="20" value="PTLRDEVLADAYEW-TKKNLEYNVPGGKLNRGISVVDTVRATVLGWLIEFLQAFFLVSDDIMDASITRRGQPCWYKSSGVGMVAINDAFILESCIYIFLKKYFKGLIELFHEVTFTELGQLCDLITAPVDLSKFSVKKHQFIVIYKTAYYSFYLPVALAMHMVGVEEAFKSAHDILIPLGEYFQVQDDYLDCYGAPEVIGKIGTDIMDNKCSWALDKANSEQ-RKVLDENYGKKDAEAEAKIKQLYIELDIEGTYKAYEEKSYSELSALIEKSVGVKKQVFIEFMDKIYKRTK"/>
+        <sequence id="seq_Saccharomyces_cerevisiae_AQP" taxon="Saccharomyces_cerevisiae_AQP" totalcount="20" value="PKTLYQNPQHPINK--------------WSSGSAVVCQVNDVALGWAAAVVMGYFCAGGSA------------------ISGAHLNPSITLANLVYRGFP--LKKIGAFTGALILIWYKRVLQEAYSDSSGRQFFSEGTFALTDPYTCLSSDVFPLMMFILIFII--------SMAYQTGTAMNLARD----LGPRLALYAVGFDHKESPVNWYKEMIMRAWFRRDNENEAG----EKKVQFKSVQRGKGIPTILEEEDSIETASLGATTTDSIGLSDTSSEDSHYGNAKKVT"/>
+        <sequence id="seq_Schizosaccharomyces_pombe_AQP" taxon="Schizosaccharomyces_pombe_AQP" totalcount="20" value="PVFVDEIVNDVTEW-YKNSLFHNTLGGKYNRGLSVIDSYEAAVLGWMVELLQSFFLIADDIMDASKTRRGQPCWYLMPGVGNIAINDAFMVESAIYFLLKKHFRQLIELFHDVTFTELGQQLDLLTAPVDLSKFSLQKHSFIVIYKTAFYSFYLPVALAMHLAGVPENLKCAQDILIILGKYFQVQDDYLDCYGDPTVTGKIGTDILDNKCSWALAKCTPEQ-RVILDDNYGRKDSESEKRVKAVFEELNIRGEFENYEESEVSEIKKLIDGSTGLKKSIFTTFLGKIYKRNK"/>
+        <sequence id="seq_Trichoderma_reesei_AQP" taxon="Trichoderma_reesei_AQP" totalcount="20" value="PSLEEE------EL------------LAWSKGDGVVAQV-SISWGWGIAVMLGVYVGGK---------------------SGGHLNPAVTLANCLYRGHP--WRKLGAMAGAAIVGNYKSAFDAFEGGTRTGMFFSECIFALADPNNIGAGNLMPLCLFFLIFGI--------CFGWETGYAINLARD----FGPRLVSYMIGYGHEPSPINTLQRLMRP---RR--------------------------------------------------------------------"/>
+        <sequence id="seq_Mycosarcoma_maydis_AQP" taxon="Mycosarcoma_maydis_AQP" totalcount="20" value="PLLVEELTAEAIDW-FRRNLDYNTPGGKLNRGLSVVDTVEAAILGWCIELLQAYFLVADDMMDASVTRRGQPCWYRVEGVGNIAINDAFMLEAAIYFLLKKHFRSLLELFHDVTFTELGQLIDLITAPVDLSKFSLQKHHLIVVYKTAFYSFYLPVALAMRMAGVETLYKQALDILLPMGEYFQVQDDFLDCYGTPEQIGKIGTDIFDNKCSWALQNATPEQ-RQILDQNYGKKDAECEKRVKEVFNQPDLPARFQKYEAESYEQINTLINN---------------------"/>
+        <sequence id="seq_Amphimedon_queenslandica_AQP" taxon="Amphimedon_queenslandica_AQP" totalcount="20" value="PLLVEELTKDALKH-LKEVLQYNVPHGKLNRGLMVIGSLCAIALGWCIEWLQAFFLVADDIMDQSLTRRGQPCWYKKTGIGLVAINDSFLIEGTLYLILKNHFKSIMELFHEITYTEMGQCLDLITSPVDLNSFTIERYNAIVKYKTAFYSFYLPVALAMHMAGIERSHTAAKNILLVMGEFFQIQDDYLDCYGDPKVTGKVGTDIEESKCSWALKRANADQ-RKTLEECYGKNDPSCVKIVKEVYTDLKLEEVYREYEEESYKKLMDTIKEGTKLPSGMFHEFAERIYKRKK"/>
+        <sequence id="seq_Mnemiopsis_leidyi_AQP" taxon="Mnemiopsis_leidyi_AQP" totalcount="20" value="EDVVQPLYQPITKR-LREILEYNTAGGKLNRGCAVVHTAQAHVLGWCVEILQGFLLVADDIMDKSELRRGQPCWYKK--VGLTAINDAFLLESTVFELLKTHLGKCLELFLDVTRTEFGQALDIDVE-LDFSAYTMERYNSIVINKTAYYSFYLPVALAMHLAGREKELKIAENILIRIGHYFQVQDDYLDCYGDPSVIGKVGTDIQEKKCSWARNLVSEDD-EKILFENYGKDDMESVTKVKDLYKKYEVREKYLDFSATTYASICEDIANKSGLPSQIFQDFLDKIHKRSK"/>
+        <sequence id="seq_Nematostella_vectensis_AQP" taxon="Nematostella_vectensis_AQP" totalcount="20" value="PGFVNDLVQDSIKW-LREVLEYNVPGGKRNRGLSVIGSLRALLLGWCVEWFQAFFLVADDIMDQSMTRRGQPCWYRQPEVGNIAINDGIMIEQTVFRLLKKHIKHVVELFHEVAYTSLGQSLDLRTKP-NFEGFTLDRYRTIVKHKTAFYSFYLPVALAMFVAGIEASHANAKIILLEMGEFFQIQDDYIDVFGDASVTGKVGTDIEEGKCTWALKRANAQQ-LTIIKENLGINDIEASAKVKRVYRELNLEQVFHEYEEASYQRIIDLISKSGDLPDEVFLDFVRKIYKRKK"/>
+        <sequence id="seq_Hydra_vulgaris_AQP" taxon="Hydra_vulgaris_AQP" totalcount="20" value="ENIIKELVEEAAHS-LRDALSYNAFDGKKSRGMMVICSLDALCLGWCVEILQAVFLVADDIMDRSEIRRGKPCWYKK--CGLRAINDTYLMEQCIYALIDKHFMNLYKSFHRITYTAMGQELDMLASEFTIRNFTEDKYKSIVKYKTAYYSFYLPVSLGMILANIMKLYAEVENILMKLGELFQIQDDYLDCYGDPAKIGKVGRDIEDGKCSWALRLASTEE-LLLLESNYGNENPTCVKIVKDLYVNLGLKEIFKKFEEECYTELLTLINKENDFPKGLFLILLQKIYKRDK"/>
+        <sequence id="seq_Caenorhabditis_elegans_AQP" taxon="Caenorhabditis_elegans_AQP" totalcount="20" value="KKFVRVVAADLVQYRCRNLFDNTVIGGKYSRASLCVDTIRVCEAAATLEIIQSFYLIADDIMDNSETRRGKPCWFRREGVGMSAINDAFIMDSFVEDILRLALPGLCEAYRKSKQTLIGQFLDTSSVN-QISSFTWDRYELMVENKTSHYTVFHPIQMALIISDV--YHGSVKKVAYQIGFLFQSQDDFLDVYGDPKITGKIGTDIQDGKCTWALQKMHKTP-EKEFKTSFGSVDPEKVEKIKRIYDELQLKQEFRRFEKHFSGEIKKSISEVINPLRPVLDGFVTKLVNRNA"/>
+        <sequence id="seq_Drosophila_melanogaster_AQP" taxon="Drosophila_melanogaster_AQP" totalcount="20" value="PDLVRDITTDAAKW-FAQVLQYNVPRGKKNRGILTVLTYKAQYLGWCVEMLQSFFIISDDVMDNSTTRRGQPCWHKVENVGLTAINDALMIENAMYAILKKHFSHLMELFHEITYTTCGQSLDQLNS-RCVSEFTMENYKAIVENKTAYYSFYLPFALALHLAGYAEAFRQSKTILLEMGNFFQVQDDFLDCFGNPEVTGKIGTDIQDNKCSWAMQRANVEQ-KQIMVDCYGKEEPAKVERVKELYKELGLPSTYAIFEEESYNMIKTHIQQSRGVPHQTFLQILNKIYQRDS"/>
+        <sequence id="seq_Danio_rerio_AQP" taxon="Danio_rerio_AQP" totalcount="20" value="EKLVCELTEDALNR-LREVLQYNAPGGKRNRGLSVIGSLRALLVGWCIELLQAFFLVADDIMDSSVTRRGQPCWYKKEAIGLDAINDAFLLEGSIYRLLRRHCRGLLELFTETSFTELGQALDLMTAPIDLNRFTMERYKAIVKYKTAFYSFYLPVAAAMYMAGIEIEHHNAKTILLEMGEFFQIQDDYLDCFGDPAVTGKIGTDIQDNKCSWALGIMTPEQ-RAELEACYGRSDAESVERVKALYDTLEMPMRYHQHEEESYHRLQKLIQLAKNLPHAVFLNFAKKIYKRNK"/>
+        <sequence id="seq_Homo_sapiens_AQP" taxon="Homo_sapiens_AQP" totalcount="20" value="SQIVRVLTEDAIAR-LKEVLEYNAIGGKYNRGLTVVVAFRAWTVGWCVELLQAFFLVADDIMDSSLTRRGQICWYQKPGVGLDAINDANLLEACIYRLLKLYCRELIELFLQSSYTEIGQTLDLLTAPVDLVRFTEKRYKSIVKYKTAFYSFYLPIAAAMYMAGIEKEHANAKKILLEMGEFFQIQDDYLDLFGDPSVTGKIGTDIQDNKCSWCLQRATPEQ-YQILKENYGQKEAEKVARVKALYEELDLPAVFLQYEEDSYSHIMALIEQAAPLPPAVFLGLARKIYKRRK"/>
+    </data>
+
+    <map name="Uniform">beast.base.inference.distribution.Uniform</map>
+    <map name="LogNormal">beast.base.inference.distribution.LogNormalDistributionModel</map>
+    <map name="Normal">beast.base.inference.distribution.Normal</map>
+    <map name="Gamma">beast.base.inference.distribution.Gamma</map>
+    <map name="Exponential">beast.base.inference.distribution.Exponential</map>
+    <map name="OneOnX">beast.base.inference.distribution.OneOnX</map>
+    <map name="prior">beast.base.inference.distribution.Prior</map>
+    <map name="MRCAPrior">beast.base.evolution.tree.MRCAPrior</map>
+
+    <run id="mcmc" spec="beast.base.inference.MCMC" chainLength="20000000">
+        <state id="state" spec="beast.base.inference.State" storeEvery="5000">
+            <tree id="Tree.t:AQP" spec="beast.base.evolution.tree.Tree" name="stateNode">
+                <taxonset id="TaxonSet.AQP" spec="beast.base.evolution.alignment.TaxonSet">
+                    <alignment idref="AQP"/>
+                </taxonset>
+            </tree>
+            <parameter id="ucldMean.c:AQP" spec="parameter.RealParameter" name="stateNode">1.0E-3</parameter>
+            <parameter id="ucldStdev.c:AQP" spec="parameter.RealParameter" lower="0.0" name="stateNode">0.3</parameter>
+            <stateNode id="rateCategories.c:AQP" spec="parameter.IntegerParameter" dimension="44">1</stateNode>
+            <parameter id="birthRate.t:AQP" spec="parameter.RealParameter" name="stateNode">1.0</parameter>
+            <parameter id="gammaShape.s:AQP" spec="parameter.RealParameter" name="stateNode">1.0</parameter>
+        </state>
+
+        <init id="RandomTree.t:AQP" spec="beast.base.evolution.tree.coalescent.RandomTree" estimate="false" initial="@Tree.t:AQP" taxa="@AQP">
+            <populationModel id="ConstantPopulation0.t:AQP" spec="beast.base.evolution.tree.coalescent.ConstantPopulation">
+                <parameter id="randomPopSize.t:AQP" spec="parameter.RealParameter" name="popSize">1.0</parameter>
+            </populationModel>
+        </init>
+
+        <distribution id="posterior" spec="beast.base.inference.CompoundDistribution">
+            <distribution id="prior" spec="beast.base.inference.CompoundDistribution">
+                <distribution id="YuleModel.t:AQP" spec="beast.base.evolution.speciation.YuleModel" birthDiffRate="@birthRate.t:AQP" tree="@Tree.t:AQP"/>
+                <prior id="YuleBirthRatePrior.t:AQP" name="distribution" x="@birthRate.t:AQP">
+                    <Uniform id="Uniform.0" name="distr" upper="1000.0"/>
+                </prior>
+                <prior id="ucldMeanPrior.c:AQP" name="distribution" x="@ucldMean.c:AQP">
+                    <Uniform id="Uniform.01" name="distr" upper="1.0"/>
+                </prior>
+                <prior id="ucldStdevPrior.c:AQP" name="distribution" x="@ucldStdev.c:AQP">
+                    <Gamma id="Gamma.0" name="distr">
+                        <parameter id="Gamma.a" spec="parameter.RealParameter" estimate="false" name="alpha">2.0</parameter>
+                        <parameter id="Gamma.b" spec="parameter.RealParameter" estimate="false" name="beta">0.5</parameter>
+                    </Gamma>
+                </prior>
+                <prior id="gammaShapePrior.s:AQP" name="distribution" x="@gammaShape.s:AQP">
+                    <Exponential id="Exponential.0" name="distr">
+                        <parameter id="Exp.mean" spec="parameter.RealParameter" estimate="false" name="mean">1.0</parameter>
+                    </Exponential>
+                </prior>
+                <!-- Ascomycota-Basidiomycota MRCA calibration: lognormal, ~500-610 Ma (95%). -->
+                <distribution id="AscoBasidioMRCA.AQP" spec="beast.base.evolution.tree.MRCAPrior" monophyletic="true" tree="@Tree.t:AQP">
+                    <taxonset id="AscoBasidio.AQP" spec="beast.base.evolution.alignment.TaxonSet">
+            <taxon id="Aspergillus_fumigatus_AQP" spec="Taxon"/>
+            <taxon id="Candida_albicans_AQP" spec="Taxon"/>
+            <taxon id="Cryptococcus_neoformans_AQP" spec="Taxon"/>
+            <taxon id="Fusarium_graminearum_AQP" spec="Taxon"/>
+            <taxon id="Neurospora_crassa_AQP" spec="Taxon"/>
+            <taxon id="Saccharomyces_cerevisiae_AQP" spec="Taxon"/>
+            <taxon id="Schizosaccharomyces_pombe_AQP" spec="Taxon"/>
+            <taxon id="Trichoderma_reesei_AQP" spec="Taxon"/>
+            <taxon id="Mycosarcoma_maydis_AQP" spec="Taxon"/>
+                    </taxonset>
+                    <LogNormal id="AscoBasidioCal.AQP" name="distr" meanInRealSpace="true" offset="0.0">
+                        <parameter id="cal.M" spec="parameter.RealParameter" estimate="false" name="M">550.0</parameter>
+                        <parameter id="cal.S" spec="parameter.RealParameter" estimate="false" name="S">0.05</parameter>
+                    </LogNormal>
+                </distribution>
+            </distribution>
+
+            <distribution id="likelihood" spec="beast.base.inference.CompoundDistribution" useThreads="true">
+                <distribution id="treeLikelihood.AQP" spec="beast.base.evolution.likelihood.ThreadedTreeLikelihood" data="@AQP" tree="@Tree.t:AQP">
+                    <siteModel id="SiteModel.s:AQP" spec="beast.base.evolution.sitemodel.SiteModel" gammaCategoryCount="4" shape="@gammaShape.s:AQP">
+                        <parameter id="mutationRate.s:AQP" spec="parameter.RealParameter" estimate="false" name="mutationRate">1.0</parameter>
+                        <parameter id="proportionInvariant.s:AQP" spec="parameter.RealParameter" estimate="false" lower="0.0" name="proportionInvariant" upper="1.0">0.0</parameter>
+                        <substModel id="WAG.AQP" spec="beast.base.evolution.substitutionmodel.WAG"/>
+                    </siteModel>
+                    <branchRateModel id="RelaxedClock.c:AQP" spec="beast.base.evolution.branchratemodel.UCRelaxedClockModel" clock.rate="@ucldMean.c:AQP" rateCategories="@rateCategories.c:AQP" tree="@Tree.t:AQP">
+                        <LogNormal id="LogNormalDistributionModel.c:AQP" S="@ucldStdev.c:AQP" meanInRealSpace="true" name="distr">
+                            <parameter id="LNmean.c" spec="parameter.RealParameter" estimate="false" lower="0.0" name="M" upper="1.0">1.0</parameter>
+                        </LogNormal>
+                    </branchRateModel>
+                </distribution>
+            </distribution>
+        </distribution>
+
+        <operator id="YuleBirthRateScaler.t:AQP" spec="beast.base.evolution.operator.ScaleOperator" parameter="@birthRate.t:AQP" scaleFactor="0.75" weight="3.0"/>
+        <operator id="treeScaler.t:AQP" spec="beast.base.evolution.operator.ScaleOperator" scaleFactor="0.5" tree="@Tree.t:AQP" weight="3.0"/>
+        <operator id="treeRootScaler.t:AQP" spec="beast.base.evolution.operator.ScaleOperator" rootOnly="true" scaleFactor="0.5" tree="@Tree.t:AQP" weight="3.0"/>
+        <operator id="UniformOperator.t:AQP" spec="beast.base.evolution.operator.Uniform" tree="@Tree.t:AQP" weight="30.0"/>
+        <operator id="SubtreeSlide.t:AQP" spec="beast.base.evolution.operator.SubtreeSlide" tree="@Tree.t:AQP" weight="15.0"/>
+        <operator id="narrow.t:AQP" spec="beast.base.evolution.operator.Exchange" tree="@Tree.t:AQP" weight="15.0"/>
+        <operator id="wide.t:AQP" spec="beast.base.evolution.operator.Exchange" isNarrow="false" tree="@Tree.t:AQP" weight="3.0"/>
+        <operator id="WilsonBalding.t:AQP" spec="beast.base.evolution.operator.WilsonBalding" tree="@Tree.t:AQP" weight="3.0"/>
+        <operator id="ucldMeanScaler.c:AQP" spec="beast.base.evolution.operator.ScaleOperator" parameter="@ucldMean.c:AQP" scaleFactor="0.5" weight="1.0"/>
+        <operator id="ucldStdevScaler.c:AQP" spec="beast.base.evolution.operator.ScaleOperator" parameter="@ucldStdev.c:AQP" scaleFactor="0.5" weight="3.0"/>
+        <operator id="CategoriesRandomWalk.c:AQP" spec="beast.base.inference.operator.IntRandomWalkOperator" parameter="@rateCategories.c:AQP" weight="10.0" windowSize="1"/>
+        <operator id="CategoriesSwapOperator.c:AQP" spec="beast.base.inference.operator.SwapOperator" intparameter="@rateCategories.c:AQP" weight="10.0"/>
+        <operator id="CategoriesUniform.c:AQP" spec="beast.base.inference.operator.UniformOperator" parameter="@rateCategories.c:AQP" weight="10.0"/>
+        <operator id="gammaShapeScaler.s:AQP" spec="beast.base.evolution.operator.ScaleOperator" parameter="@gammaShape.s:AQP" scaleFactor="0.5" weight="0.1"/>
+
+        <logger id="tracelog" spec="beast.base.inference.Logger" fileName="AQP.log" logEvery="2000" model="@posterior" sanitiseHeaders="true" sort="smart">
+            <log idref="posterior"/>
+            <log idref="likelihood"/>
+            <log idref="prior"/>
+            <log idref="treeLikelihood.AQP"/>
+            <log id="TreeHeight.t:AQP" spec="beast.base.evolution.tree.TreeStatLogger" tree="@Tree.t:AQP"/>
+            <log idref="ucldMean.c:AQP"/>
+            <log idref="ucldStdev.c:AQP"/>
+            <log idref="gammaShape.s:AQP"/>
+            <log idref="AscoBasidioMRCA.AQP"/>
+        </logger>
+        <logger id="screenlog" spec="beast.base.inference.Logger" logEvery="2000">
+            <log idref="posterior"/>
+            <log idref="likelihood"/>
+            <log idref="prior"/>
+        </logger>
+        <logger id="treelog.t:AQP" spec="beast.base.inference.Logger" fileName="AQP.trees" logEvery="2000" mode="tree">
+            <log id="TreeWithMetaDataLogger.t:AQP" spec="beast.base.evolution.TreeWithMetaDataLogger" branchratemodel="@RelaxedClock.c:AQP" tree="@Tree.t:AQP"/>
+        </logger>
+    </run>
+</beast>

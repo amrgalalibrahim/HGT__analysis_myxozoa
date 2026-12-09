@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- EXECUTABLE BEAST2 configuration for PRX, generated 2026-12-09.
+     Built from the corrected trimmed alignment (PRX_25taxa_trimmed.fasta, 23 taxa, 164 aa sites). BEAST2 v2.7 namespace.
+     Substitution model: WAG + gamma(4) (empirical protein model bundled with BEAST 2.7; the ML analysis used LG, which requires an add-on package not assumed here).
+     Clock: uncorrelated lognormal relaxed clock (UCRelaxedClockModel).
+     Calibration: MRCA of the Ascomycota+Basidiomycota taxa, lognormal prior,
+       real-space mean 550.0 Ma, log-sd 0.05 (~95% interval 500-610 Ma).
+       Source: Taylor & Berbee (2006) Mycologia 98:838-849; Berbee & Taylor (2010) in 'The Mycota': Ascomycota-Basidiomycota (Dikarya) divergence ~500-600 Ma.
+     NOTE: this estimates divergence time of the recovered gene copies under the
+     stated prior. It does NOT date a horizontal-transfer event; the topology
+     tests (Supplementary_Table_S5) reject the fungal-donor topology in all
+     six testable families. See CALIBRATION_BASIS.md. -->
+<beast beautitemplate='Standard' beautistatus='' namespace="beast.base.evolution.alignment:beast.base.inference:beast.base.evolution.tree.coalescent:beast.base.core:beast.base.evolution.nuc:beast.base.evolution.operator:beast.base.evolution.sitemodel:beast.base.evolution.substitutionmodel:beast.base.evolution.likelihood:beast.base.inference.parameter:beast.base.inference.distribution" required="" version="2.7">
+
+    <data id="PRX" spec="Alignment" name="alignment" dataType="aminoacid">
+        <sequence id="seq_Ellipsomyxa_sp_PRX" taxon="Ellipsomyxa_sp_PRX" totalcount="20" value="LFVGKPAPSFTCTLSLDSF-KG-KYLVLFFYPLDFTFVCPTEIIAYSDEFEKLNKVVAASCDSFFSHLAWTERDRKAGGKLNIPAKKYNVLIEEEGFRGLFIIDGNGLLRHVINDTGVGRSVDETLRLVQAFQFHDVNGEVCPANWKPGKPTLNPAKPDEFFKN"/>
+        <sequence id="seq_Henneguya_salminicola_PRX" taxon="Henneguya_salminicola_PRX" totalcount="20" value="-------------SSLNEY-RG-KILLV-------TNVAS-HYIGLNSEFGLINDVIAFPCHQFGSSEPSLKYVRPGNGEPNFKAKQFTLLVRNNDIFEKFLIDHRGIPYKRMPHVHPLRLKSDI---------------------------------------"/>
+        <sequence id="seq_Myxobolus_sp_MT2024_PRX" taxon="Myxobolus_sp_MT2024_PRX" totalcount="20" value="AFIGSKAPGFTSDISLKSY-RG-KYVVLIFYPIDLNFACPNELIEFSDEFKKLDEVLAVSCDSIYSHRAWKQLAQKEDWQLRIKQKKY------PGCRGLFIIDPKGVLRQIINDFGVGQKVDRILPLVKAYQDTDEHGE------------------------"/>
+        <sequence id="seq_Myxobolus_squamalis_PRX" taxon="Myxobolus_squamalis_PRX" totalcount="20" value="-----------------------------------TFVCPTEIVSFSDEFIKMDEILGASCDSQFAHQAWVKHSKKHGWQFEVP--------------------------------------------------------------------------------"/>
+        <sequence id="seq_Sphaeromyxa_zaharoni_PRX" taxon="Sphaeromyxa_zaharoni_PRX" totalcount="20" value="TDIGGP---FKLTFTEQDF-KG-KWTLMYFGFVRCPDVCPESLERMSEMLSSKNQGLWISVDHLRDTTEEIT-------DYHSNCQTFRIYLLDHST---YLMDPEWKIAD-----------------------------------------------------"/>
+        <sequence id="seq_Aspergillus_fumigatus_PRX" taxon="Aspergillus_fumigatus_PRX" totalcount="20" value="LRLGSTAPNFKA-IDFHEF-IGDSWTILFSHPADFTPVCTTELGAFAKEFDKRGKMIGLSADDLSSHGDWVKDINEVASTVQFPAFLYDMIIAEKGIRAVFIIDPAKKIRLTLYPASTGRNSAEVLRVIDALQAADKKGIATPIDWTVGEDVISTEDAKKKFGN"/>
+        <sequence id="seq_Candida_albicans_PRX" taxon="Candida_albicans_PRX" totalcount="20" value="LGIGEKIPDVTLLISLTEVAKGSKYVVIFAFPRASTSGCARQVSGFRKDYKD--SIFGVSSDSVKAQKNF---------NAEYDIGALGAKKHPSGISHWIFVDGVLKVKQIVSPEVSFTSAEEEIKVKEESQQDDKEDNTEQTDEKATEQTQEDETEEKPTEE"/>
+        <sequence id="seq_Cryptococcus_neoformans_PRX" taxon="Cryptococcus_neoformans_PRX" totalcount="20" value="LKKGDRLPSIKLKVDVSTL-AGEKGVVFFLYPKADTPGCTNQACGYRDEIAVFGEVYGLSKDTPTAQQKW---------SLNYHIKRLGAFVPPKNTSHFIFEKGTGNLIDIIG-VRPAEDPNNVLGLTEKY--------------------------------"/>
+        <sequence id="seq_Fusarium_graminearum_PRX" taxon="Fusarium_graminearum_PRX" totalcount="20" value="LRLGSTAPNFQA-IDFHEF-IGDNWVILFSHPEDYTPVCTTELGAFAKEFTKRNKLIGLSANTIQSHEGWIKDIGEVTGNVEFPSLLYDMIVDEKGIRSVFIIDPKKTIRTISYPASTGRNAAEVLRVIDSLQTGDKYRITTPINWVPGEDVIKNEEAKTLFPE"/>
+        <sequence id="seq_Neurospora_crassa_PRX" taxon="Neurospora_crassa_PRX" totalcount="20" value="MSSATTIYDFKPLLPLSTY-QG-KVVLI-------VNVASKQYAGLEKE---IKEILAFPCNQFGGQEPGCQL-----NGVSFP----------KRIFEKFLIGKDGKVKGRASTTKPESLKEAILKLGE----------------------------------"/>
+        <sequence id="seq_Rhizopus_delemar_PRX" taxon="Rhizopus_delemar_PRX" totalcount="20" value="--------------------------------MDFTFVCPTEILAFSDEFKALNAVIGASTDSEFSHLAWINTPRKQGGEMKIPAKDYGILIEEAGIRGLFIIDPQGVVRQIINDLPVGRSVDEVLRLVEAFQFTDKHGEVCPANWKAGEKTISVKDSQEYFNA"/>
+        <sequence id="seq_Saccharomyces_cerevisiae_PRX" taxon="Saccharomyces_cerevisiae_PRX" totalcount="20" value="VALGGP---FNLTFTEENL-KG-KFSILYFGFSHCPDICPEELDRLTYELDDKDQPLFISCDPARDTPDVLK-------DFHPACKKYKVYLVDHSI---YLIDPEGQFID-----ALGRNYDEQSGIREQIQAYVPKEE-------------RERRSKKWYS-"/>
+        <sequence id="seq_Schizosaccharomyces_pombe_PRX" taxon="Schizosaccharomyces_pombe_PRX" totalcount="20" value="LQIGKPAPDFKGTIKLADY-KG-KWVFLGFYPLDFTFVCPTEIVAFSEKFAERNQVILTSTDSEYSHLAFINTPRKEGGGINIPSRDYGVLIEDAGVRGLFLIDPKGVLRQIINDLPVGRSVDEALRLLDAFQFVEEHGEVCPANWHKGSDTIDTKNPEKYFSK"/>
+        <sequence id="seq_Trichoderma_reesei_PRX" taxon="Trichoderma_reesei_PRX" totalcount="20" value="LRLGSVAPNFKA-IDFHEF-IGNNWVVFFSHPEDFTPVCTTELGAFAKEFEKRGKLIGLSANTVDSHKGWIEDIKDVTGHVTFPSLLYDMIVDEKGIRSVFFIDPNKKIRTISYPASTGRNADEVLRIIDSLQTGDKYRVTTPINWQPGDDVIKDEEAKKLFPN"/>
+        <sequence id="seq_Mycosarcoma_maydis_PRX" taxon="Mycosarcoma_maydis_PRX" totalcount="20" value="LRLGSIAPNFTA-LNFHEY-LGDSWGILFSHPDDFTPVCTTELGEVAREFEKRGKIIGLSANDIASHDRWIKDINEVGNSVNFPSTEYDMLVDAKGIRDVFVIDPKKVIRLKSYPASTGRHFDEILRVIDSLQIGDKYRVTTPVNWQKGDKVIQGEEAEKLFPG"/>
+        <sequence id="seq_Amphimedon_queenslandica_PRX" taxon="Amphimedon_queenslandica_PRX" totalcount="20" value="AQIAKPAPDWNGTLRLSDF-KG-KYLVFFFYPLDFTFVCPTEITAFSDEFKAINEVVACSVDSKYTHLAWIKTPRDKGGELNIPSRDYGVLLEDEGIRGLFIIDARGILRQIMNDLPVGRSVDETLRLVQAFQYTDQYGEVCPAGWKPGEQTIDPEGAQKYFKK"/>
+        <sequence id="seq_Mnemiopsis_leidyi_PRX" taxon="Mnemiopsis_leidyi_PRX" totalcount="20" value="ARISKPAPDFTAAITLSSF-KG-KYVVLFFYPLDFTFVCPTEIIAFNDEFKKINEVIAASVDSKFTHLAWINTPRNKGGDMDIPSRDYGVMLEDEGHRGLFIIDDKGILRQIMNDLPVGRSVDETLRLVQAFQYTDQHGEVCPANWTPGKDTLDPEGKLEYFEK"/>
+        <sequence id="seq_Nematostella_vectensis_PRX" taxon="Nematostella_vectensis_PRX" totalcount="20" value="TAIQKPAPAFSGTLKLSDY-KG-KYVVLFFYPLDFTFVCPTEIIAFSDEFKAINEVIACSVDSEYSHLAWTNVPRKKGGNINIPSKDYGVLLEDQGVRGLFIIDDKGILRQIINDLPVGRSVDETLRLIQAFQFTDKHGEVCPAGWRPGADTIEPQKSSSYFSK"/>
+        <sequence id="seq_Hydra_vulgaris_PRX" taxon="Hydra_vulgaris_PRX" totalcount="20" value="AQISKPAPSWHGKIKLSDY-KG-KYLVFFFYPLDFTFVCPTEIIAFSDEFKKINEVIAVSVDSVFTHLAWINTPRQQGGKMKIPSKDYGVLLEDAGHRGLFIIDDKGILRQIMNDLPVGRSVDETLRLVQAFQYTDKHGEVCPAGWKPGSDTIDPKEKLNYFKK"/>
+        <sequence id="seq_Caenorhabditis_elegans_PRX" taxon="Caenorhabditis_elegans_PRX" totalcount="20" value="AFIGKPAPQFKTQVSLSDY-KG-KYVVLFFYPLDFTFVCPTEIIAFSDEFKAINVVLAASTDSVFSHLAWINQPRKHGGEMNIPSRDYGVLKEDEGIRGLFIIDPSQNLRQIINDLPVGRSVDETLRLVQAFQFVEKHGEVCPAGWTPGSDTIGVKESQEYFKK"/>
+        <sequence id="seq_Drosophila_melanogaster_PRX" taxon="Drosophila_melanogaster_PRX" totalcount="20" value="PQLQKPAPAFAGTIKLSDY-KG-KYLVLFFYPLDFTFVCPTEIIAFSEEFRKINEVIGCSTDSQFTHLAWINTPRKQGGSMDIPARDYGVLDEETGIRGLFIIDDKQNLRQIVNDLPVGRSVEETLRLVQAFQYTDKYGEVCPANWKPGQKTMDPTKSKEYFET"/>
+        <sequence id="seq_Danio_rerio_PRX" taxon="Danio_rerio_PRX" totalcount="20" value="AHIGKPAPDFTAKVRLSDY-KG-KYVVLFFYPLDFTFVCPTEIIAFSDEFRKINEIIGASVDSHFCHLAWTKTPRKQGGPMNVPSKDYGVLKEDEGIRGLFIIDDKGILRQIINDLPVGRSIDETLRLVQAFQFTDKHGEVCPAGWKPGKDTIDVNQSKDFFSK"/>
+        <sequence id="seq_Homo_sapiens_PRX" taxon="Homo_sapiens_PRX" totalcount="20" value="ARIGKPAPDFKATVKLSDY-KG-KYVVLFFYPLDFTFVCPTEIIAFSNDFRKLGEVLGVSVDSQFTHLAWINTPRKEGGPLNIPSEDYGVLKTDEGIRGLFIIDGKGVLRQIVNDLPVGRSVDEALRLVQAFQYTDEHGEVCPAGWKPGSDTINVDDSKEYFSK"/>
+    </data>
+
+    <map name="Uniform">beast.base.inference.distribution.Uniform</map>
+    <map name="LogNormal">beast.base.inference.distribution.LogNormalDistributionModel</map>
+    <map name="Normal">beast.base.inference.distribution.Normal</map>
+    <map name="Gamma">beast.base.inference.distribution.Gamma</map>
+    <map name="Exponential">beast.base.inference.distribution.Exponential</map>
+    <map name="OneOnX">beast.base.inference.distribution.OneOnX</map>
+    <map name="prior">beast.base.inference.distribution.Prior</map>
+    <map name="MRCAPrior">beast.base.evolution.tree.MRCAPrior</map>
+
+    <run id="mcmc" spec="beast.base.inference.MCMC" chainLength="20000000">
+        <state id="state" spec="beast.base.inference.State" storeEvery="5000">
+            <tree id="Tree.t:PRX" spec="beast.base.evolution.tree.Tree" name="stateNode">
+                <taxonset id="TaxonSet.PRX" spec="beast.base.evolution.alignment.TaxonSet">
+                    <alignment idref="PRX"/>
+                </taxonset>
+            </tree>
+            <parameter id="ucldMean.c:PRX" spec="parameter.RealParameter" name="stateNode">1.0E-3</parameter>
+            <parameter id="ucldStdev.c:PRX" spec="parameter.RealParameter" lower="0.0" name="stateNode">0.3</parameter>
+            <stateNode id="rateCategories.c:PRX" spec="parameter.IntegerParameter" dimension="44">1</stateNode>
+            <parameter id="birthRate.t:PRX" spec="parameter.RealParameter" name="stateNode">1.0</parameter>
+            <parameter id="gammaShape.s:PRX" spec="parameter.RealParameter" name="stateNode">1.0</parameter>
+        </state>
+
+        <init id="RandomTree.t:PRX" spec="beast.base.evolution.tree.coalescent.RandomTree" estimate="false" initial="@Tree.t:PRX" taxa="@PRX">
+            <populationModel id="ConstantPopulation0.t:PRX" spec="beast.base.evolution.tree.coalescent.ConstantPopulation">
+                <parameter id="randomPopSize.t:PRX" spec="parameter.RealParameter" name="popSize">1.0</parameter>
+            </populationModel>
+        </init>
+
+        <distribution id="posterior" spec="beast.base.inference.CompoundDistribution">
+            <distribution id="prior" spec="beast.base.inference.CompoundDistribution">
+                <distribution id="YuleModel.t:PRX" spec="beast.base.evolution.speciation.YuleModel" birthDiffRate="@birthRate.t:PRX" tree="@Tree.t:PRX"/>
+                <prior id="YuleBirthRatePrior.t:PRX" name="distribution" x="@birthRate.t:PRX">
+                    <Uniform id="Uniform.0" name="distr" upper="1000.0"/>
+                </prior>
+                <prior id="ucldMeanPrior.c:PRX" name="distribution" x="@ucldMean.c:PRX">
+                    <Uniform id="Uniform.01" name="distr" upper="1.0"/>
+                </prior>
+                <prior id="ucldStdevPrior.c:PRX" name="distribution" x="@ucldStdev.c:PRX">
+                    <Gamma id="Gamma.0" name="distr">
+                        <parameter id="Gamma.a" spec="parameter.RealParameter" estimate="false" name="alpha">2.0</parameter>
+                        <parameter id="Gamma.b" spec="parameter.RealParameter" estimate="false" name="beta">0.5</parameter>
+                    </Gamma>
+                </prior>
+                <prior id="gammaShapePrior.s:PRX" name="distribution" x="@gammaShape.s:PRX">
+                    <Exponential id="Exponential.0" name="distr">
+                        <parameter id="Exp.mean" spec="parameter.RealParameter" estimate="false" name="mean">1.0</parameter>
+                    </Exponential>
+                </prior>
+                <!-- Ascomycota-Basidiomycota MRCA calibration: lognormal, ~500-610 Ma (95%). -->
+                <distribution id="AscoBasidioMRCA.PRX" spec="beast.base.evolution.tree.MRCAPrior" monophyletic="true" tree="@Tree.t:PRX">
+                    <taxonset id="AscoBasidio.PRX" spec="beast.base.evolution.alignment.TaxonSet">
+            <taxon id="Aspergillus_fumigatus_PRX" spec="Taxon"/>
+            <taxon id="Candida_albicans_PRX" spec="Taxon"/>
+            <taxon id="Cryptococcus_neoformans_PRX" spec="Taxon"/>
+            <taxon id="Fusarium_graminearum_PRX" spec="Taxon"/>
+            <taxon id="Neurospora_crassa_PRX" spec="Taxon"/>
+            <taxon id="Saccharomyces_cerevisiae_PRX" spec="Taxon"/>
+            <taxon id="Schizosaccharomyces_pombe_PRX" spec="Taxon"/>
+            <taxon id="Trichoderma_reesei_PRX" spec="Taxon"/>
+            <taxon id="Mycosarcoma_maydis_PRX" spec="Taxon"/>
+                    </taxonset>
+                    <LogNormal id="AscoBasidioCal.PRX" name="distr" meanInRealSpace="true" offset="0.0">
+                        <parameter id="cal.M" spec="parameter.RealParameter" estimate="false" name="M">550.0</parameter>
+                        <parameter id="cal.S" spec="parameter.RealParameter" estimate="false" name="S">0.05</parameter>
+                    </LogNormal>
+                </distribution>
+            </distribution>
+
+            <distribution id="likelihood" spec="beast.base.inference.CompoundDistribution" useThreads="true">
+                <distribution id="treeLikelihood.PRX" spec="beast.base.evolution.likelihood.ThreadedTreeLikelihood" data="@PRX" tree="@Tree.t:PRX">
+                    <siteModel id="SiteModel.s:PRX" spec="beast.base.evolution.sitemodel.SiteModel" gammaCategoryCount="4" shape="@gammaShape.s:PRX">
+                        <parameter id="mutationRate.s:PRX" spec="parameter.RealParameter" estimate="false" name="mutationRate">1.0</parameter>
+                        <parameter id="proportionInvariant.s:PRX" spec="parameter.RealParameter" estimate="false" lower="0.0" name="proportionInvariant" upper="1.0">0.0</parameter>
+                        <substModel id="WAG.PRX" spec="beast.base.evolution.substitutionmodel.WAG"/>
+                    </siteModel>
+                    <branchRateModel id="RelaxedClock.c:PRX" spec="beast.base.evolution.branchratemodel.UCRelaxedClockModel" clock.rate="@ucldMean.c:PRX" rateCategories="@rateCategories.c:PRX" tree="@Tree.t:PRX">
+                        <LogNormal id="LogNormalDistributionModel.c:PRX" S="@ucldStdev.c:PRX" meanInRealSpace="true" name="distr">
+                            <parameter id="LNmean.c" spec="parameter.RealParameter" estimate="false" lower="0.0" name="M" upper="1.0">1.0</parameter>
+                        </LogNormal>
+                    </branchRateModel>
+                </distribution>
+            </distribution>
+        </distribution>
+
+        <operator id="YuleBirthRateScaler.t:PRX" spec="beast.base.evolution.operator.ScaleOperator" parameter="@birthRate.t:PRX" scaleFactor="0.75" weight="3.0"/>
+        <operator id="treeScaler.t:PRX" spec="beast.base.evolution.operator.ScaleOperator" scaleFactor="0.5" tree="@Tree.t:PRX" weight="3.0"/>
+        <operator id="treeRootScaler.t:PRX" spec="beast.base.evolution.operator.ScaleOperator" rootOnly="true" scaleFactor="0.5" tree="@Tree.t:PRX" weight="3.0"/>
+        <operator id="UniformOperator.t:PRX" spec="beast.base.evolution.operator.Uniform" tree="@Tree.t:PRX" weight="30.0"/>
+        <operator id="SubtreeSlide.t:PRX" spec="beast.base.evolution.operator.SubtreeSlide" tree="@Tree.t:PRX" weight="15.0"/>
+        <operator id="narrow.t:PRX" spec="beast.base.evolution.operator.Exchange" tree="@Tree.t:PRX" weight="15.0"/>
+        <operator id="wide.t:PRX" spec="beast.base.evolution.operator.Exchange" isNarrow="false" tree="@Tree.t:PRX" weight="3.0"/>
+        <operator id="WilsonBalding.t:PRX" spec="beast.base.evolution.operator.WilsonBalding" tree="@Tree.t:PRX" weight="3.0"/>
+        <operator id="ucldMeanScaler.c:PRX" spec="beast.base.evolution.operator.ScaleOperator" parameter="@ucldMean.c:PRX" scaleFactor="0.5" weight="1.0"/>
+        <operator id="ucldStdevScaler.c:PRX" spec="beast.base.evolution.operator.ScaleOperator" parameter="@ucldStdev.c:PRX" scaleFactor="0.5" weight="3.0"/>
+        <operator id="CategoriesRandomWalk.c:PRX" spec="beast.base.inference.operator.IntRandomWalkOperator" parameter="@rateCategories.c:PRX" weight="10.0" windowSize="1"/>
+        <operator id="CategoriesSwapOperator.c:PRX" spec="beast.base.inference.operator.SwapOperator" intparameter="@rateCategories.c:PRX" weight="10.0"/>
+        <operator id="CategoriesUniform.c:PRX" spec="beast.base.inference.operator.UniformOperator" parameter="@rateCategories.c:PRX" weight="10.0"/>
+        <operator id="gammaShapeScaler.s:PRX" spec="beast.base.evolution.operator.ScaleOperator" parameter="@gammaShape.s:PRX" scaleFactor="0.5" weight="0.1"/>
+
+        <logger id="tracelog" spec="beast.base.inference.Logger" fileName="PRX.log" logEvery="2000" model="@posterior" sanitiseHeaders="true" sort="smart">
+            <log idref="posterior"/>
+            <log idref="likelihood"/>
+            <log idref="prior"/>
+            <log idref="treeLikelihood.PRX"/>
+            <log id="TreeHeight.t:PRX" spec="beast.base.evolution.tree.TreeStatLogger" tree="@Tree.t:PRX"/>
+            <log idref="ucldMean.c:PRX"/>
+            <log idref="ucldStdev.c:PRX"/>
+            <log idref="gammaShape.s:PRX"/>
+            <log idref="AscoBasidioMRCA.PRX"/>
+        </logger>
+        <logger id="screenlog" spec="beast.base.inference.Logger" logEvery="2000">
+            <log idref="posterior"/>
+            <log idref="likelihood"/>
+            <log idref="prior"/>
+        </logger>
+        <logger id="treelog.t:PRX" spec="beast.base.inference.Logger" fileName="PRX.trees" logEvery="2000" mode="tree">
+            <log id="TreeWithMetaDataLogger.t:PRX" spec="beast.base.evolution.TreeWithMetaDataLogger" branchratemodel="@RelaxedClock.c:PRX" tree="@Tree.t:PRX"/>
+        </logger>
+    </run>
+</beast>

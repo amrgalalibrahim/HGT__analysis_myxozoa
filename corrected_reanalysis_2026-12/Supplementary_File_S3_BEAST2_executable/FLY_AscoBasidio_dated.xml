@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- EXECUTABLE BEAST2 configuration for FLY, generated 2026-12-09.
+     Built from the corrected trimmed alignment (FLY_25taxa_trimmed.fasta, 20 taxa, 130 aa sites). BEAST2 v2.7 namespace.
+     Substitution model: WAG + gamma(4) (empirical protein model bundled with BEAST 2.7; the ML analysis used LG, which requires an add-on package not assumed here).
+     Clock: uncorrelated lognormal relaxed clock (UCRelaxedClockModel).
+     Calibration: MRCA of the Ascomycota+Basidiomycota taxa, lognormal prior,
+       real-space mean 550.0 Ma, log-sd 0.05 (~95% interval 500-610 Ma).
+       Source: Taylor & Berbee (2006) Mycologia 98:838-849; Berbee & Taylor (2010) in 'The Mycota': Ascomycota-Basidiomycota (Dikarya) divergence ~500-600 Ma.
+     NOTE: this estimates divergence time of the recovered gene copies under the
+     stated prior. It does NOT date a horizontal-transfer event; the topology
+     tests (Supplementary_Table_S5) reject the fungal-donor topology in all
+     six testable families. See CALIBRATION_BASIS.md. -->
+<beast beautitemplate='Standard' beautistatus='' namespace="beast.base.evolution.alignment:beast.base.inference:beast.base.evolution.tree.coalescent:beast.base.core:beast.base.evolution.nuc:beast.base.evolution.operator:beast.base.evolution.sitemodel:beast.base.evolution.substitutionmodel:beast.base.evolution.likelihood:beast.base.inference.parameter:beast.base.inference.distribution" required="" version="2.7">
+
+    <data id="FLY" spec="Alignment" name="alignment" dataType="aminoacid">
+        <sequence id="seq_Myxobolus_sp_MT2024_FLY" taxon="Myxobolus_sp_MT2024_FLY" totalcount="20" value="DLLSYD------------YVFNKDKTNGRCTKY-QKYSCPARIIT--ENNEAEGYIYTYWKCKDYISSFDCLKVLNNIRNAVTSEYLKTSRGNDLLSYDSYVFNKDITENNTVQTSHGPNISSFQILKTS"/>
+        <sequence id="seq_Myxobolus_squamalis_FLY" taxon="Myxobolus_squamalis_FLY" totalcount="20" value="------RGREKMNYKGHLYVFDRLSTDRRCE---LKNECKARLHT-TVTN--------------------------------------------------------------------------------"/>
+        <sequence id="seq_Sphaeromyxa_zaharoni_FLY" taxon="Sphaeromyxa_zaharoni_FLY" totalcount="20" value="PLLIYR------------YLYSKERCIGRCVEY-QRKYCGSRCHV--ENNIYRSYLYTIYRCVEYKAHNEAR--------------IKSIKGNPLLIYRSYLYSKEHVENNNITKSHLPDKAHNAFIKSI"/>
+        <sequence id="seq_Aspergillus_fumigatus_FLY" taxon="Aspergillus_fumigatus_FLY" totalcount="20" value="VLKLHG-------ARGVDAEVVNVDLAKLAESY-LEMQPFGKVPV-LQDTVFESRAIAQYIIAKYESDLKAYALYQQAMKVWKSMKLLAQLDQTLQGYERVLSKQKYLAGDEVTFAKYPRSKST------"/>
+        <sequence id="seq_Candida_albicans_FLY" taxon="Candida_albicans_FLY" totalcount="20" value="PIQFYTKVSIFLEVLGLAYETISVDITKKSDWF-VKLNPNGRIPT-IVDPISQTGAILQYLADNY-FGTEEYYKTLEYLKLFAKEKYENDTKRIYGVYEDILKRNSYLVGDRYTVHDWPLLGKWDALNKD"/>
+        <sequence id="seq_Fusarium_graminearum_FLY" taxon="Fusarium_graminearum_FLY" totalcount="20" value="TLKLYGRVCTVLEEKGLKYELITVDVFGKTDEYAAKFHPFNKIPV-LIDEVFESRAIAHYLAAKYETDLKAYAAFQQALEVFNPRKNLKDLDAALIGYERILSKQKYLAGDNVTLPKYPAVEKWNGLKER"/>
+        <sequence id="seq_Neurospora_crassa_FLY" taxon="Neurospora_crassa_FLY" totalcount="20" value="DIHLYTKVSILLEELGVPYKVTAIDISKKEPWF-LEINPNGRIPA-LTDKLFESGAIMQYLVERY-QGSKEYYQTQSWLTRYAPEKYQNETRRLYRVMDAQLAKNEYLVGDRPTIAQFPHLNAWNRLLER"/>
+        <sequence id="seq_Rhizopus_delemar_FLY" taxon="Rhizopus_delemar_FLY" totalcount="20" value="KPVLYGR---------------------LSEEY-KKVNPTQKVPS-FITKLTQSQAIIEYLDEAY-KDPTERALVREIC-------PREVVTEGFKGLEIRLGQLSYSFGDRLTMTQFPILSRLESLSEL"/>
+        <sequence id="seq_Saccharomyces_cerevisiae_FLY" taxon="Saccharomyces_cerevisiae_FLY" totalcount="20" value="GYTLFSKVAIVLSELGFHYNTIFLDFNLRAPEF-VSVNPNARVPA-LIDHIWESGAILLHLVNKY-DDLADQSQINAWLRYFHSQKYTDEVRRVYGVVEMALAERRWLVGDKLTIIEFPEVYKWKHMMRR"/>
+        <sequence id="seq_Schizosaccharomyces_pombe_FLY" taxon="Schizosaccharomyces_pombe_FLY" totalcount="20" value="QFTLWSKVVQALKELDLTYETRYVNFSKKSPEH-LALNPNGRVPT-LIDHIWESDAILIYLADKY-RDHPEYYKVIQYLSVYHQELYRNEIKRVLGVLEDILKDRDYLVANRFTIKEFPRTYSWQRLLAR"/>
+        <sequence id="seq_Trichoderma_reesei_FLY" taxon="Trichoderma_reesei_FLY" totalcount="20" value="DIVLYTKVSILLEELGLEYKIRSIDLGKKEQWF-LDINPNGRIPA-ITDTVFESGAILQYLVDRY-RDSKETWEVNSWLNRYAPEKYTNETRRLYSVLDTQLAKSAYLVGDRVTIAEFPHLEKWHALLER"/>
+        <sequence id="seq_Mycosarcoma_maydis_FLY" taxon="Mycosarcoma_maydis_FLY" totalcount="20" value="QYTLYSKAAVLMEHLGISYDVIPLDFGDKGAKF-LKINPNGRVPC-LVSNVWESGAILYYLCDKH-KNPEERAIVMQFLGAYGEKPFEGETARLYQVLEDQLSKQQFIALDRPTISPYPAVRKWAALEND"/>
+        <sequence id="seq_Amphimedon_queenslandica_FLY" taxon="Amphimedon_queenslandica_FLY" totalcount="20" value="QLRLLAAVMLLLAANNIPYEYVKISLKESDPEL-GSINPSRRLPA-IEDNLFESTAILKYICNKH-KDLKKQGKVDEALTAVLPRKSQTTIKKSVMVVEDYFLKSTFVAGDEISIEGRPKMTQWSDVKEA"/>
+        <sequence id="seq_Mnemiopsis_leidyi_FLY" taxon="Mnemiopsis_leidyi_FLY" totalcount="20" value="DLKVYAPVLLFLKENGVEYSYVEINVLQLTPEF-LEKNPKHTLPV-IEHNISEAPAIINHLHDTCRLSKEVQSQVDQLVQIYSEFAGIKKICEDLDTLEKSYLHSNWLLGVRTT-KMWPNVINWERVRSL"/>
+        <sequence id="seq_Nematostella_vectensis_FLY" taxon="Nematostella_vectensis_FLY" totalcount="20" value="KPVLYSRVRTALALKGIEYEYHPIHLLKHSDDY-KKMNPIGEVPT-LIIDLTQSIGIMEYLDETRRGDPHKRALVRQIS-------GHYWIDRGFQCLEKMLVQTAYCVGDDITMSRYPTIARIEALEQV"/>
+        <sequence id="seq_Hydra_vulgaris_FLY" taxon="Hydra_vulgaris_FLY" totalcount="20" value="SLKIFYSVLLFLKCTKIPYVPVLVEIAKRTAEY-KLISPSQKVPA-MQDGLMESSAILKYLCETR-KNQMERSKVDEYLSIFKPMLELKLFQKSLEMFDSYFLKNTYISGNEVSIALTDKVKDWNRCIKT"/>
+        <sequence id="seq_Caenorhabditis_elegans_FLY" taxon="Caenorhabditis_elegans_FLY" totalcount="20" value="MSKLLTKTRLKVFSNGFFMTFDKLSSCQRCE---YKNTCKARMHTDIVTEGLDPTNIRVYIVGNV-ADPNQRRKIRKQVSIVAARALQSTSATAPMTSHSMLLAQMYTQHMSPNLFNQPMLNNWQFFLLD"/>
+        <sequence id="seq_Drosophila_melanogaster_FLY" taxon="Drosophila_melanogaster_FLY" totalcount="20" value="TMKLYAAVRMTLKALDIQYQLINVDFCARSEEY-SKMNPQKEIPV-LDDDLSESIAIMQYLCDKY-QDVNVRAVINQRLPIFFDYKSLKKVQNALDVFETYLQRLGYAAGENITIHQFTLVNKWETFKVE"/>
+        <sequence id="seq_Danio_rerio_FLY" taxon="Danio_rerio_FLY" totalcount="20" value="TLEIYLSVYIFAKKNNIQFDYKKISLFEYGEEF-GKINPLRKFPT-IKDGLAESVAIMIYLADKF-ADLQKRARVNEYLKILIPEVAEENLNVALQLFQDKFLQDKFIVGDQISLENRPKLKAWDRVRVA"/>
+        <sequence id="seq_Homo_sapiens_FLY" taxon="Homo_sapiens_FLY" totalcount="20" value="TLQILPGGRLLVLES---FLYKQEKAVGKCRQH-AELGCRGRA---ITRGVHESFLYVYWTCRDHMEGLEARRQQEKAVTLTRPRPLKTPLGGSFLVYESFLYRREITQGRRVTVEHFPNLAQWEFLRTS"/>
+    </data>
+
+    <map name="Uniform">beast.base.inference.distribution.Uniform</map>
+    <map name="LogNormal">beast.base.inference.distribution.LogNormalDistributionModel</map>
+    <map name="Normal">beast.base.inference.distribution.Normal</map>
+    <map name="Gamma">beast.base.inference.distribution.Gamma</map>
+    <map name="Exponential">beast.base.inference.distribution.Exponential</map>
+    <map name="OneOnX">beast.base.inference.distribution.OneOnX</map>
+    <map name="prior">beast.base.inference.distribution.Prior</map>
+    <map name="MRCAPrior">beast.base.evolution.tree.MRCAPrior</map>
+
+    <run id="mcmc" spec="beast.base.inference.MCMC" chainLength="20000000">
+        <state id="state" spec="beast.base.inference.State" storeEvery="5000">
+            <tree id="Tree.t:FLY" spec="beast.base.evolution.tree.Tree" name="stateNode">
+                <taxonset id="TaxonSet.FLY" spec="beast.base.evolution.alignment.TaxonSet">
+                    <alignment idref="FLY"/>
+                </taxonset>
+            </tree>
+            <parameter id="ucldMean.c:FLY" spec="parameter.RealParameter" name="stateNode">1.0E-3</parameter>
+            <parameter id="ucldStdev.c:FLY" spec="parameter.RealParameter" lower="0.0" name="stateNode">0.3</parameter>
+            <stateNode id="rateCategories.c:FLY" spec="parameter.IntegerParameter" dimension="44">1</stateNode>
+            <parameter id="birthRate.t:FLY" spec="parameter.RealParameter" name="stateNode">1.0</parameter>
+            <parameter id="gammaShape.s:FLY" spec="parameter.RealParameter" name="stateNode">1.0</parameter>
+        </state>
+
+        <init id="RandomTree.t:FLY" spec="beast.base.evolution.tree.coalescent.RandomTree" estimate="false" initial="@Tree.t:FLY" taxa="@FLY">
+            <populationModel id="ConstantPopulation0.t:FLY" spec="beast.base.evolution.tree.coalescent.ConstantPopulation">
+                <parameter id="randomPopSize.t:FLY" spec="parameter.RealParameter" name="popSize">1.0</parameter>
+            </populationModel>
+        </init>
+
+        <distribution id="posterior" spec="beast.base.inference.CompoundDistribution">
+            <distribution id="prior" spec="beast.base.inference.CompoundDistribution">
+                <distribution id="YuleModel.t:FLY" spec="beast.base.evolution.speciation.YuleModel" birthDiffRate="@birthRate.t:FLY" tree="@Tree.t:FLY"/>
+                <prior id="YuleBirthRatePrior.t:FLY" name="distribution" x="@birthRate.t:FLY">
+                    <Uniform id="Uniform.0" name="distr" upper="1000.0"/>
+                </prior>
+                <prior id="ucldMeanPrior.c:FLY" name="distribution" x="@ucldMean.c:FLY">
+                    <Uniform id="Uniform.01" name="distr" upper="1.0"/>
+                </prior>
+                <prior id="ucldStdevPrior.c:FLY" name="distribution" x="@ucldStdev.c:FLY">
+                    <Gamma id="Gamma.0" name="distr">
+                        <parameter id="Gamma.a" spec="parameter.RealParameter" estimate="false" name="alpha">2.0</parameter>
+                        <parameter id="Gamma.b" spec="parameter.RealParameter" estimate="false" name="beta">0.5</parameter>
+                    </Gamma>
+                </prior>
+                <prior id="gammaShapePrior.s:FLY" name="distribution" x="@gammaShape.s:FLY">
+                    <Exponential id="Exponential.0" name="distr">
+                        <parameter id="Exp.mean" spec="parameter.RealParameter" estimate="false" name="mean">1.0</parameter>
+                    </Exponential>
+                </prior>
+                <!-- Ascomycota-Basidiomycota MRCA calibration: lognormal, ~500-610 Ma (95%). -->
+                <distribution id="AscoBasidioMRCA.FLY" spec="beast.base.evolution.tree.MRCAPrior" monophyletic="true" tree="@Tree.t:FLY">
+                    <taxonset id="AscoBasidio.FLY" spec="beast.base.evolution.alignment.TaxonSet">
+            <taxon id="Aspergillus_fumigatus_FLY" spec="Taxon"/>
+            <taxon id="Candida_albicans_FLY" spec="Taxon"/>
+            <taxon id="Fusarium_graminearum_FLY" spec="Taxon"/>
+            <taxon id="Neurospora_crassa_FLY" spec="Taxon"/>
+            <taxon id="Saccharomyces_cerevisiae_FLY" spec="Taxon"/>
+            <taxon id="Schizosaccharomyces_pombe_FLY" spec="Taxon"/>
+            <taxon id="Trichoderma_reesei_FLY" spec="Taxon"/>
+            <taxon id="Mycosarcoma_maydis_FLY" spec="Taxon"/>
+                    </taxonset>
+                    <LogNormal id="AscoBasidioCal.FLY" name="distr" meanInRealSpace="true" offset="0.0">
+                        <parameter id="cal.M" spec="parameter.RealParameter" estimate="false" name="M">550.0</parameter>
+                        <parameter id="cal.S" spec="parameter.RealParameter" estimate="false" name="S">0.05</parameter>
+                    </LogNormal>
+                </distribution>
+            </distribution>
+
+            <distribution id="likelihood" spec="beast.base.inference.CompoundDistribution" useThreads="true">
+                <distribution id="treeLikelihood.FLY" spec="beast.base.evolution.likelihood.ThreadedTreeLikelihood" data="@FLY" tree="@Tree.t:FLY">
+                    <siteModel id="SiteModel.s:FLY" spec="beast.base.evolution.sitemodel.SiteModel" gammaCategoryCount="4" shape="@gammaShape.s:FLY">
+                        <parameter id="mutationRate.s:FLY" spec="parameter.RealParameter" estimate="false" name="mutationRate">1.0</parameter>
+                        <parameter id="proportionInvariant.s:FLY" spec="parameter.RealParameter" estimate="false" lower="0.0" name="proportionInvariant" upper="1.0">0.0</parameter>
+                        <substModel id="WAG.FLY" spec="beast.base.evolution.substitutionmodel.WAG"/>
+                    </siteModel>
+                    <branchRateModel id="RelaxedClock.c:FLY" spec="beast.base.evolution.branchratemodel.UCRelaxedClockModel" clock.rate="@ucldMean.c:FLY" rateCategories="@rateCategories.c:FLY" tree="@Tree.t:FLY">
+                        <LogNormal id="LogNormalDistributionModel.c:FLY" S="@ucldStdev.c:FLY" meanInRealSpace="true" name="distr">
+                            <parameter id="LNmean.c" spec="parameter.RealParameter" estimate="false" lower="0.0" name="M" upper="1.0">1.0</parameter>
+                        </LogNormal>
+                    </branchRateModel>
+                </distribution>
+            </distribution>
+        </distribution>
+
+        <operator id="YuleBirthRateScaler.t:FLY" spec="beast.base.evolution.operator.ScaleOperator" parameter="@birthRate.t:FLY" scaleFactor="0.75" weight="3.0"/>
+        <operator id="treeScaler.t:FLY" spec="beast.base.evolution.operator.ScaleOperator" scaleFactor="0.5" tree="@Tree.t:FLY" weight="3.0"/>
+        <operator id="treeRootScaler.t:FLY" spec="beast.base.evolution.operator.ScaleOperator" rootOnly="true" scaleFactor="0.5" tree="@Tree.t:FLY" weight="3.0"/>
+        <operator id="UniformOperator.t:FLY" spec="beast.base.evolution.operator.Uniform" tree="@Tree.t:FLY" weight="30.0"/>
+        <operator id="SubtreeSlide.t:FLY" spec="beast.base.evolution.operator.SubtreeSlide" tree="@Tree.t:FLY" weight="15.0"/>
+        <operator id="narrow.t:FLY" spec="beast.base.evolution.operator.Exchange" tree="@Tree.t:FLY" weight="15.0"/>
+        <operator id="wide.t:FLY" spec="beast.base.evolution.operator.Exchange" isNarrow="false" tree="@Tree.t:FLY" weight="3.0"/>
+        <operator id="WilsonBalding.t:FLY" spec="beast.base.evolution.operator.WilsonBalding" tree="@Tree.t:FLY" weight="3.0"/>
+        <operator id="ucldMeanScaler.c:FLY" spec="beast.base.evolution.operator.ScaleOperator" parameter="@ucldMean.c:FLY" scaleFactor="0.5" weight="1.0"/>
+        <operator id="ucldStdevScaler.c:FLY" spec="beast.base.evolution.operator.ScaleOperator" parameter="@ucldStdev.c:FLY" scaleFactor="0.5" weight="3.0"/>
+        <operator id="CategoriesRandomWalk.c:FLY" spec="beast.base.inference.operator.IntRandomWalkOperator" parameter="@rateCategories.c:FLY" weight="10.0" windowSize="1"/>
+        <operator id="CategoriesSwapOperator.c:FLY" spec="beast.base.inference.operator.SwapOperator" intparameter="@rateCategories.c:FLY" weight="10.0"/>
+        <operator id="CategoriesUniform.c:FLY" spec="beast.base.inference.operator.UniformOperator" parameter="@rateCategories.c:FLY" weight="10.0"/>
+        <operator id="gammaShapeScaler.s:FLY" spec="beast.base.evolution.operator.ScaleOperator" parameter="@gammaShape.s:FLY" scaleFactor="0.5" weight="0.1"/>
+
+        <logger id="tracelog" spec="beast.base.inference.Logger" fileName="FLY.log" logEvery="2000" model="@posterior" sanitiseHeaders="true" sort="smart">
+            <log idref="posterior"/>
+            <log idref="likelihood"/>
+            <log idref="prior"/>
+            <log idref="treeLikelihood.FLY"/>
+            <log id="TreeHeight.t:FLY" spec="beast.base.evolution.tree.TreeStatLogger" tree="@Tree.t:FLY"/>
+            <log idref="ucldMean.c:FLY"/>
+            <log idref="ucldStdev.c:FLY"/>
+            <log idref="gammaShape.s:FLY"/>
+            <log idref="AscoBasidioMRCA.FLY"/>
+        </logger>
+        <logger id="screenlog" spec="beast.base.inference.Logger" logEvery="2000">
+            <log idref="posterior"/>
+            <log idref="likelihood"/>
+            <log idref="prior"/>
+        </logger>
+        <logger id="treelog.t:FLY" spec="beast.base.inference.Logger" fileName="FLY.trees" logEvery="2000" mode="tree">
+            <log id="TreeWithMetaDataLogger.t:FLY" spec="beast.base.evolution.TreeWithMetaDataLogger" branchratemodel="@RelaxedClock.c:FLY" tree="@Tree.t:FLY"/>
+        </logger>
+    </run>
+</beast>
